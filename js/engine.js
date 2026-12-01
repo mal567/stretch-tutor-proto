@@ -50,16 +50,28 @@ export function addCoins(state, n, type, note) {
 
 // ---------------- placement ----------------
 // Gentle + adaptive: ONE friendly probe per strand (anchor at rung 2),
-// then at most one confirm follow-up (easier/harder based on the probe).
-// 5–10 items total, most children ~7, nothing that takes 90 seconds.
+// Explore as a DAILY level check: ONE question per strand (probe only —
+// the daily engine's own adaptivity confirms levels from day 2 onwards),
+// max 3 questions per day, spread across the first few days.
 export function startPlacement(state) {
   state.placement.done = false;
-  const probes = [];
-  for (const s of STRANDS) {
-    const a = ANCHORS[s.id];
-    probes.push({ mode: 'probe', strand: s.id, item: makeItem(GRAPH.byId.get(a.anchor), 2) });
-  }
-  return probes;
+  state.placement.queue = STRANDS.map((s) => s.id);
+  return placementDayItems(state);
+}
+
+export function placementDayItems(state) {
+  const q = state.placement.queue || [];
+  return q.slice(0, 3).map((id) => ({
+    mode: 'probe', strand: id, item: makeItem(GRAPH.byId.get(ANCHORS[id].anchor), 2),
+  }));
+}
+
+// probe outcome: correct → start one concept up at its easiest rung;
+// wrong/skip → rebuild the anchor concept, gently, at rung 1.
+export function probeOutcome(state, strandId, probeCorrect) {
+  const a = ANCHORS[strandId];
+  applyPlacementResult(state, strandId, probeCorrect ? a.up : a.anchor, 1);
+  state.placement.queue = (state.placement.queue || []).filter((x) => x !== strandId);
 }
 
 export function placementFollowUp(state, strandId, probeCorrect) {
@@ -73,11 +85,11 @@ export function placementFollowUp(state, strandId, probeCorrect) {
     targetIfCorrect: a.anchor, targetIfWrong: a.down };
 }
 
-export function applyPlacementResult(state, strandId, target) {
+export function applyPlacementResult(state, strandId, target, rung = 2) {
   state.strands[strandId].frontier = target;
   const c = concept(state, target);
   c.attempts = Math.max(1, c.attempts);
-  state.frontierRung[strandId] = 2;
+  state.frontierRung[strandId] = rung;
 }
 
 export function finishPlacement(state) {

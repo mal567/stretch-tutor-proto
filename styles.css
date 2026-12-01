@@ -95,3 +95,8 @@ table.pw th { color: #475569; font-size: .8rem; text-transform: uppercase; lette
 .kv .stat { background: #fff; border-radius: 16px; padding: 10px 16px; box-shadow: 0 2px 10px rgba(2, 6, 23, .06); }
 .kv .stat b { display: block; font-size: 1.6rem; }
 .kv .stat span { color: #64748b; font-size: .85rem; }
+
+/* stacked fractions: numerator over a bar over denominator */
+.frac { display: inline-flex; flex-direction: column; vertical-align: middle; text-align: center; line-height: 1.05; margin: 0 2px; }
+.frac > span:first-child { border-bottom: 2px solid currentColor; padding: 0 4px; }
+.frac > span:last-child { padding: 0 4px; }

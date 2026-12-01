@@ -4,7 +4,7 @@
 // 3. engine: placement applies, sessions build, mastery advances
 import { CONCEPTS, GRAPH, STRANDS, ANCHORS, buildGraph } from '../js/graph.js';
 import { makeItem } from '../js/gen.js';
-import { defaultState, startPlacement, placementFollowUp, applyPlacementResult, finishPlacement, buildDailySession, updateAttempt, finishSession } from '../js/engine.js';
+import { defaultState, startPlacement, placementDayItems, probeOutcome, applyPlacementResult, finishPlacement, buildDailySession, updateAttempt, finishSession } from '../js/engine.js';
 
 let pass = 0, fail = 0;
 const ok = (cond, msg) => { if (cond) { pass++; } else { fail++; console.error('FAIL:', msg); } };
@@ -43,36 +43,30 @@ for (const c of CONCEPTS) {
 }
 console.log(`generators: ${mcqCount} mcq + ${numCount} numeric items produced ok`);
 
-// 3. engine — placement: one friendly probe per strand + one follow-up
+// 3. engine — placement: daily level check, ONE probe per strand, max 3/day
 const st = defaultState('TestKid', 4);
-const probes = startPlacement(st);
-ok(probes.length === STRANDS.length, `probe count ${probes.length}`);
-ok(probes.every((p) => p.mode === 'probe' && p.item), 'probes well-formed');
-// path A: all probes right → follow-ups at rung 1 of the up concept; confirm → up
-for (const p of probes) {
-  const fu = placementFollowUp(st, p.strand, true);
-  ok(fu && fu.item && fu.item.rung === 1, `up follow-up easy rung (${p.strand})`);
-  applyPlacementResult(st, p.strand, fu.targetIfCorrect);
-}
+startPlacement(st);
+ok(Array.isArray(st.placement.queue) && st.placement.queue.length === STRANDS.length, `queue initialised (${st.placement.queue && st.placement.queue.length})`);
+const day1 = placementDayItems(st);
+ok(day1.length === 3, `day 1 probes ${day1.length}`);
+ok(day1.every((p) => p.mode === 'probe' && p.item), 'probes well-formed');
+for (const p of day1) probeOutcome(st, p.strand, true);
+ok(st.placement.queue.length === STRANDS.length - 3, `queue drained to ${st.placement.queue.length}`);
+const day2 = placementDayItems(st);
+ok(day2.length === 2, `day 2 probes ${day2.length}`);
+for (const p of day2) probeOutcome(st, p.strand, true);
+ok(placementDayItems(st).length === 0, 'queue fully drained after all strands');
 finishPlacement(st);
 ok(st.placement.done, 'placement done');
-ok(STRANDS.every((s) => st.strands[s.id].frontier === ANCHORS[s.id].up), 'all-right path reaches up concepts');
-// path B: probes wrong → follow-ups at down concept; confirm right → anchor
+ok(STRANDS.every((s) => st.strands[s.id].frontier === ANCHORS[s.id].up && st.frontierRung[s.id] === 1), 'all-right path reaches up concepts at rung 1');
+// wrong/skipped probes land at the anchor concept, gently (rung 1)
 const st2 = defaultState('TestKid2', 4);
-for (const p of startPlacement(st2)) {
-  const fu = placementFollowUp(st2, p.strand, false);
-  applyPlacementResult(st2, p.strand, fu.targetIfCorrect);
-  const fu2 = null;
+startPlacement(st2);
+for (let d = 0; placementDayItems(st2).length; d++) {
+  for (const p of placementDayItems(st2)) probeOutcome(st2, p.strand, false);
+  ok(d < 4, 'level check spans only a few days');
 }
-finishPlacement(st2);
-ok(STRANDS.every((s) => st2.strands[s.id].frontier === ANCHORS[s.id].anchor), 'wrong-probe + good-confirm lands at anchor');
-// path C: probes wrong, confirm wrong → down
-const st3 = defaultState('TestKid3', 4);
-for (const p of startPlacement(st3)) {
-  const fu = placementFollowUp(st3, p.strand, false);
-  applyPlacementResult(st3, p.strand, fu.targetIfWrong);
-}
-ok(STRANDS.every((s) => st3.strands[s.id].frontier === ANCHORS[s.id].down), 'double-wrong lands down');
+ok(STRANDS.every((s) => st2.strands[s.id].frontier === ANCHORS[s.id].anchor && st2.frontierRung[s.id] === 1), 'wrong probes land at anchor, rung 1');
 
 let sess = buildDailySession(st);
 ok(sess.length >= 5 && sess.length <= 14, `session size ${sess.length}`);

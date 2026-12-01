@@ -2,7 +2,7 @@
 import { STRANDS, GRAPH } from './graph.js';
 import { makeItem } from './gen.js';
 import {
-  defaultState, startPlacement, placementFollowUp, applyPlacementResult, finishPlacement,
+  defaultState, startPlacement, placementDayItems, probeOutcome, finishPlacement,
   buildDailySession, updateAttempt, finishSession, parentSummary, sessionsToday, addCoins,
 } from './engine.js';
 import { loadState, saveState, clearAll } from './db.js';
@@ -50,6 +50,8 @@ window.addEventListener('error', (e) => {
 
 // ---------- tiny view helper ----------
 const esc = (s) => String(s).replace(/[&<>"']/g, (m) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[m]));
+// kids read fractions stacked (numerator over bar over denominator), not as "3/10" text
+const fmt = (s) => esc(s).replace(/(\d+)\s*\/\s*(\d+)/g, '<span class="frac"><span>$1</span><span>$2</span></span>');
 function render(html) { $app.innerHTML = html; }
 function el(id) { return document.getElementById(id); }
 // ---- speech: prefer an English-accent voice; McGroo gets a touch of gravitas.
@@ -146,9 +148,8 @@ async function boot() {
   const isLocal = /^(localhost|127\.0\.0\.1|\[::1\])$/.test(location.hostname);
   if ('serviceWorker' in navigator && !isLocal) navigator.serviceWorker.register('./sw.js').catch(() => {});
   if (location.search.includes('intro') || !localStorage.getItem('stretchIntroSeen')) { viewIntro(); return; }
-  if (!state) viewWelcome();
-  else if (!state.placement.done) viewPlacementIntro();
-  else viewHome();
+  if (!state) { viewWelcome(); return; }
+  viewHome();
 }
 
 // First-launch McGroo intro: pompous title → forced "Hmmmm" → deflation.
@@ -255,7 +256,7 @@ function viewPlacementIntro() {
     <div class="view" style="justify-content:center;text-align:center;gap:12px">
       <div style="font-size:3.5rem">🧭</div>
       <h1>Hi ${esc(name)} — first, a quick explore!</h1>
-      <p class="muted" style="max-width:480px;margin:0 auto">About 10 questions so we can find what's easy, what's just right, and what's next. Don't worry about wrong answers — they help us!</p>
+      <p class="muted" style="max-width:480px;margin:0 auto">Just 3 quick questions so we can find what's easy, what's just right, and what's next — and a few more over the next days. Don't worry about wrong answers — they help us!</p>
       <button class="big" id="pl" style="width:100%;max-width:420px;margin:0 auto">Start exploring</button>
     </div>`);
   el('pl').onclick = () => runMission(startPlacement(state), { placement: true });
@@ -267,6 +268,8 @@ function viewHome() {
   const todayCount = sessionsToday(state);
   const doneToday = todayCount > 0;
   const bonusLeft = state.settings.bonus && todayCount >= 1 && todayCount < 3;
+  const funDoneToday = state.funPacks && state.funPacks.lastDay === today;
+  const placing = !state.placement.done;
   render(`
     <div class="view" style="justify-content:center;text-align:center;gap:12px">
       <div class="chips">
@@ -274,19 +277,37 @@ function viewHome() {
         <div class="chip coins">🪙 ${state.coins} coins</div>
       </div>
       <h1>Hey ${esc(state.child.name)} 👋</h1>
-      ${!doneToday
-        ? `<button class="big" id="strt" style="width:100%">▶️ Today's 10 minutes</button>`
-        : `<div class="card"><div class="stars">⭐️⭐️⭐️</div><p>Today's mission is done — brilliant!</p></div>
-           ${bonusLeft ? `<button class="big" id="bonus" style="width:100%;background:#16a34a;box-shadow:0 3px 0 #15803d">➕ Bonus round</button>` : ''}`}
-      <button class="ghost" id="fun" style="max-width:260px;margin:0 auto;font-size:1rem">🎯 ${PACKS[0].emoji} Learn something fun</button>
+      ${placing
+        ? `<button class="big" id="chk" style="width:100%">🧭 Quick level check — 3 questions</button>`
+        : !doneToday
+          ? `<button class="big" id="strt" style="width:100%">▶️ Today's 10 minutes</button>`
+          : `<div class="card"><div class="stars">⭐️⭐️⭐️</div><p>Today's mission is done — brilliant!</p></div>
+             ${bonusLeft ? `<button class="big" id="bonus" style="width:100%;background:#16a34a;box-shadow:0 3px 0 #15803d">➕ Bonus round</button>` : ''}`}
+      ${!funDoneToday ? `<button class="big" id="fun" style="width:100%;${placing ? '' : 'margin-top:8px'}">🎯 ${PACKS[0].emoji} Learn something fun</button>` : ''}
       <button class="ghost" id="prog" style="max-width:260px;margin:0 auto;font-size:1rem">🌟 My progress</button>
       <button class="ghost" id="par" style="max-width:260px;margin:0 auto;font-size:1rem">Parent area</button>
     </div>`);
+  if (el('chk')) el('chk').onclick = () => {
+    if (!state.placement.queue || !state.placement.queue.length) startPlacement(state);
+    runMission(placementDayItems(state), { placement: true });
+  };
   if (el('strt')) el('strt').onclick = () => runMission(buildDailySession(state), { placement: false });
   if (el('bonus')) el('bonus').onclick = () => runMission(buildDailySession(state), { placement: false });
-  el('fun').onclick = () => viewFunPack(0);
+  if (el('fun')) el('fun').onclick = () => viewFunPack(0);
   el('prog').onclick = viewKidProgress;
   el('par').onclick = viewParentGate;
+}
+
+// level check continues over the first few days — this is the "see you tomorrow" screen
+function viewExploreMore() {
+  render(`
+    <div class="view" style="justify-content:center;text-align:center;gap:12px">
+      <div style="font-size:3.5rem">🧭</div>
+      <h1>Nice exploring!</h1>
+      <p class="muted">A few more quick questions over the next days, then proper missions begin.</p>
+      <button class="big" id="home" style="width:100%">Home ➡️</button>
+    </div>`);
+  el('home').onclick = viewHome;
 }
 
 // ---------- 🎯 Learn something fun: read facts, then quick retrieval questions ----------
@@ -309,9 +330,9 @@ function viewFunPack(pi) {
   render(`
     <div class="view" style="justify-content:center;text-align:center;gap:12px">
       <div style="font-size:3rem">${p.emoji}</div>
-      <h1>${esc(p.title)}</h1>
-      <p class="muted" style="margin-top:-6px">${esc(p.blurb)}</p>
-      <p style="max-width:420px;margin:0 auto">A few cool facts to read, then some quick questions to see what stuck. Wrong answers are just exploring!</p>
+      <p class="muted" style="margin-top:-4px;letter-spacing:.06em;text-transform:uppercase;font-size:.8rem;font-weight:700">${esc(p.title)}</p>
+      <h1 style="font-size:1.5rem;line-height:1.35;max-width:480px;margin:0 auto">Emperors, gladiators and a queen who burnt down London!</h1>
+      <p style="max-width:420px;margin:0 auto" class="muted">A few cool facts to read, then some quick questions to see what stuck. Wrong answers are just exploring!</p>
       <button class="big" id="go" style="width:100%">Let's go ➡️</button>
       <button class="ghost" id="bk" style="max-width:200px;margin:0 auto">⬅️ Back</button>
     </div>`);
@@ -378,6 +399,7 @@ async function viewFunDone(pi, correct, total) {
   const coins = correct * 2 + 2; // reward effort + correct answers
   addCoins(state, coins, 'fun', `${p.title} (${correct}/${total})`);
   await funBumpSeen(pi, 1); // rotate quiz items too
+  state.funPacks.lastDay = new Date().toISOString().slice(0, 10); // once per day
   await saveState(state);
   render(`
     <div class="view" style="justify-content:center;text-align:center;gap:12px">
@@ -425,9 +447,14 @@ function runMission(plan, opts = {}) {
   function over() {
     const spent = Date.now() - t0;
     if (opts.placement) {
-      finishPlacement(state);
-      saveState(state);
-      viewPlacementDone();
+      if ((state.placement.queue || []).length) {
+        saveState(state);
+        viewExploreMore();
+      } else {
+        finishPlacement(state);
+        saveState(state);
+        viewPlacementDone();
+      }
     } else {
       const fin = finishSession(state, results);
       saveState(state);
@@ -508,7 +535,7 @@ function runMission(plan, opts = {}) {
             : mode === 'review' ? '🔁 Quick review'
             : mode === 'stretch' ? '🚀 Challenge'
             : `🆕 New stuff${maybe(GARNISH, 0.2) ? `<br><span style="color:#6d28d9">${esc(maybe(GARNISH, 1))}</span>` : ''}`}</div>
-          <div class="qtext" id="qt">${esc(it.stem)}</div>
+          <div class="qtext" id="qt">${fmt(it.stem)}</div>
           <div id="wscap" style="display:none;margin-top:10px;background:#fef3c7;border-radius:12px;padding:8px 12px;font-size:.95rem;color:#4338ca">
             ✏️ Try writing the first bit down — like the first part of the sum — so you don't have to hold it in your head
           </div>
@@ -628,7 +655,7 @@ function runMission(plan, opts = {}) {
 
   function drawMCQ(it) {
     const cols = it.options.some((o) => o.length > 14) ? 'cols1' : '';
-    el('ansarea').innerHTML = `<div class="opts ${cols}">${it.options.map((o) => `<button data-o="${esc(o)}">${esc(o)}</button>`).join('')}</div><div id="fb"></div>`;
+    el('ansarea').innerHTML = `<div class="opts ${cols}">${it.options.map((o) => `<button data-o="${esc(o)}">${fmt(o)}</button>`).join('')}</div><div id="fb"></div>`;
     el('ansarea').querySelectorAll('.opts button').forEach((b) => {
       b.onclick = () => {
         armNudge(); // any tap resets the stillness clock
@@ -670,14 +697,8 @@ function runMission(plan, opts = {}) {
     if (el('skip')) el('skip').disabled = true;
 
     if (opts.placement) {
-      // adaptive probe chain: probe → one confirm follow-up → frontier set
-      if (p.mode === 'probe') {
-        const fu = placementFollowUp(state, p.strand, ok);
-        plan.splice(i + 1, 0, { mode: 'place-confirm', item: fu.item, strand: fu.strand,
-          targetIfCorrect: fu.targetIfCorrect, targetIfWrong: fu.targetIfWrong });
-      } else if (p.mode === 'place-confirm') {
-        applyPlacementResult(state, p.strand, ok ? p.targetIfCorrect : p.targetIfWrong);
-      }
+      // one probe per strand per day — level check spread over the first days
+      if (p.mode === 'probe') probeOutcome(state, p.strand, ok);
     } else {
       results.push(ok); updateAttempt(state, it, ok); if (ok) correctCount++;
     }
@@ -687,7 +708,7 @@ function runMission(plan, opts = {}) {
     const missLine = (!ok && !skipped) ? maybe(MISS, 0.3) : null;
     fb.innerHTML = `${skipped
         ? `<div class="feed no">Skipping is what good explorers do! 🧭</div>`
-        : `<div class="feed ${ok ? 'ok' : 'no'}">${ok ? '✅ Yes! ' : '❌ Not quite. '}${esc(it.explain)}
+        : `<div class="feed ${ok ? 'ok' : 'no'}">${ok ? '✅ Yes! ' : '❌ Not quite. '}${fmt(it.explain)}
            ${praise ? `<br><b>${esc(praise)}</b>` : ''}${missLine ? `<br><i>${esc(missLine)}</i>` : ''}
            <button class="ghost" id="hear" style="font-size:.85rem;padding:5px 10px;margin-left:6px">🔊 hear it</button></div>`}
       <button class="big" id="nx" style="width:100%;margin-top:12px">${i + 1 >= plan.length ? 'Finish 🎉' : 'Next ➡️'}</button>`;
@@ -769,7 +790,7 @@ function viewParent() {
       <h3 style="margin:8px 0 4px">Recent sessions</h3>
       <table class="pw">${s.sessions.slice(-7).reverse().map((x) => `<tr><td>${new Date(x.t).toLocaleDateString('en-GB', { weekday: 'short', day: 'numeric', month: 'short' })}</td><td>${x.correct}/${x.total}</td><td>${Math.round(100 * x.correct / x.total)}%</td></tr>`).join('') || '<tr><td class="muted">none yet</td></tr>'}</table>
       <p class="muted" style="font-size:.85rem">Prototype note: this summary, plus coins and streaks, is the stub of the milestone-ledger rewards layer. The maths engine (what's mastered, what's due, what's next) is deliberate and fully local — no AI runs during practice.</p>
-      <p class="muted" style="font-size:.8rem;margin-top:-6px">Version: <b>v0.3.0</b> (if this doesn't say v0.3.0, fully close and reopen the app twice)</p>
+      <p class="muted" style="font-size:.8rem;margin-top:-6px">Version: <b>v0.3.1</b> (if this doesn't say v0.3.1, fully close and reopen the app twice)</p>
       <div class="row"><button id="exp" class="ghost">Export data (JSON)</button><button id="voicetest" class="ghost">🔊 Voice check</button><button id="introbtn" class="ghost">🎩 Replay intro</button><button id="bn" class="ghost">${state.settings.bonus ? 'Bonus: ON' : 'Bonus: OFF'}</button><button id="rst" class="ghost" style="color:#b91c1c">Reset</button></div>
       <button id="bk2" style="margin-top:14px">⬅️ Back</button>
     </div>`);
