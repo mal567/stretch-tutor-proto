@@ -310,10 +310,10 @@ function viewExploreMore() {
   el('home').onclick = viewHome;
 }
 
-// ---------- 🎯 Learn something fun: read facts, then quick retrieval questions ----------
+// ---------- 🎯 Learn something fun: read facts, then retrieval questions ----------
 // Packs are offline, curated, human-reviewed (docs/PACK-PIPELINE.md).
-// 4 facts + 5 questions per run; facts and questions rotate so a repeat
-// run serves fresh material. Coins reward effort (facts read + correct).
+// 4 facts per run + the question attached to EACH fact just read — never quizzed
+// on anything that wasn't presented. Facts rotate so a repeat run is fresh.
 function funRotate(arr, seen, n) {
   const start = seen % arr.length;
   return Array.from({ length: Math.min(n, arr.length) }, (_, k) => arr[(start + k) % arr.length]);
@@ -331,18 +331,17 @@ function viewFunPack(pi) {
     <div class="view" style="justify-content:center;text-align:center;gap:12px">
       <div style="font-size:3rem">${p.emoji}</div>
       <p class="muted" style="margin-top:-4px;letter-spacing:.06em;text-transform:uppercase;font-size:.8rem;font-weight:700">${esc(p.title)}</p>
-      <h1 style="font-size:1.5rem;line-height:1.35;max-width:480px;margin:0 auto">Emperors, gladiators and a queen who burnt down London!</h1>
+      <h1 style="font-size:1.5rem;line-height:1.35;max-width:480px;margin:0 auto">${esc(p.blurb)}</h1>
       <p style="max-width:420px;margin:0 auto" class="muted">A few cool facts to read, then some quick questions to see what stuck. Wrong answers are just exploring!</p>
       <button class="big" id="go" style="width:100%">Let's go ➡️</button>
       <button class="ghost" id="bk" style="max-width:200px;margin:0 auto">⬅️ Back</button>
     </div>`);
-  el('go').onclick = () => viewFunFact(pi, 0, 0);
+  el('go').onclick = () => viewFunFact(pi, 0, funRotate(p.facts, funSeen(pi), 4));
   el('bk').onclick = viewHome;
 }
 
-function viewFunFact(pi, fi, correct) {
+function viewFunFact(pi, fi, facts) {
   const p = PACKS[pi];
-  const facts = funRotate(p.facts, funSeen(pi), 4);
   const f = facts[fi];
   const isLast = fi === facts.length - 1;
   render(`
@@ -350,29 +349,28 @@ function viewFunFact(pi, fi, correct) {
       <div class="row spread"><div class="muted">${p.emoji} ${esc(p.title)}</div><div class="muted">Fact ${fi + 1} of ${facts.length}</div></div>
       <div class="progress"><div style="width:${(fi / facts.length) * 100}%"></div></div>
       <div class="card" style="min-height:140px;display:flex;align-items:center;justify-content:center">
-        <p id="ftext" style="font-size:1.15rem;line-height:1.6">${esc(f)}</p>
+        <p id="ftext" style="font-size:1.15rem;line-height:1.6">${esc(f.text)}</p>
       </div>
       <div class="row" style="gap:8px;justify-content:center">
         <button class="ghost" id="spk" style="font-size:.95rem;padding:8px 14px">🔊 Hear it</button>
         <button class="big" id="nxt" style="min-width:170px">${isLast ? 'Quick quiz! 🧠' : 'Next fact ➡️'}</button>
       </div>
     </div>`);
-  el('spk').onclick = () => speak(f, { mcGroo: true });
+  el('spk').onclick = () => speak(f.text, { mcGroo: true });
   el('nxt').onclick = async () => {
-    if (!isLast) viewFunFact(pi, fi + 1, correct);
-    else { await funBumpSeen(pi, facts.length); viewFunQuiz(pi, 0, correct); }
+    if (!isLast) viewFunFact(pi, fi + 1, facts);
+    else { await funBumpSeen(pi, facts.length); viewFunQuiz(pi, 0, 0, facts); }
   };
 }
 
-function viewFunQuiz(pi, qi, correct) {
+function viewFunQuiz(pi, qi, correct, facts) {
   const p = PACKS[pi];
-  const qs = funRotate(p.quiz, funSeen(pi) + 1, 5);
-  if (qi >= qs.length) return viewFunDone(pi, correct, qs.length);
-  const it = qs[qi];
+  if (qi >= facts.length) return viewFunDone(pi, correct, facts.length);
+  const it = facts[qi].quiz;
   render(`
     <div class="view" style="justify-content:center;text-align:center;gap:12px">
-      <div class="row spread"><div class="muted">${p.emoji} ${esc(p.title)}</div><div class="muted">Question ${qi + 1} of ${qs.length}</div></div>
-      <div class="progress"><div style="width:${(qi / qs.length) * 100}%"></div></div>
+      <div class="row spread"><div class="muted">${p.emoji} ${esc(p.title)}</div><div class="muted">Question ${qi + 1} of ${facts.length}</div></div>
+      <div class="progress"><div style="width:${(qi / facts.length) * 100}%"></div></div>
       <div class="card">
         <div class="qnum">🧠 Quick quiz</div>
         <div class="qtext">${esc(it.q)}</div>
@@ -388,8 +386,9 @@ function viewFunQuiz(pi, qi, correct) {
       b.style.color = '#fff';
       el('fqq').innerHTML = ok
         ? `<p style="color:#16a34a;font-weight:700">✅ ${esc(maybe(PRAISE, 1))}</p>`
-        : `<p style="color:#dc2626">Not quite — it was <b>${esc(it.options[it.a])}</b>. ${esc(it.fact)}</p>`;
-      setTimeout(() => viewFunQuiz(pi, qi + 1, correct + (ok ? 1 : 0)), ok ? 900 : 2600);
+        : `<p style="color:#dc2626">Not quite — it was <b>${esc(it.options[it.a])}</b>.</p>
+           <p class="muted" style="font-size:.9rem">Remember: ${esc(facts[qi].text)}</p>`;
+      setTimeout(() => viewFunQuiz(pi, qi + 1, correct + (ok ? 1 : 0), facts), ok ? 900 : 3400);
     };
   });
 }
@@ -398,7 +397,6 @@ async function viewFunDone(pi, correct, total) {
   const p = PACKS[pi];
   const coins = correct * 2 + 2; // reward effort + correct answers
   addCoins(state, coins, 'fun', `${p.title} (${correct}/${total})`);
-  await funBumpSeen(pi, 1); // rotate quiz items too
   state.funPacks.lastDay = new Date().toISOString().slice(0, 10); // once per day
   await saveState(state);
   render(`
@@ -790,7 +788,7 @@ function viewParent() {
       <h3 style="margin:8px 0 4px">Recent sessions</h3>
       <table class="pw">${s.sessions.slice(-7).reverse().map((x) => `<tr><td>${new Date(x.t).toLocaleDateString('en-GB', { weekday: 'short', day: 'numeric', month: 'short' })}</td><td>${x.correct}/${x.total}</td><td>${Math.round(100 * x.correct / x.total)}%</td></tr>`).join('') || '<tr><td class="muted">none yet</td></tr>'}</table>
       <p class="muted" style="font-size:.85rem">Prototype note: this summary, plus coins and streaks, is the stub of the milestone-ledger rewards layer. The maths engine (what's mastered, what's due, what's next) is deliberate and fully local — no AI runs during practice.</p>
-      <p class="muted" style="font-size:.8rem;margin-top:-6px">Version: <b>v0.3.1</b> (if this doesn't say v0.3.1, fully close and reopen the app twice)</p>
+      <p class="muted" style="font-size:.8rem;margin-top:-6px">Version: <b>v0.3.2</b> (if this doesn't say v0.3.2, fully close and reopen the app twice)</p>
       <div class="row"><button id="exp" class="ghost">Export data (JSON)</button><button id="voicetest" class="ghost">🔊 Voice check</button><button id="introbtn" class="ghost">🎩 Replay intro</button><button id="bn" class="ghost">${state.settings.bonus ? 'Bonus: ON' : 'Bonus: OFF'}</button><button id="rst" class="ghost" style="color:#b91c1c">Reset</button></div>
       <button id="bk2" style="margin-top:14px">⬅️ Back</button>
     </div>`);
