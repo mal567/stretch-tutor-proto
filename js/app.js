@@ -3,9 +3,10 @@ import { STRANDS, GRAPH } from './graph.js';
 import { makeItem } from './gen.js';
 import {
   defaultState, startPlacement, placementFollowUp, applyPlacementResult, finishPlacement,
-  buildDailySession, updateAttempt, finishSession, parentSummary, sessionsToday,
+  buildDailySession, updateAttempt, finishSession, parentSummary, sessionsToday, addCoins,
 } from './engine.js';
 import { loadState, saveState, clearAll } from './db.js';
+import { PACKS } from './packs.js';
 
 const $app = document.getElementById('app');
 let state = null;
@@ -277,13 +278,116 @@ function viewHome() {
         ? `<button class="big" id="strt" style="width:100%">▶️ Today's 10 minutes</button>`
         : `<div class="card"><div class="stars">⭐️⭐️⭐️</div><p>Today's mission is done — brilliant!</p></div>
            ${bonusLeft ? `<button class="big" id="bonus" style="width:100%;background:#16a34a;box-shadow:0 3px 0 #15803d">➕ Bonus round</button>` : ''}`}
+      <button class="ghost" id="fun" style="max-width:260px;margin:0 auto;font-size:1rem">🎯 ${PACKS[0].emoji} Learn something fun</button>
       <button class="ghost" id="prog" style="max-width:260px;margin:0 auto;font-size:1rem">🌟 My progress</button>
       <button class="ghost" id="par" style="max-width:260px;margin:0 auto;font-size:1rem">Parent area</button>
     </div>`);
   if (el('strt')) el('strt').onclick = () => runMission(buildDailySession(state), { placement: false });
   if (el('bonus')) el('bonus').onclick = () => runMission(buildDailySession(state), { placement: false });
+  el('fun').onclick = () => viewFunPack(0);
   el('prog').onclick = viewKidProgress;
   el('par').onclick = viewParentGate;
+}
+
+// ---------- 🎯 Learn something fun: read facts, then quick retrieval questions ----------
+// Packs are offline, curated, human-reviewed (docs/PACK-PIPELINE.md).
+// 4 facts + 5 questions per run; facts and questions rotate so a repeat
+// run serves fresh material. Coins reward effort (facts read + correct).
+function funRotate(arr, seen, n) {
+  const start = seen % arr.length;
+  return Array.from({ length: Math.min(n, arr.length) }, (_, k) => arr[(start + k) % arr.length]);
+}
+function funSeen(pi) { return (state.funPacks && state.funPacks[PACKS[pi].id]) || 0; }
+async function funBumpSeen(pi, k) {
+  state.funPacks = state.funPacks || {};
+  state.funPacks[PACKS[pi].id] = (state.funPacks[PACKS[pi].id] || 0) + k;
+  await saveState(state);
+}
+
+function viewFunPack(pi) {
+  const p = PACKS[pi];
+  render(`
+    <div class="view" style="justify-content:center;text-align:center;gap:12px">
+      <div style="font-size:3rem">${p.emoji}</div>
+      <h1>${esc(p.title)}</h1>
+      <p class="muted" style="margin-top:-6px">${esc(p.blurb)}</p>
+      <p style="max-width:420px;margin:0 auto">A few cool facts to read, then some quick questions to see what stuck. Wrong answers are just exploring!</p>
+      <button class="big" id="go" style="width:100%">Let's go ➡️</button>
+      <button class="ghost" id="bk" style="max-width:200px;margin:0 auto">⬅️ Back</button>
+    </div>`);
+  el('go').onclick = () => viewFunFact(pi, 0, 0);
+  el('bk').onclick = viewHome;
+}
+
+function viewFunFact(pi, fi, correct) {
+  const p = PACKS[pi];
+  const facts = funRotate(p.facts, funSeen(pi), 4);
+  const f = facts[fi];
+  const isLast = fi === facts.length - 1;
+  render(`
+    <div class="view" style="justify-content:center;text-align:center;gap:12px">
+      <div class="row spread"><div class="muted">${p.emoji} ${esc(p.title)}</div><div class="muted">Fact ${fi + 1} of ${facts.length}</div></div>
+      <div class="progress"><div style="width:${(fi / facts.length) * 100}%"></div></div>
+      <div class="card" style="min-height:140px;display:flex;align-items:center;justify-content:center">
+        <p id="ftext" style="font-size:1.15rem;line-height:1.6">${esc(f)}</p>
+      </div>
+      <div class="row" style="gap:8px;justify-content:center">
+        <button class="ghost" id="spk" style="font-size:.95rem;padding:8px 14px">🔊 Hear it</button>
+        <button class="big" id="nxt" style="min-width:170px">${isLast ? 'Quick quiz! 🧠' : 'Next fact ➡️'}</button>
+      </div>
+    </div>`);
+  el('spk').onclick = () => speak(f, { mcGroo: true });
+  el('nxt').onclick = async () => {
+    if (!isLast) viewFunFact(pi, fi + 1, correct);
+    else { await funBumpSeen(pi, facts.length); viewFunQuiz(pi, 0, correct); }
+  };
+}
+
+function viewFunQuiz(pi, qi, correct) {
+  const p = PACKS[pi];
+  const qs = funRotate(p.quiz, funSeen(pi) + 1, 5);
+  if (qi >= qs.length) return viewFunDone(pi, correct, qs.length);
+  const it = qs[qi];
+  render(`
+    <div class="view" style="justify-content:center;text-align:center;gap:12px">
+      <div class="row spread"><div class="muted">${p.emoji} ${esc(p.title)}</div><div class="muted">Question ${qi + 1} of ${qs.length}</div></div>
+      <div class="progress"><div style="width:${(qi / qs.length) * 100}%"></div></div>
+      <div class="card">
+        <div class="qnum">🧠 Quick quiz</div>
+        <div class="qtext">${esc(it.q)}</div>
+        <div id="fqq"></div>
+        <div id="fqz" class="opts" style="margin-top:10px">${it.options.map((o, k) => `<button data-k="${k}">${esc(o)}</button>`).join('')}</div>
+      </div>
+    </div>`);
+  el('fqz').querySelectorAll('button').forEach((b) => {
+    b.onclick = () => {
+      el('fqz').querySelectorAll('button').forEach((x) => (x.disabled = true));
+      const ok = Number(b.dataset.k) === it.a;
+      b.style.background = ok ? '#16a34a' : '#dc2626';
+      b.style.color = '#fff';
+      el('fqq').innerHTML = ok
+        ? `<p style="color:#16a34a;font-weight:700">✅ ${esc(maybe(PRAISE, 1))}</p>`
+        : `<p style="color:#dc2626">Not quite — it was <b>${esc(it.options[it.a])}</b>. ${esc(it.fact)}</p>`;
+      setTimeout(() => viewFunQuiz(pi, qi + 1, correct + (ok ? 1 : 0)), ok ? 900 : 2600);
+    };
+  });
+}
+
+async function viewFunDone(pi, correct, total) {
+  const p = PACKS[pi];
+  const coins = correct * 2 + 2; // reward effort + correct answers
+  addCoins(state, coins, 'fun', `${p.title} (${correct}/${total})`);
+  await funBumpSeen(pi, 1); // rotate quiz items too
+  await saveState(state);
+  render(`
+    <div class="view" style="justify-content:center;text-align:center;gap:12px">
+      <div style="font-size:3rem">🎉</div>
+      <h1>You know some Roman stuff now!</h1>
+      <p>${correct} of ${total} questions — <b>+🪙 ${coins} coins</b></p>
+      <p class="muted" style="font-size:.9rem">McGroo is quietly impressed. And there are more facts waiting for next time…</p>
+      <button class="big" id="h" style="width:100%">Home ➡️</button>
+    </div>`);
+  el('h').onclick = viewHome;
 }
 
 // kid-facing progress: coins, streak, and per-strand rungs as dots.
@@ -665,7 +769,7 @@ function viewParent() {
       <h3 style="margin:8px 0 4px">Recent sessions</h3>
       <table class="pw">${s.sessions.slice(-7).reverse().map((x) => `<tr><td>${new Date(x.t).toLocaleDateString('en-GB', { weekday: 'short', day: 'numeric', month: 'short' })}</td><td>${x.correct}/${x.total}</td><td>${Math.round(100 * x.correct / x.total)}%</td></tr>`).join('') || '<tr><td class="muted">none yet</td></tr>'}</table>
       <p class="muted" style="font-size:.85rem">Prototype note: this summary, plus coins and streaks, is the stub of the milestone-ledger rewards layer. The maths engine (what's mastered, what's due, what's next) is deliberate and fully local — no AI runs during practice.</p>
-      <p class="muted" style="font-size:.8rem;margin-top:-6px">Version: <b>v0.2.12</b> (if this doesn't say v0.2.12, fully close and reopen the app twice)</p>
+      <p class="muted" style="font-size:.8rem;margin-top:-6px">Version: <b>v0.3.0</b> (if this doesn't say v0.3.0, fully close and reopen the app twice)</p>
       <div class="row"><button id="exp" class="ghost">Export data (JSON)</button><button id="voicetest" class="ghost">🔊 Voice check</button><button id="introbtn" class="ghost">🎩 Replay intro</button><button id="bn" class="ghost">${state.settings.bonus ? 'Bonus: ON' : 'Bonus: OFF'}</button><button id="rst" class="ghost" style="color:#b91c1c">Reset</button></div>
       <button id="bk2" style="margin-top:14px">⬅️ Back</button>
     </div>`);

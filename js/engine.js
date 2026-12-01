@@ -42,7 +42,7 @@ function concept(state, id) {
   return state.concepts[id];
 }
 
-function addCoins(state, n, type, note) {
+export function addCoins(state, n, type, note) {
   state.coins += n;
   state.ledger.push({ t: Date.now(), type, coins: n, note: note || '' });
   if (state.ledger.length > 500) state.ledger.splice(0, state.ledger.length - 500);
