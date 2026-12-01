@@ -280,7 +280,7 @@ function viewHome() {
       ${placing
         ? `<button class="big" id="chk" style="width:100%">🧭 Quick level check — 3 questions</button>`
         : !doneToday
-          ? `<button class="big" id="strt" style="width:100%">▶️ Today's 10 minutes</button>`
+          ? `<button class="big" id="strt" style="width:100%">➗ 10 mins Maths</button>`
           : `<div class="card"><div class="stars">⭐️⭐️⭐️</div><p>Today's mission is done — brilliant!</p></div>
              ${bonusLeft ? `<button class="big" id="bonus" style="width:100%;background:#16a34a;box-shadow:0 3px 0 #15803d">➕ Bonus round</button>` : ''}`}
       ${!funDoneToday ? `<button class="big" id="fun" style="width:100%;${placing ? '' : 'margin-top:8px'}">🎯 ${PACKS[0].emoji} Learn something fun</button>` : ''}
@@ -788,7 +788,7 @@ function viewParent() {
       <h3 style="margin:8px 0 4px">Recent sessions</h3>
       <table class="pw">${s.sessions.slice(-7).reverse().map((x) => `<tr><td>${new Date(x.t).toLocaleDateString('en-GB', { weekday: 'short', day: 'numeric', month: 'short' })}</td><td>${x.correct}/${x.total}</td><td>${Math.round(100 * x.correct / x.total)}%</td></tr>`).join('') || '<tr><td class="muted">none yet</td></tr>'}</table>
       <p class="muted" style="font-size:.85rem">Prototype note: this summary, plus coins and streaks, is the stub of the milestone-ledger rewards layer. The maths engine (what's mastered, what's due, what's next) is deliberate and fully local — no AI runs during practice.</p>
-      <p class="muted" style="font-size:.8rem;margin-top:-6px">Version: <b>v0.3.2</b> (if this doesn't say v0.3.2, fully close and reopen the app twice)</p>
+      <p class="muted" style="font-size:.8rem;margin-top:-6px">Version: <b>v0.3.3</b> (if this doesn't say v0.3.3, fully close and reopen the app twice)</p>
       <div class="row"><button id="exp" class="ghost">Export data (JSON)</button><button id="voicetest" class="ghost">🔊 Voice check</button><button id="introbtn" class="ghost">🎩 Replay intro</button><button id="bn" class="ghost">${state.settings.bonus ? 'Bonus: ON' : 'Bonus: OFF'}</button><button id="rst" class="ghost" style="color:#b91c1c">Reset</button></div>
       <button id="bk2" style="margin-top:14px">⬅️ Back</button>
     </div>`);
