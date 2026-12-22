@@ -718,25 +718,35 @@ function runMission(plan, opts = {}) {
     upd();
   }
 
-  // free-text answer (spelling): hear the word, type it
+  // spelling answer: tap letters on our own keyboard — no native keyboard,
+  // so no spellcheck/autocorrect suggestions can give the answer away.
   function drawText(it) {
+    let buf = '';
+    const letters = 'abcdefghijklmnopqrstuvwxyz'.split('');
     el('ansarea').innerHTML = `
-      <input id="txtin" type="text" autocomplete="off" autocapitalize="off" spellcheck="false"
-        style="width:100%;font-size:1.5rem;padding:12px;border-radius:12px;border:2px solid #c7d2fe;text-align:center;margin-top:6px"
-        placeholder="type here…">
+      <div class="ansbox" id="ab" style="min-height:2.4rem;font-size:1.6rem;letter-spacing:.15em"></div>
+      <div style="display:grid;grid-template-columns:repeat(7,1fr);gap:6px;margin-top:10px">
+        ${letters.map((k) => `<button data-k="${k}" style="font-size:1.25rem;padding:12px 0;text-transform:uppercase">${k}</button>`).join('')}
+        <button data-k="⌫" style="font-size:1.25rem;padding:12px 0">⌫</button>
+      </div>
       <button class="good" id="txtok" style="width:100%;margin-top:10px">Check ✔️</button>
       <div id="fb"></div>`;
-    const inp = el('txtin');
-    const submit = () => {
-      const v = inp.value.trim();
-      if (!v) return;
-      inp.disabled = true;
+    const upd = () => { el('ab').textContent = buf ? buf.toUpperCase() : ' '; };
+    el('ansarea').querySelectorAll('button[data-k]').forEach((b) => {
+      b.onclick = () => {
+        armNudge();
+        const k = b.dataset.k;
+        if (k === '⌫') buf = buf.slice(0, -1);
+        else if (buf.length < 20) buf += k;
+        upd();
+      };
+    });
+    el('txtok').onclick = () => {
+      if (!buf) return;
       armNudge();
-      grade(v.toLowerCase() === String(it.answer).toLowerCase(), v);
+      grade(buf === String(it.answer).toLowerCase(), buf);
     };
-    el('txtok').onclick = submit;
-    inp.addEventListener('keydown', (e) => { if (e.key === 'Enter') submit(); });
-    setTimeout(() => { try { inp.focus(); } catch {} }, 60);
+    upd();
   }
 
   function grade(ok, shown, skipped = false) {
@@ -845,7 +855,7 @@ function viewParent() {
       <h3 style="margin:8px 0 4px">Recent sessions</h3>
       <table class="pw">${s.sessions.slice(-7).reverse().map((x) => `<tr><td>${new Date(x.t).toLocaleDateString('en-GB', { weekday: 'short', day: 'numeric', month: 'short' })}</td><td>${x.correct}/${x.total}</td><td>${Math.round(100 * x.correct / x.total)}%</td></tr>`).join('') || '<tr><td class="muted">none yet</td></tr>'}</table>
       <p class="muted" style="font-size:.85rem">Prototype note: this summary, plus coins and streaks, is the stub of the milestone-ledger rewards layer. The maths engine (what's mastered, what's due, what's next) is deliberate and fully local — no AI runs during practice.</p>
-      <p class="muted" style="font-size:.8rem;margin-top:-6px">Version: <b>v0.5.0</b> (if this doesn't say v0.5.0, fully close and reopen the app twice)</p>
+      <p class="muted" style="font-size:.8rem;margin-top:-6px">Version: <b>v0.5.1</b> (if this doesn't say v0.5.1, fully close and reopen the app twice)</p>
       <div class="row"><button id="exp" class="ghost">Export data (JSON)</button><button id="voicetest" class="ghost">🔊 Voice check</button><button id="introbtn" class="ghost">🎩 Replay intro</button><button id="bn" class="ghost">${state.settings.bonus ? 'Bonus: ON' : 'Bonus: OFF'}</button><button id="rst" class="ghost" style="color:#b91c1c">Reset</button></div>
       <button id="bk2" style="margin-top:14px">⬅️ Back</button>
     </div>`);

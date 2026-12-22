@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Freshening up Stretch…</title>
+</head>
+<body style="font-family:system-ui,sans-serif;text-align:center;padding:48px 20px;background:#fff8e7;color:#1a1a2e">
+  <h1>🧹 Freshening up…</h1>
+  <p id="msg">Clearing the old cached version. This fixes stale versions in any browser.</p>
+  <script>
+    // Self-cleaning page: reachable even when an old service worker is serving
+    // a stale app shell, because this URL is not in any old cache (network fetch).
+    (async () => {
+      try {
+        const regs = await navigator.serviceWorker.getRegistrations();
+        await Promise.all(regs.map((r) => r.unregister()));
+        const keys = await caches.keys();
+        await Promise.all(keys.map((k) => caches.delete(k)));
+        document.getElementById('msg').textContent = 'Done! Opening the latest version…';
+      } catch (e) {
+        document.getElementById('msg').textContent = 'Done. Opening the latest version…';
+      }
+      setTimeout(() => location.replace('./'), 900);
+    })();
+  </script>
+</body>
+</html>

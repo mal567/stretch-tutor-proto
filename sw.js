@@ -1,5 +1,7 @@
-// Service worker — cache the shell so the app works fully offline.
-const VERSION = 'stretch-v0.5.0';
+// Service worker — network-first with offline cache fallback.
+// Online: always serves the latest files (updates propagate on next load).
+// Offline: falls back to the last cached shell, so the app still works.
+const VERSION = 'stretch-v0.5.1';
 const SHELL = [
   './', './index.html', './styles.css', './manifest.webmanifest',
   './js/app.js', './js/graph.js', './js/gen.js', './js/engine.js', './js/db.js', './js/packs.js', './js/spelling.js',
@@ -20,13 +22,12 @@ self.addEventListener('fetch', (e) => {
   const url = new URL(e.request.url);
   if (e.request.method !== 'GET' || url.origin !== location.origin) return;
   e.respondWith(
-    caches.match(e.request).then((hit) => {
-      if (hit) return hit;
-      return fetch(e.request).then((res) => {
+    fetch(e.request)
+      .then((res) => {
         const copy = res.clone();
         caches.open(VERSION).then((c) => c.put(e.request, copy));
         return res;
-      }).catch(() => caches.match('./index.html'));
-    })
+      })
+      .catch(() => caches.match(e.request).then((hit) => hit || caches.match('./index.html')))
   );
 });
