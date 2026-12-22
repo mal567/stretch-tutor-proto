@@ -1,0 +1,1883 @@
+{
+  "subject": "science",
+  "year": "year-4",
+  "importedAt": "2026-12-22T13:35:21.857Z",
+  "licence": "OGL-3.0 (Oak National Academy)",
+  "units": [
+    {
+      "unitSlug": "introduction-to-sound",
+      "unitTitle": "Introduction to sound",
+      "lessons": [
+        {
+          "lessonSlug": "noise-pollution-acceptable-decibel-levels-non-statutory",
+          "lessonTitle": "Noise pollution (non-statutory Climate Change & Sustainability)",
+          "items": [
+            {
+              "q": "What is the volume of a sound?",
+              "options": [
+                "How often you hear a sound.",
+                "How a sound is made.",
+                "How loud or quiet a sound is."
+              ],
+              "a": 2,
+              "lesson": "noise-pollution-acceptable-decibel-levels-non-statutory"
+            },
+            {
+              "q": "Which of the following is the correct unit of measurement for the volume of sound?",
+              "options": [
+                "decibels (DB)",
+                "decibels (Db)",
+                "decibels (dB)",
+                "decibels (dcB)"
+              ],
+              "a": 2,
+              "lesson": "noise-pollution-acceptable-decibel-levels-non-statutory"
+            },
+            {
+              "q": "What does it mean to classify objects?",
+              "options": [
+                "Sort objects into groups based on their similiarities.",
+                "Count objects to see how many there are.",
+                "Predict what will happen when you test objects."
+              ],
+              "a": 0,
+              "lesson": "noise-pollution-acceptable-decibel-levels-non-statutory"
+            },
+            {
+              "q": "What do we call a material that can help to block sound waves from travelling?",
+              "options": [
+                "sound conductor",
+                "sound vibrator",
+                "sound insulator"
+              ],
+              "a": 2,
+              "lesson": "noise-pollution-acceptable-decibel-levels-non-statutory"
+            },
+            {
+              "q": "Which of the following is the approximate volume of normal conversation?",
+              "options": [
+                "16 dB",
+                "6 dB",
+                "160 dB",
+                "60 dB"
+              ],
+              "a": 3,
+              "lesson": "noise-pollution-acceptable-decibel-levels-non-statutory"
+            },
+            {
+              "q": "Levels of noise in an environment that are unwanted or harmful are classified as noise ...",
+              "options": [
+                "damage.",
+                "clean–up.",
+                "pollution.",
+                "injury."
+              ],
+              "a": 2,
+              "lesson": "noise-pollution-acceptable-decibel-levels-non-statutory"
+            }
+          ]
+        },
+        {
+          "lessonSlug": "distance-from-sounds-do-and-review",
+          "lessonTitle": "Distance from sounds: do and review",
+          "items": [
+            {
+              "q": "An object that vibrates to create a sound is called ...",
+              "options": [
+                "a sound sensor.",
+                "a decibel.",
+                "a sound source."
+              ],
+              "a": 2,
+              "lesson": "distance-from-sounds-do-and-review"
+            },
+            {
+              "q": "Which of the following would create good sound insulation?",
+              "options": [
+                "A cardboard box",
+                "A metal tray",
+                "A thin piece of paper"
+              ],
+              "a": 0,
+              "lesson": "distance-from-sounds-do-and-review"
+            },
+            {
+              "q": "What equipment can you use to measure the volume of sounds?",
+              "options": [
+                "A sound sensor",
+                "A remote control",
+                "An online music streaming account"
+              ],
+              "a": 0,
+              "lesson": "distance-from-sounds-do-and-review"
+            },
+            {
+              "q": "Scientists often use a table to __________ data from observations and measurements.",
+              "options": [
+                "measure",
+                "question",
+                "record"
+              ],
+              "a": 2,
+              "lesson": "distance-from-sounds-do-and-review"
+            },
+            {
+              "q": "The greater the distance from the sound source, the __________ the sound.",
+              "options": [
+                "louder",
+                "higher",
+                "quieter",
+                "lower"
+              ],
+              "a": 2,
+              "lesson": "distance-from-sounds-do-and-review"
+            },
+            {
+              "q": "What do scientists often do when they evaluate a completed enquiry?",
+              "options": [
+                "make predictions",
+                "celebrate finishing the enquiry",
+                "suggest improvements"
+              ],
+              "a": 2,
+              "lesson": "distance-from-sounds-do-and-review"
+            },
+            {
+              "q": "Which of these improvements might be made to an investigation about the volume of sounds?",
+              "options": [
+                "Use a long tape measure instead of just one metre stick.",
+                "Keep increasing the volume of the sound used, the further you move away from it.",
+                "Use different types of sound sources."
+              ],
+              "a": 0,
+              "lesson": "distance-from-sounds-do-and-review"
+            },
+            {
+              "q": "Which of the following sounds would you hear the loudest?",
+              "options": [
+                "Someone speaking next to you.",
+                "Someone speaking from far away.",
+                "Someone whispering from far away."
+              ],
+              "a": 0,
+              "lesson": "distance-from-sounds-do-and-review"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "unitSlug": "introduction-to-states-of-matter-and-changing-states",
+      "unitTitle": "Introduction to states of matter and changing states",
+      "lessons": [
+        {
+          "lessonSlug": "temperature-and-evaporation-plan",
+          "lessonTitle": "Temperature and evaporation: plan",
+          "items": [
+            {
+              "q": "In which state is water vapour?",
+              "options": [
+                "solid",
+                "liquid",
+                "gas"
+              ],
+              "a": 2,
+              "lesson": "temperature-and-evaporation-plan"
+            },
+            {
+              "q": "Which of these will change water from its liquid to its gas state?",
+              "options": [
+                "cooker",
+                "freezer",
+                "fridge",
+                "thermometer"
+              ],
+              "a": 0,
+              "lesson": "temperature-and-evaporation-plan"
+            },
+            {
+              "q": "In which state does water expand to fill the whole of its container?",
+              "options": [
+                "liquid",
+                "solid",
+                "gas"
+              ],
+              "a": 2,
+              "lesson": "temperature-and-evaporation-plan"
+            },
+            {
+              "q": "What process causes wet washing to dry?",
+              "options": [
+                "evaporation",
+                "condensation",
+                "melting",
+                "freezing"
+              ],
+              "a": 0,
+              "lesson": "temperature-and-evaporation-plan"
+            },
+            {
+              "q": "What is evaporation?",
+              "options": [
+                "the change of state from solid to liquid",
+                "the change of state from gas to liquid",
+                "the change of state from liquid to gas"
+              ],
+              "a": 2,
+              "lesson": "temperature-and-evaporation-plan"
+            },
+            {
+              "q": "At what temperature can evaporation of a liquid take place?",
+              "options": [
+                "only above 10°C",
+                "at any temperature",
+                "only above 50°C"
+              ],
+              "a": 1,
+              "lesson": "temperature-and-evaporation-plan"
+            },
+            {
+              "q": "Which of these things, that can be investigated by scientists, can affect how quickly a liquid evaporates to a gas?",
+              "options": [
+                "light",
+                "noise",
+                "temperature"
+              ],
+              "a": 2,
+              "lesson": "temperature-and-evaporation-plan"
+            },
+            {
+              "q": "In a fair test investigation, how many variables should be changed?",
+              "options": [
+                "2",
+                "any number",
+                "1",
+                "0"
+              ],
+              "a": 2,
+              "lesson": "temperature-and-evaporation-plan"
+            }
+          ]
+        },
+        {
+          "lessonSlug": "melting-temperatures-plan",
+          "lessonTitle": "Melting temperatures: plan",
+          "items": [
+            {
+              "q": "What instrument could you use, with a temperature sensor, to monitor and record temperature over a long period of time?",
+              "options": [
+                "stopwatch",
+                "thermometer",
+                "data logger",
+                "data measurer"
+              ],
+              "a": 2,
+              "lesson": "melting-temperatures-plan"
+            },
+            {
+              "q": "Which state of matter has a fixed volume and a fixed shape?",
+              "options": [
+                "solid",
+                "liquid",
+                "gas"
+              ],
+              "a": 0,
+              "lesson": "melting-temperatures-plan"
+            },
+            {
+              "q": "At what temperature does water freeze?",
+              "options": [
+                "20°C",
+                "37°C",
+                "0°C",
+                "100°C"
+              ],
+              "a": 3,
+              "lesson": "melting-temperatures-plan"
+            },
+            {
+              "q": "Which phrase describes the temperature at which a material changes from its solid state to its liquid state?",
+              "options": [
+                "freezing temperature",
+                "melting temperature",
+                "heating temperature",
+                "liquid temperature"
+              ],
+              "a": 1,
+              "lesson": "melting-temperatures-plan"
+            },
+            {
+              "q": "Which of the following statements about melting temperatures are true?",
+              "options": [
+                "Different materials have different melting temperatures.",
+                "All materials have the same melting temperature.",
+                "The melting temperature of any material is changeable."
+              ],
+              "a": 0,
+              "lesson": "melting-temperatures-plan"
+            },
+            {
+              "q": "How does the work of scientists relate to melting temperatures?",
+              "options": [
+                "They use their knowledge of melting temperatures to design recipes.",
+                "They use their knowledge of melting temperatures to design and build products.",
+                "They ask questions and plan enquiries into the melting temperature of materials"
+              ],
+              "a": 2,
+              "lesson": "melting-temperatures-plan"
+            }
+          ]
+        },
+        {
+          "lessonSlug": "changing-state-solid-to-liquid",
+          "lessonTitle": "Changing state: solid to liquid",
+          "items": [
+            {
+              "q": "Which of the following is in the liquid state at room temperature?",
+              "options": [
+                "stone",
+                "air",
+                "milk",
+                "cotton"
+              ],
+              "a": 2,
+              "lesson": "changing-state-solid-to-liquid"
+            },
+            {
+              "q": "In the ________ states, materials have a fixed volume.",
+              "options": [
+                "solid and liquid",
+                "liquid and gas",
+                "gas and solid"
+              ],
+              "a": 0,
+              "lesson": "changing-state-solid-to-liquid"
+            },
+            {
+              "q": "To heat something is to ________ its temperature.",
+              "options": [
+                "decrease",
+                "increase",
+                "measure"
+              ],
+              "a": 1,
+              "lesson": "changing-state-solid-to-liquid"
+            },
+            {
+              "q": "Which of the following describes what happens to a snowman in the sun?",
+              "options": [
+                "dissolves",
+                "freezes",
+                "grows",
+                "melts"
+              ],
+              "a": 3,
+              "lesson": "changing-state-solid-to-liquid"
+            },
+            {
+              "q": "How can we change the state of a solid to a liquid?",
+              "options": [
+                "change its colour",
+                "change its mass",
+                "change its temperature"
+              ],
+              "a": 2,
+              "lesson": "changing-state-solid-to-liquid"
+            },
+            {
+              "q": "The process in which a solid changes to a liquid is called ________.",
+              "options": [
+                "defrosting",
+                "melting",
+                "freezing"
+              ],
+              "a": 1,
+              "lesson": "changing-state-solid-to-liquid"
+            },
+            {
+              "q": "How can you change materials from their solid state to their liquid state?",
+              "options": [
+                "cool them",
+                "roll them",
+                "squash them",
+                "heat them"
+              ],
+              "a": 3,
+              "lesson": "changing-state-solid-to-liquid"
+            },
+            {
+              "q": "How could scientists monitor materials changing from their solid state to their liquid state?",
+              "options": [
+                "By drawing diagrams.",
+                "By making conclusions.",
+                "By making predictions.",
+                "By making observations."
+              ],
+              "a": 3,
+              "lesson": "changing-state-solid-to-liquid"
+            },
+            {
+              "q": "At what temperature does water change from a solid state (ice) to a liquid state?",
+              "options": [
+                "5°C",
+                "99°C",
+                "100°C",
+                "0°C"
+              ],
+              "a": 3,
+              "lesson": "changing-state-solid-to-liquid"
+            }
+          ]
+        },
+        {
+          "lessonSlug": "melting-temperatures-do-and-review",
+          "lessonTitle": "Melting temperatures: do and review",
+          "items": [
+            {
+              "q": "What do you need to do to melt a material?",
+              "options": [
+                "cool it",
+                "heat it",
+                "squash it",
+                "freeze it"
+              ],
+              "a": 1,
+              "lesson": "melting-temperatures-do-and-review"
+            },
+            {
+              "q": "What material is snow?",
+              "options": [
+                "foam",
+                "wool",
+                "plastic",
+                "water"
+              ],
+              "a": 3,
+              "lesson": "melting-temperatures-do-and-review"
+            },
+            {
+              "q": "What is the unit of measure used for temperature?",
+              "options": [
+                "cm",
+                "Newtons",
+                "degrees Celsius",
+                "kg"
+              ],
+              "a": 2,
+              "lesson": "melting-temperatures-do-and-review"
+            },
+            {
+              "q": "Materials in which state of matter are often invisible?",
+              "options": [
+                "gas state",
+                "liquid state",
+                "solid state"
+              ],
+              "a": 0,
+              "lesson": "melting-temperatures-do-and-review"
+            },
+            {
+              "q": "What do we measure using a thermometer?",
+              "options": [
+                "size",
+                "temperature",
+                "colour"
+              ],
+              "a": 1,
+              "lesson": "melting-temperatures-do-and-review"
+            },
+            {
+              "q": "The __________ temperature is the temperature at which a solid changes to a liquid.",
+              "options": [
+                "cooling",
+                "softening",
+                "melting"
+              ],
+              "a": 2,
+              "lesson": "melting-temperatures-do-and-review"
+            },
+            {
+              "q": "Which part of an investigation might you record in a table, chart or graph?",
+              "options": [
+                "predictions",
+                "results",
+                "methods",
+                "conclusions"
+              ],
+              "a": 1,
+              "lesson": "melting-temperatures-do-and-review"
+            },
+            {
+              "q": "Which part of an investigation would be used to draw a conclusion?",
+              "options": [
+                "diagram",
+                "predictions",
+                "results",
+                "methods"
+              ],
+              "a": 2,
+              "lesson": "melting-temperatures-do-and-review"
+            }
+          ]
+        },
+        {
+          "lessonSlug": "everyday-examples-of-changing-state-solids-and-liquids-non-statutory",
+          "lessonTitle": "Everyday examples of changing state: solids and liquids (non-statutory)",
+          "items": [
+            {
+              "q": "At what temperature does water change from a solid state to a liquid state?",
+              "options": [
+                "0°C",
+                "100°C",
+                "10°C",
+                "25°C"
+              ],
+              "a": 0,
+              "lesson": "everyday-examples-of-changing-state-solids-and-liquids-non-statutory"
+            },
+            {
+              "q": "Which state of matter takes the shape of the bottom of a container?",
+              "options": [
+                "liquid",
+                "gas",
+                "solid"
+              ],
+              "a": 0,
+              "lesson": "everyday-examples-of-changing-state-solids-and-liquids-non-statutory"
+            },
+            {
+              "q": "Which state of matter has no fixed volume?",
+              "options": [
+                "gas",
+                "liquid",
+                "solid"
+              ],
+              "a": 0,
+              "lesson": "everyday-examples-of-changing-state-solids-and-liquids-non-statutory"
+            },
+            {
+              "q": "Which of these materials is in the liquid state at room temperature?",
+              "options": [
+                "oxygen",
+                "cheese",
+                "water",
+                "butter"
+              ],
+              "a": 2,
+              "lesson": "everyday-examples-of-changing-state-solids-and-liquids-non-statutory"
+            },
+            {
+              "q": "There are lots of examples of solids and liquids changing __________ in real life.",
+              "options": [
+                "volume",
+                "material",
+                "state"
+              ],
+              "a": 2,
+              "lesson": "everyday-examples-of-changing-state-solids-and-liquids-non-statutory"
+            },
+            {
+              "q": "Glass blowers use their understanding of _____ changing state in their work.",
+              "options": [
+                "scientists and engineers",
+                "solids and liquids",
+                "wood and rock"
+              ],
+              "a": 1,
+              "lesson": "everyday-examples-of-changing-state-solids-and-liquids-non-statutory"
+            },
+            {
+              "q": "Everyday examples of materials which can change from _____ state to liquid state include butter, chocolate and candle wax.",
+              "options": [
+                "liquid",
+                "solid",
+                "gas"
+              ],
+              "a": 1,
+              "lesson": "everyday-examples-of-changing-state-solids-and-liquids-non-statutory"
+            },
+            {
+              "q": "Lava cooling is an example of a material changing from...",
+              "options": [
+                "gas state to liquid state.",
+                "liquid state to solid state.",
+                "solid state to liquid state.",
+                "solid state to gas state."
+              ],
+              "a": 1,
+              "lesson": "everyday-examples-of-changing-state-solids-and-liquids-non-statutory"
+            },
+            {
+              "q": "The process where water changes from liquid state to solid state is called...",
+              "options": [
+                "hardening.",
+                "freezing.",
+                "stiffening.",
+                "melting."
+              ],
+              "a": 1,
+              "lesson": "everyday-examples-of-changing-state-solids-and-liquids-non-statutory"
+            }
+          ]
+        },
+        {
+          "lessonSlug": "everyday-examples-of-evaporation-and-condensation-non-statutory",
+          "lessonTitle": "Everyday examples of evaporation and condensation (non-statutory)",
+          "items": [
+            {
+              "q": "How do you change a material from liquid to gas state?",
+              "options": [
+                "cool it",
+                "heat it",
+                "stir it"
+              ],
+              "a": 1,
+              "lesson": "everyday-examples-of-evaporation-and-condensation-non-statutory"
+            },
+            {
+              "q": "How do you change a material from gas to liquid state?",
+              "options": [
+                "heat it",
+                "stir it",
+                "cool it"
+              ],
+              "a": 2,
+              "lesson": "everyday-examples-of-evaporation-and-condensation-non-statutory"
+            },
+            {
+              "q": "If you heat water from a tap, which of these state changes will take place?",
+              "options": [
+                "liquid to solid",
+                "liquid to gas",
+                "gas to liquid"
+              ],
+              "a": 1,
+              "lesson": "everyday-examples-of-evaporation-and-condensation-non-statutory"
+            },
+            {
+              "q": "Which process causes wet washing, hung on a line, to dry?",
+              "options": [
+                "condensation",
+                "evaporation",
+                "freezing",
+                "melting"
+              ],
+              "a": 1,
+              "lesson": "everyday-examples-of-evaporation-and-condensation-non-statutory"
+            },
+            {
+              "q": "Evaporation causes liquid water to turn into …",
+              "options": [
+                "ice.",
+                "snow.",
+                "water vapour."
+              ],
+              "a": 2,
+              "lesson": "everyday-examples-of-evaporation-and-condensation-non-statutory"
+            },
+            {
+              "q": "Which process causes windows, mirrors and glasses to \"steam up\"?",
+              "options": [
+                "condensation",
+                "evaporation",
+                "freezing",
+                "melting"
+              ],
+              "a": 0,
+              "lesson": "everyday-examples-of-evaporation-and-condensation-non-statutory"
+            },
+            {
+              "q": "Which professionals try to learn about the evaporation and condensation using observation and investigation?",
+              "options": [
+                "builders",
+                "scientists",
+                "cleaners",
+                "hairdressers"
+              ],
+              "a": 1,
+              "lesson": "everyday-examples-of-evaporation-and-condensation-non-statutory"
+            }
+          ]
+        },
+        {
+          "lessonSlug": "melting-ice-caps-and-glaciers-non-statutory-climate-change-and-sustainability",
+          "lessonTitle": "Melting ice caps and glaciers (non statutory - Climate Change & Sustainability)",
+          "items": [
+            {
+              "q": "Where is the North pole?",
+              "options": [
+                "at the top of Earth",
+                "all around Earth",
+                "at the bottom of the Earth",
+                "in the middle of Earth"
+              ],
+              "a": 0,
+              "lesson": "melting-ice-caps-and-glaciers-non-statutory-climate-change-and-sustainability"
+            },
+            {
+              "q": "In which of these temperature ranges is water in the liquid state?",
+              "options": [
+                "100°C - 150°C",
+                "0°C - 100°C",
+                "-10°C - 0°C"
+              ],
+              "a": 1,
+              "lesson": "melting-ice-caps-and-glaciers-non-statutory-climate-change-and-sustainability"
+            },
+            {
+              "q": "How has Earth’s climate been changing in recent years?",
+              "options": [
+                "It has been getting louder.",
+                "It has been getting warmer.",
+                "It has been getting colder",
+                "It has been getting more popular."
+              ],
+              "a": 1,
+              "lesson": "melting-ice-caps-and-glaciers-non-statutory-climate-change-and-sustainability"
+            },
+            {
+              "q": "How has the world’s temperature changed in the last 50 years?",
+              "options": [
+                "It has increased.",
+                "It has decreased.",
+                "It has not changed."
+              ],
+              "a": 0,
+              "lesson": "melting-ice-caps-and-glaciers-non-statutory-climate-change-and-sustainability"
+            },
+            {
+              "q": "Where are ice caps and glaciers mostly found?",
+              "options": [
+                "At the North and South Poles.",
+                "In the east and west regions.",
+                "Around the centre of Earth"
+              ],
+              "a": 0,
+              "lesson": "melting-ice-caps-and-glaciers-non-statutory-climate-change-and-sustainability"
+            },
+            {
+              "q": "Ice caps and glaciers are found in the __________ parts of the world.",
+              "options": [
+                "hottest",
+                "wettest",
+                "coldest"
+              ],
+              "a": 2,
+              "lesson": "melting-ice-caps-and-glaciers-non-statutory-climate-change-and-sustainability"
+            },
+            {
+              "q": "What happens to sea level when ice caps and glacier’s melt?",
+              "options": [
+                "It rises.",
+                "It is unchanged.",
+                "It goes down."
+              ],
+              "a": 0,
+              "lesson": "melting-ice-caps-and-glaciers-non-statutory-climate-change-and-sustainability"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "unitSlug": "introduction-to-the-human-digestive-system",
+      "unitTitle": "Introduction to the human digestive system",
+      "lessons": [
+        {
+          "lessonSlug": "presenting-the-human-digestive-system",
+          "lessonTitle": "Presenting the human digestive system",
+          "items": [
+            {
+              "q": "Which of these models would be useful to explain what happens to food when we eat it?",
+              "options": [
+                "[object Object]",
+                "[object Object]",
+                "[object Object]",
+                "[object Object]"
+              ],
+              "a": 0,
+              "lesson": "presenting-the-human-digestive-system"
+            },
+            {
+              "q": "Which system does food travel through when we eat?",
+              "options": [
+                "digestive system",
+                "muscular system",
+                "respiratory system",
+                "skeletal system"
+              ],
+              "a": 0,
+              "lesson": "presenting-the-human-digestive-system"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "unitSlug": "living-things-and-the-environment",
+      "unitTitle": "Living things and the environment",
+      "lessons": [
+        {
+          "lessonSlug": "introducing-observable-characteristics",
+          "lessonTitle": "Introducing observable characteristics",
+          "items": [
+            {
+              "q": "A group is made up of ...",
+              "options": [
+                "things that are similar to each other.",
+                "some things that are similar and some things that are different.",
+                "things that are different to each other."
+              ],
+              "a": 0,
+              "lesson": "introducing-observable-characteristics"
+            }
+          ]
+        },
+        {
+          "lessonSlug": "grouping-plants",
+          "lessonTitle": "Grouping plants",
+          "items": [
+            {
+              "q": "Why might a scientist use this type of diagram ?",
+              "options": [
+                "To show objects that have features in common.",
+                "To make a prediction.",
+                "To make a plan."
+              ],
+              "a": 0,
+              "lesson": "grouping-plants"
+            },
+            {
+              "q": "What is the name of this type of diagram?",
+              "options": [
+                "Venn",
+                "pictogram",
+                "line graph",
+                "Carroll"
+              ],
+              "a": 0,
+              "lesson": "grouping-plants"
+            },
+            {
+              "q": "In which group would moss, ferns and conifers be classified?",
+              "options": [
+                "flowering",
+                "non-flowering",
+                "tall",
+                "deciduous"
+              ],
+              "a": 1,
+              "lesson": "grouping-plants"
+            }
+          ]
+        },
+        {
+          "lessonSlug": "protecting-animals-in-decline-non-statutory-climate-change-and-sustainability",
+          "lessonTitle": "Protecting animals in decline (non-statutory Climate Change & Sustainability)",
+          "items": [
+            {
+              "q": "Which of these things could a researcher use to help find how many animals are living in a habitat?",
+              "options": [
+                "a drone with a camera",
+                "a forcemeter",
+                "a thermometer"
+              ],
+              "a": 0,
+              "lesson": "protecting-animals-in-decline-non-statutory-climate-change-and-sustainability"
+            },
+            {
+              "q": "The populations of many animals, like hedgehogs, are _____ in the UK.",
+              "options": [
+                "staying the same",
+                "declining",
+                "rising"
+              ],
+              "a": 1,
+              "lesson": "protecting-animals-in-decline-non-statutory-climate-change-and-sustainability"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "unitSlug": "simple-electrical-circuits",
+      "unitTitle": "Simple electrical circuits",
+      "lessons": [
+        {
+          "lessonSlug": "switches",
+          "lessonTitle": "Switches",
+          "items": [
+            {
+              "q": "Who should investigate problems with electricity and electrical appliances?",
+              "options": [
+                "a mechanic",
+                "an electrician",
+                "any adult",
+                "anyone"
+              ],
+              "a": 1,
+              "lesson": "switches"
+            },
+            {
+              "q": "Why won’t this circuit work?",
+              "options": [
+                "the wires are both connected to the same end of the cell",
+                "the bulb is connected the wrong way round",
+                "the wires are broken"
+              ],
+              "a": 0,
+              "lesson": "switches"
+            },
+            {
+              "q": "What do you call an electrical circuit where all the components are correctly connected and there are no gaps in the loop?",
+              "options": [
+                "whole",
+                "complete",
+                "looped",
+                "total"
+              ],
+              "a": 1,
+              "lesson": "switches"
+            },
+            {
+              "q": "What is a device?",
+              "options": [
+                "a component that needs electricity to work and is made for a particular purpose",
+                "a component which links other components in a circuit",
+                "a component which supplies power to a circuit"
+              ],
+              "a": 0,
+              "lesson": "switches"
+            },
+            {
+              "q": "Which of these circuits won’t work because the buzzer is connected the wrong way?",
+              "options": [
+                "[object Object]",
+                "[object Object]",
+                "[object Object]",
+                "[object Object]"
+              ],
+              "a": 0,
+              "lesson": "switches"
+            },
+            {
+              "q": "Switches can break _____ by making a space between components where the electricity cannot flow.",
+              "options": [
+                "an appliance",
+                "a circuit",
+                "a bulb"
+              ],
+              "a": 1,
+              "lesson": "switches"
+            },
+            {
+              "q": "What types of switch are shown on this clock radio?",
+              "options": [
+                "reed",
+                "toggle",
+                "push button",
+                "slide"
+              ],
+              "a": 3,
+              "lesson": "switches"
+            }
+          ]
+        },
+        {
+          "lessonSlug": "building-simple-circuits",
+          "lessonTitle": "Building simple circuits",
+          "items": [
+            {
+              "q": "What does a cell do in a circuit?",
+              "options": [
+                "light up",
+                "connect components",
+                "provide power",
+                "make a noise"
+              ],
+              "a": 2,
+              "lesson": "building-simple-circuits"
+            },
+            {
+              "q": "Which image shows a bulb?",
+              "options": [
+                "[object Object]",
+                "[object Object]",
+                "[object Object]",
+                "[object Object]"
+              ],
+              "a": 0,
+              "lesson": "building-simple-circuits"
+            },
+            {
+              "q": "Which image shows a buzzer?",
+              "options": [
+                "[object Object]",
+                "[object Object]",
+                "[object Object]",
+                "[object Object]"
+              ],
+              "a": 0,
+              "lesson": "building-simple-circuits"
+            },
+            {
+              "q": "Which image shows a motor?",
+              "options": [
+                "[object Object]",
+                "[object Object]",
+                "[object Object]",
+                "[object Object]"
+              ],
+              "a": 0,
+              "lesson": "building-simple-circuits"
+            },
+            {
+              "q": "What do wires in a circuit do?",
+              "options": [
+                "allow electricity to flow between components",
+                "stop components from overheating",
+                "stop the components from moving around"
+              ],
+              "a": 0,
+              "lesson": "building-simple-circuits"
+            },
+            {
+              "q": "What do scientists do in order to solve problems?",
+              "options": [
+                "they work very quickly",
+                "they try out different ideas",
+                "they must work with other scientists in a lab"
+              ],
+              "a": 1,
+              "lesson": "building-simple-circuits"
+            },
+            {
+              "q": "In a circuit how should the wires be connected to the cell?",
+              "options": [
+                "both wires on the negative end",
+                "one wire on either the negative or positive end",
+                "both wires on the positive end",
+                "one wire on the positive end and one on the negative end"
+              ],
+              "a": 3,
+              "lesson": "building-simple-circuits"
+            },
+            {
+              "q": "What do you call a circuit where all the components are connected together in the same loop?",
+              "options": [
+                "single circuit",
+                "cereal circuit",
+                "series circuit"
+              ],
+              "a": 2,
+              "lesson": "building-simple-circuits"
+            }
+          ]
+        },
+        {
+          "lessonSlug": "components-in-a-simple-circuit",
+          "lessonTitle": "Components in a simple circuit",
+          "items": [
+            {
+              "q": "Select the most accurate ending for the following sentence. Appliances are devices or pieces of equipment designed …",
+              "options": [
+                "to be used in a building.",
+                "to wash clothes.",
+                "to be used in the kitchen.",
+                "to perform a specific task."
+              ],
+              "a": 3,
+              "lesson": "components-in-a-simple-circuit"
+            },
+            {
+              "q": "Which of the following do scientists and engineers consider when choosing materials for electrical appliances?",
+              "options": [
+                "the colour of the material",
+                "the smell of the material",
+                "the properties of the material"
+              ],
+              "a": 2,
+              "lesson": "components-in-a-simple-circuit"
+            },
+            {
+              "q": "Electricity and circuits are just about everywhere. What are the basic elements of an electrical circuit called?",
+              "options": [
+                "components",
+                "controllers",
+                "mini–appliances"
+              ],
+              "a": 0,
+              "lesson": "components-in-a-simple-circuit"
+            },
+            {
+              "q": "In a circuit, what does the electricity flow through between the components?",
+              "options": [
+                "buzzers",
+                "motors",
+                "cells",
+                "wires"
+              ],
+              "a": 3,
+              "lesson": "components-in-a-simple-circuit"
+            },
+            {
+              "q": "Which of the following electrical components is shown?",
+              "options": [
+                "battery",
+                "motor",
+                "bulb",
+                "buzzer"
+              ],
+              "a": 3,
+              "lesson": "components-in-a-simple-circuit"
+            },
+            {
+              "q": "Which of the following electrical components is shown?",
+              "options": [
+                "motor",
+                "bulb",
+                "wire",
+                "battery"
+              ],
+              "a": 1,
+              "lesson": "components-in-a-simple-circuit"
+            },
+            {
+              "q": "Which of the following electrical components is shown?",
+              "options": [
+                "buzzer",
+                "battery",
+                "bulb",
+                "motor"
+              ],
+              "a": 3,
+              "lesson": "components-in-a-simple-circuit"
+            }
+          ]
+        },
+        {
+          "lessonSlug": "electrical-conductors-and-insulators",
+          "lessonTitle": "Electrical conductors and insulators",
+          "items": [
+            {
+              "q": "These objects are made of different materials. Which object has a label for the incorrect material?",
+              "options": [
+                "[object Object]",
+                "[object Object]",
+                "[object Object]",
+                "[object Object]"
+              ],
+              "a": 0,
+              "lesson": "electrical-conductors-and-insulators"
+            },
+            {
+              "q": "What type of switch is this?",
+              "options": [
+                "toggle",
+                "slide",
+                "push button"
+              ],
+              "a": 2,
+              "lesson": "electrical-conductors-and-insulators"
+            },
+            {
+              "q": "Which of these are used to control circuits?",
+              "options": [
+                "bulbs",
+                "buzzers",
+                "wires",
+                "switches"
+              ],
+              "a": 3,
+              "lesson": "electrical-conductors-and-insulators"
+            },
+            {
+              "q": "How do switches break the loop in a circuit?",
+              "options": [
+                "By creating a barrier which absorbs electricity.",
+                "By creating a barrier which reflects electricity.",
+                "By creating a space where electricity cannot flow."
+              ],
+              "a": 2,
+              "lesson": "electrical-conductors-and-insulators"
+            },
+            {
+              "q": "If you include an electrical insulator in a circuit with a motor, what would the motor do?",
+              "options": [
+                "turn",
+                "cause an electric shock",
+                "not turn",
+                "turn the wrong way"
+              ],
+              "a": 2,
+              "lesson": "electrical-conductors-and-insulators"
+            },
+            {
+              "q": "Which of these objects are made of the best material for conducting electricity?",
+              "options": [
+                "rubber bands",
+                "wooden blocks",
+                "fabric cloth",
+                "a metal spoon"
+              ],
+              "a": 3,
+              "lesson": "electrical-conductors-and-insulators"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "unitSlug": "more-about-food-chains",
+      "unitTitle": "More about food chains",
+      "lessons": [
+        {
+          "lessonSlug": "creating-food-chains",
+          "lessonTitle": "Creating food chains",
+          "items": [
+            {
+              "q": "Which living things are consumers in this food chain?",
+              "options": [
+                "the grass and the rabbit",
+                "the rabbit and the fox",
+                "the grass and the fox",
+                "the grass, the rabbit and the fox"
+              ],
+              "a": 1,
+              "lesson": "creating-food-chains"
+            },
+            {
+              "q": "How could you find out what a bat eats?",
+              "options": [
+                "carry out your own research",
+                "carry out your own fair test investigation",
+                "carry out your own prediction"
+              ],
+              "a": 0,
+              "lesson": "creating-food-chains"
+            },
+            {
+              "q": "What information can be used to create a food chain?",
+              "options": [
+                "How living things depend on each other for food.",
+                "Where living things live in different parts of the world.",
+                "How living things reproduce and have babies."
+              ],
+              "a": 0,
+              "lesson": "creating-food-chains"
+            },
+            {
+              "q": "Which part of a food chain represents: \"is food for\"?",
+              "options": [
+                "the arrows",
+                "the labels",
+                "the plant",
+                "the animals"
+              ],
+              "a": 0,
+              "lesson": "creating-food-chains"
+            },
+            {
+              "q": "What do we call the living thing at the start of a food chain?",
+              "options": [
+                "the producer",
+                "the protector",
+                "the predator"
+              ],
+              "a": 0,
+              "lesson": "creating-food-chains"
+            },
+            {
+              "q": "Laura carries out some research to create this food chain: mouse is food for a badger, badger is food for a bobcat. What is missing from her food chain?",
+              "options": [
+                "predator",
+                "prey",
+                "producer",
+                "consumer"
+              ],
+              "a": 2,
+              "lesson": "creating-food-chains"
+            }
+          ]
+        },
+        {
+          "lessonSlug": "predators-and-prey-in-a-food-chain",
+          "lessonTitle": "Predators and prey in a food chain",
+          "items": [
+            {
+              "q": "Which of these shows a food chain?",
+              "options": [
+                "[object Object]",
+                "[object Object]",
+                "[object Object]",
+                "[object Object]"
+              ],
+              "a": 0,
+              "lesson": "predators-and-prey-in-a-food-chain"
+            },
+            {
+              "q": "What is wrong with this food chain?",
+              "options": [
+                "The arrows are facing the wrong way.",
+                "The animals are in the wrong order.",
+                "A food chain does not have arrows.",
+                "The animals are facing the wrong way."
+              ],
+              "a": 0,
+              "lesson": "predators-and-prey-in-a-food-chain"
+            },
+            {
+              "q": "Which living thing is the producer in this food chain?",
+              "options": [
+                "cow",
+                "human",
+                "grass"
+              ],
+              "a": 2,
+              "lesson": "predators-and-prey-in-a-food-chain"
+            },
+            {
+              "q": "Which living thing could be next in this food chain?",
+              "options": [
+                "fly",
+                "bee",
+                "bird",
+                "grass"
+              ],
+              "a": 2,
+              "lesson": "predators-and-prey-in-a-food-chain"
+            },
+            {
+              "q": "What is a consumer in a food chain?",
+              "options": [
+                "An animal that eats other animals or plants.",
+                "An animal that eats only plants.",
+                "An animal that is food for a plant.",
+                "A plant that is food for an animal."
+              ],
+              "a": 0,
+              "lesson": "predators-and-prey-in-a-food-chain"
+            },
+            {
+              "q": "Which living things are consumers in this food chain?",
+              "options": [
+                "caterpillar and blackbird",
+                "plant, caterpillar and blackbird",
+                "plant and blackbird",
+                "plant and caterpillar"
+              ],
+              "a": 0,
+              "lesson": "predators-and-prey-in-a-food-chain"
+            },
+            {
+              "q": "A __________ is an animal that only eats meat or the flesh of other animals.",
+              "options": [
+                "omnivore",
+                "herbivore",
+                "producer",
+                "carnivore"
+              ],
+              "a": 3,
+              "lesson": "predators-and-prey-in-a-food-chain"
+            },
+            {
+              "q": "What do we call the end of the food chain furthest away from the producer?",
+              "options": [
+                "The top of the food chain.",
+                "The start of the food chain.",
+                "The bottom of the food chain."
+              ],
+              "a": 0,
+              "lesson": "predators-and-prey-in-a-food-chain"
+            },
+            {
+              "q": "Which living thing in this food chain is a predator and prey?",
+              "options": [
+                "water beetle",
+                "kingfisher",
+                "frog",
+                "algae"
+              ],
+              "a": 2,
+              "lesson": "predators-and-prey-in-a-food-chain"
+            }
+          ]
+        },
+        {
+          "lessonSlug": "dangers-to-food-chains-non-statutory",
+          "lessonTitle": "Dangers to food chains (non-statutory Climate Change & Sustainability)",
+          "items": [
+            {
+              "q": "What is a habitat?",
+              "options": [
+                "a type of food that animals eat",
+                "an animal that is eaten by other animals",
+                "a place where plants and animals live"
+              ],
+              "a": 2,
+              "lesson": "dangers-to-food-chains-non-statutory"
+            },
+            {
+              "q": "A robin eating a worm is an example of ...",
+              "options": [
+                "prey eating a predator.",
+                "a predator eating prey.",
+                "a producer eating a consumer.",
+                "a consumer eating a producer."
+              ],
+              "a": 1,
+              "lesson": "dangers-to-food-chains-non-statutory"
+            },
+            {
+              "q": "A sheep eating some grass is an example of ...",
+              "options": [
+                "a predator eating prey.",
+                "a producer eating a consumer.",
+                "prey eating a predator.",
+                "a consumer eating a producer."
+              ],
+              "a": 3,
+              "lesson": "dangers-to-food-chains-non-statutory"
+            },
+            {
+              "q": "Changes in food chains can lead to plants and animals dying out completely. This is known as becoming ...",
+              "options": [
+                "predators.",
+                "consumers.",
+                "extinct.",
+                "endangered."
+              ],
+              "a": 2,
+              "lesson": "dangers-to-food-chains-non-statutory"
+            },
+            {
+              "q": "If a plant or animal in a food chain is in danger ...",
+              "options": [
+                "it could be at risk of harm or death.",
+                "there are plenty of them.",
+                "it is extinct."
+              ],
+              "a": 0,
+              "lesson": "dangers-to-food-chains-non-statutory"
+            },
+            {
+              "q": "If an animal or plant is extinct ...",
+              "options": [
+                "there are only a few of them still living.",
+                "there are many of them that are alive.",
+                "there are no more living on Earth."
+              ],
+              "a": 2,
+              "lesson": "dangers-to-food-chains-non-statutory"
+            },
+            {
+              "q": "When habitats change ...",
+              "options": [
+                "only the number of animals living there may also change.",
+                "the number of plants and animals living there may also change.",
+                "only the number of plants living there may also change."
+              ],
+              "a": 1,
+              "lesson": "dangers-to-food-chains-non-statutory"
+            }
+          ]
+        },
+        {
+          "lessonSlug": "producers-in-a-food-chain",
+          "lessonTitle": "Producers in a food chain",
+          "items": [
+            {
+              "q": "What information can be presented in a food chain?",
+              "options": [
+                "A chain of events which explains what time of day different animals eat food.",
+                "The order in which living things depend on each other for food.",
+                "A list of foods for shopping."
+              ],
+              "a": 1,
+              "lesson": "producers-in-a-food-chain"
+            },
+            {
+              "q": "How are herbivores and carnivores different from one another?",
+              "options": [
+                "Herbivores eat any food, carnivores only eat meat.",
+                "Herbivores only eat plants, carnivores eat both plants and animals.",
+                "Herbivores only eat plants, carnivores eat other animals."
+              ],
+              "a": 2,
+              "lesson": "producers-in-a-food-chain"
+            },
+            {
+              "q": "What do the arrows in a food chain represent?",
+              "options": [
+                "eats",
+                "is bigger than",
+                "is food for"
+              ],
+              "a": 2,
+              "lesson": "producers-in-a-food-chain"
+            },
+            {
+              "q": "Which statement is true about plants?",
+              "options": [
+                "A plant makes its own food to survive.",
+                "A plant needs to hunt other plants for food in order to survive.",
+                "A plant does not need food to survive."
+              ],
+              "a": 0,
+              "lesson": "producers-in-a-food-chain"
+            },
+            {
+              "q": "What do plants do during the process called photosynthesis?",
+              "options": [
+                "make food",
+                "change colour",
+                "get smaller",
+                "lose their leaves"
+              ],
+              "a": 0,
+              "lesson": "producers-in-a-food-chain"
+            },
+            {
+              "q": "Where would you put a plant in a food chain?",
+              "options": [
+                "At the end of the food chain.",
+                "In the middle of the food chain.",
+                "At the start of the food chain."
+              ],
+              "a": 2,
+              "lesson": "producers-in-a-food-chain"
+            }
+          ]
+        },
+        {
+          "lessonSlug": "protecting-food-chains",
+          "lessonTitle": "Protecting food chains (Climate Change & Sustainability)",
+          "items": [
+            {
+              "q": "Which of these living things is a producer?",
+              "options": [
+                "an orca",
+                "a human",
+                "an oak tree"
+              ],
+              "a": 2,
+              "lesson": "protecting-food-chains"
+            },
+            {
+              "q": "Which of these living things is a consumer?",
+              "options": [
+                "a sunflower",
+                "a polar bear",
+                "a fir tree"
+              ],
+              "a": 1,
+              "lesson": "protecting-food-chains"
+            },
+            {
+              "q": "Humans should be encouraged to _____ living things in their habitats.",
+              "options": [
+                "endanger",
+                "threaten",
+                "protect"
+              ],
+              "a": 2,
+              "lesson": "protecting-food-chains"
+            },
+            {
+              "q": "What do we do when we protect something?",
+              "options": [
+                "we keep it safe from harm",
+                "we ignore it",
+                "we hide it"
+              ],
+              "a": 0,
+              "lesson": "protecting-food-chains"
+            },
+            {
+              "q": "Some living things face the possibility that something unwanted or dangerous will happen. This is called ...",
+              "options": [
+                "a habitat.",
+                "a threat.",
+                "a predator."
+              ],
+              "a": 1,
+              "lesson": "protecting-food-chains"
+            },
+            {
+              "q": "What will changing one thing in a food chain affect?",
+              "options": [
+                "only the consumers in the food chain",
+                "all other living things in the food chain",
+                "only the producer in the food chain"
+              ],
+              "a": 1,
+              "lesson": "protecting-food-chains"
+            }
+          ]
+        },
+        {
+          "lessonSlug": "presenting-food-chains",
+          "lessonTitle": "Presenting food chains",
+          "items": [
+            {
+              "q": "Which of these statements are true about producers in a food chain?",
+              "options": [
+                "Producers are plants that eat other plants.",
+                "Producers use sunlight to make their own food.",
+                "Producers are at the top of a food chain.",
+                "Producers catch their food from the water."
+              ],
+              "a": 1,
+              "lesson": "presenting-food-chains"
+            },
+            {
+              "q": "Jacob creates a food chain including a fish as a predator. Why can a fish be a predator?",
+              "options": [
+                "Its habitat can be pond weed.",
+                "It can hunt and eat other animals.",
+                "It can eat plants.",
+                "It can be eaten by other animals."
+              ],
+              "a": 1,
+              "lesson": "presenting-food-chains"
+            },
+            {
+              "q": "Which food chain represents this information: toads eat water snails, water snails eat algae.",
+              "options": [
+                "toad -> water snail -> water snail - > algae",
+                "toad -> water snail -> algae",
+                "algae <- water snail <- toad",
+                "algae -> water snail -> toad"
+              ],
+              "a": 3,
+              "lesson": "presenting-food-chains"
+            },
+            {
+              "q": "Izzy creates a food chain: cabbage leaves -> caterpillar -> bird -> cat. How many predators are in this food chain?",
+              "options": [
+                "two",
+                "four",
+                "three",
+                "one"
+              ],
+              "a": 0,
+              "lesson": "presenting-food-chains"
+            },
+            {
+              "q": "Sam creates a food chain: seaweed -> starfish -> crab -> octopus. Which living things are prey in this food chain?",
+              "options": [
+                "starfish and crab",
+                "seaweed and starfish",
+                "crab and octopus",
+                "starfish, crab and octopus"
+              ],
+              "a": 0,
+              "lesson": "presenting-food-chains"
+            },
+            {
+              "q": "What are we doing when we look for the similarities and differences between living things?",
+              "options": [
+                "naming them",
+                "ordering them",
+                "describing them",
+                "comparing them"
+              ],
+              "a": 3,
+              "lesson": "presenting-food-chains"
+            },
+            {
+              "q": "The arrows in a food chain represents ...",
+              "options": [
+                "eats",
+                "is food for",
+                "relies on"
+              ],
+              "a": 1,
+              "lesson": "presenting-food-chains"
+            },
+            {
+              "q": "Where should we draw the arrows in a food chain?",
+              "options": [
+                "in between each living thing",
+                "below each living thing",
+                "above each living thing"
+              ],
+              "a": 0,
+              "lesson": "presenting-food-chains"
+            },
+            {
+              "q": "Which of these statements are true about presenting food chains?",
+              "options": [
+                "A food chain must only be presented using pictures.",
+                "A food chain must only be presented using writing.",
+                "A food chain can be presented using pictures and/or writing."
+              ],
+              "a": 2,
+              "lesson": "presenting-food-chains"
+            }
+          ]
+        },
+        {
+          "lessonSlug": "simple-food-chains",
+          "lessonTitle": "Simple food chains",
+          "items": [
+            {
+              "q": "What would a scientist use to research what animals eat?",
+              "options": [
+                "information books",
+                "ruler",
+                "magnifying glass"
+              ],
+              "a": 0,
+              "lesson": "simple-food-chains"
+            },
+            {
+              "q": "What is a herbivore?",
+              "options": [
+                "A herbivore is a plant.",
+                "A herbivore is an animal that eats plants.",
+                "A herbivore is a human that eats herbs."
+              ],
+              "a": 1,
+              "lesson": "simple-food-chains"
+            },
+            {
+              "q": "What is an omnivore?",
+              "options": [
+                "An animal that only eats plants.",
+                "An animal that eats plants and other animals.",
+                "An animal that only eats meat from other animals."
+              ],
+              "a": 1,
+              "lesson": "simple-food-chains"
+            },
+            {
+              "q": "Which of these statements is true?",
+              "options": [
+                "All animals hunt for food.",
+                "All animals need food to stay alive.",
+                "All animals eat plants to survive."
+              ],
+              "a": 1,
+              "lesson": "simple-food-chains"
+            },
+            {
+              "q": "A food chain can be drawn as a ...",
+              "options": [
+                "simple scientific diagram",
+                "simple prediction",
+                "simple graph"
+              ],
+              "a": 0,
+              "lesson": "simple-food-chains"
+            }
+          ]
+        },
+        {
+          "lessonSlug": "comparing-different-food-chains",
+          "lessonTitle": "Comparing different food chains",
+          "items": [
+            {
+              "q": "What do we do when we compare objects?",
+              "options": [
+                "We look at what is interesting about objects.",
+                "We find out where the objects were made.",
+                "We look at what is the same and what is different."
+              ],
+              "a": 2,
+              "lesson": "comparing-different-food-chains"
+            },
+            {
+              "q": "What does it mean to look for similarities between objects?",
+              "options": [
+                "look for what is the same",
+                "look for what is different",
+                "look for what is unusual"
+              ],
+              "a": 0,
+              "lesson": "comparing-different-food-chains"
+            },
+            {
+              "q": "What does it mean to carry out research?",
+              "options": [
+                "To research something is to write a report about it.",
+                "To research something is to measure it.",
+                "To research something is to discover information about it."
+              ],
+              "a": 2,
+              "lesson": "comparing-different-food-chains"
+            },
+            {
+              "q": "Which statement about predators and prey is correct?",
+              "options": [
+                "Some animals in a food chain can be both predator and prey.",
+                "An animal that is a prey cannot be a predator.",
+                "An animal that is a predator cannot be prey."
+              ],
+              "a": 0,
+              "lesson": "comparing-different-food-chains"
+            },
+            {
+              "q": "Compare these food chains. What is different about them?",
+              "options": [
+                "They have different prey.",
+                "The arrows mean different things.",
+                "They have a different number of consumers.",
+                "They have different producers."
+              ],
+              "a": 0,
+              "lesson": "comparing-different-food-chains"
+            }
+          ]
+        },
+        {
+          "lessonSlug": "consumers-in-a-food-chain",
+          "lessonTitle": "Consumers in a food chain",
+          "items": [
+            {
+              "q": "What do we use in a food chain that represents 'is food for'?",
+              "options": [
+                "equal sign",
+                "arrow",
+                "dotted line"
+              ],
+              "a": 1,
+              "lesson": "consumers-in-a-food-chain"
+            },
+            {
+              "q": "Food chains start with ...",
+              "options": [
+                "an arrow.",
+                "a plant.",
+                "an animal."
+              ],
+              "a": 1,
+              "lesson": "consumers-in-a-food-chain"
+            },
+            {
+              "q": "What does a food chain show?",
+              "options": [
+                "How long different living things can survive for.",
+                "How some living things are more important than others.",
+                "How living things depend on each other for food.",
+                "How living things make their own food."
+              ],
+              "a": 2,
+              "lesson": "consumers-in-a-food-chain"
+            },
+            {
+              "q": "What does the arrows in this food chain show?",
+              "options": [
+                "The plant eats the caterpillar and the caterpillar eats the bird.",
+                "The plant is food for the caterpillar and the caterpillar is food for the bird.",
+                "The bird is food for the caterpillar and the caterpillar is food for the plant."
+              ],
+              "a": 1,
+              "lesson": "consumers-in-a-food-chain"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

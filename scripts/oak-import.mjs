@@ -44,8 +44,14 @@ if (filter) wanted = wanted.filter((u) => u.unitSlug.includes(filter));
 console.log(`Units in ${year}: ${wanted.length}${filter ? ` (filtered by "${filter}")` : ''}`);
 wanted.forEach((u) => console.log('  -', u.unitSlug));
 
-// 2. lessons grouped by unit
-const lessonsByUnit = await get(`/key-stages/ks2/subject/${subject}/lessons?limit=100`);
+// 2. lessons grouped by unit — paginate by ACTUAL page size (server caps limit)
+let lessonsByUnit = [];
+for (let offset = 0, guard = 0; guard++ < 30; ) {
+  const page = await get(`/key-stages/ks2/subject/${subject}/lessons?limit=100&offset=${offset}`);
+  if (!Array.isArray(page) || page.length === 0) break;
+  lessonsByUnit = lessonsByUnit.concat(page);
+  offset += page.length;
+}
 // 3. restriction flags (per lesson, per asset)
 const restricted = await get(`/key-stages/ks2/subject/${subject}/check-restricted?detailed=true`);
 
@@ -86,10 +92,10 @@ for (const u of wanted) {
 }
 
 const fs = await import('fs');
-const dir = new URL('./out/', import.meta.url).pathname;
+const dir = 'scripts/out'; // relative to cwd (run from proto/)
 fs.mkdirSync(dir, { recursive: true });
 const name = `${subject}-${year}${filter ? '-' + filter : ''}.draft.json`;
-fs.writeFileSync(dir + name, JSON.stringify(out, null, 2));
+fs.writeFileSync(`${dir}/${name}`, JSON.stringify(out, null, 2));
 console.log(`\nDRAFT written: scripts/out/${name}`);
 console.log(`Questions converted: ${totalQ} | skipped (non-MCQ/thin): ${skippedQ} | restricted lessons skipped: ${restrictedLessons}`);
 console.log('NEXT: review the draft, then curate into a pack (facts + paired questions).');
