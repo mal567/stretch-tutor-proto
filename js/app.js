@@ -5,9 +5,9 @@ import {
   defaultState, startPlacement, placementDayItems, probeOutcome, finishPlacement,
   buildDailySession, updateAttempt, finishSession, parentSummary, sessionsToday, addCoins,
 } from './engine.js';
-import { loadState, saveState, clearAll } from './db.js';
+import { loadState, saveState, clearAll, loadRoster, saveRoster, migrateLegacy } from './db.js';
 import { PACKS } from './packs.js';
-import { buildSpellingSession, recordSpellingResult } from './spelling.js';
+import { buildSpellingSession, recordSpellingResult, finalizeSpellingPlacement } from './spelling.js';
 
 const $app = document.getElementById('app');
 let state = null;
@@ -144,12 +144,18 @@ async function boot() {
     location.replace(location.pathname);
     return;
   }
-  state = await loadState();
+  const roster = await migrateLegacy();
+  const currentId = localStorage.getItem('stretchCurrentChild');
+  state = currentId ? await loadState(currentId) : null;
+  if (!state && roster.length) {
+    state = await loadState(roster[0].id);
+    if (state) localStorage.setItem('stretchCurrentChild', roster[0].id);
+  }
   // no service worker on localhost — local dev must always serve fresh files
   const isLocal = /^(localhost|127\.0\.0\.1|\[::1\])$/.test(location.hostname);
   if ('serviceWorker' in navigator && !isLocal) navigator.serviceWorker.register('./sw.js').catch(() => {});
   if (location.search.includes('intro') || !localStorage.getItem('stretchIntroSeen')) { viewIntro(); return; }
-  if (!state) { viewWelcome(); return; }
+  if (!state) { roster.length ? viewProfiles() : viewWelcome(); return; }
   viewHome();
 }
 
@@ -228,7 +234,7 @@ function viewWelcome() {
         <input id="nm" style="width:100%;font-size:1.4rem;padding:12px;border-radius:12px;border:2px solid #c7d2fe;margin-top:6px" maxlength="14" placeholder="first name">
         <label style="font-weight:700;margin-top:12px;display:block">Your year at school</label>
         <div class="opts" id="yr" style="grid-template-columns:1fr 1fr 1fr">
-          ${[3, 4, 5].map((y) => `<button data-y="${y}" style="${y === 4 ? '' : 'opacity:.85'}">Year&nbsp;${y}</button>`).join('')}
+          ${[1, 2, 3, 4, 5, 6].map((y) => `<button data-y="${y}" style="${y === 4 ? '' : 'opacity:.85'}">Year&nbsp;${y}</button>`).join('')}
         </div>
       </div>
       <button class="big" id="go" disabled style="width:100%">Let's go ➡️</button>
@@ -246,8 +252,39 @@ function viewWelcome() {
   el('go').onclick = async () => {
     state = defaultState(nm.value.trim(), chosenYear);
     await saveState(state);
+    const roster = await loadRoster();
+    roster.push({ id: state.child.id, name: state.child.name, year: state.child.year, created: state.child.created });
+    await saveRoster(roster);
+    localStorage.setItem('stretchCurrentChild', state.child.id);
     viewPlacementIntro();
   };
+}
+
+// profile picker: switch between children on this device
+function viewProfiles() {
+  render(`
+    <div class="view" style="justify-content:center;text-align:center;gap:12px">
+      <div style="font-size:3rem">👧</div>
+      <h1>Who's learning?</h1>
+      <div id="list" style="display:grid;gap:10px;width:100%;max-width:420px;margin:0 auto"></div>
+      <button class="ghost" id="add" style="max-width:260px;margin:0 auto">➕ Add a child</button>
+    </div>`);
+  loadRoster().then((roster) => {
+    el('list').innerHTML = roster.length
+      ? roster.map((c) => `<button class="big" data-id="${c.id}" style="width:100%">${esc(c.name)}<br><span style="font-size:.85rem;font-weight:400;opacity:.8">Year ${c.year}</span></button>`).join('')
+      : '<p class="muted">No children yet — add one below.</p>';
+    el('list').querySelectorAll('[data-id]').forEach((b) => {
+      b.onclick = async () => {
+        const s = await loadState(b.dataset.id);
+        if (!s) { viewWelcome(); return; }
+        state = s;
+        localStorage.setItem('stretchCurrentChild', b.dataset.id);
+        localStorage.setItem('stretchIntroSeen', '1');
+        viewHome();
+      };
+    });
+  });
+  el('add').onclick = () => viewParentGate(() => viewWelcome());
 }
 
 // ---------- placement ----------
@@ -270,13 +307,12 @@ function buildMixedSession(state) {
   const maths = buildDailySession(state).slice(0, 5).map((p) => ({ ...p, subject: 'maths' }));
   const spell = buildSpellingSession(state).slice(0, 2).map((p) => ({ ...p, subject: 'spelling' }));
   const sci = [];
-  PACKS.forEach((p, i) => {
-    if (p.grp !== 'science') return;
+  for (const { p, i } of sciencePacksFor()) {
     for (const f of funRotate(p.facts, funSeen(i), 1)) {
       sci.push({ subject: 'science', item: { kind: 'mcq', conceptId: `sci:${p.id}`, rung: 1, stem: f.quiz.q, options: f.quiz.options, answer: f.quiz.options[f.quiz.a], hint: 'Think about what you know!', explain: `Remember: ${f.text}` } });
     }
     funBumpSeen(i, 1); // rotate science facts for next time
-  });
+  }
   const pools = { maths, spelling: spell, science: sci.slice(0, 2) };
   const order = ['maths', 'spelling', 'maths', 'science', 'maths', 'spelling', 'maths', 'science', 'maths'];
   const plan = [];
@@ -315,6 +351,7 @@ function viewHome() {
       ${!placing && hasScience && !sciDone ? `<button class="big" id="sci" style="width:100%">🔬 Science</button>` : ''}
       ${!funDoneToday ? `<button class="big" id="fun" style="width:100%">🎯 ${PACKS[0].emoji} Learn something fun</button>` : ''}
       <button class="ghost" id="prog" style="max-width:260px;margin:0 auto;font-size:1rem">🌟 My progress</button>
+      <button class="ghost" id="switch" style="max-width:260px;margin:0 auto;font-size:.9rem">👧 Switch child</button>
       <button class="ghost" id="par" style="max-width:260px;margin:0 auto;font-size:1rem">Parent area</button>
     </div>`);
   if (el('chk')) el('chk').onclick = () => {
@@ -327,6 +364,7 @@ function viewHome() {
   if (el('sci')) el('sci').onclick = viewSciencePicker;
   if (el('fun')) el('fun').onclick = () => viewFunPack(0);
   el('prog').onclick = viewKidProgress;
+  el('switch').onclick = viewProfiles;
   el('par').onclick = viewParentGate;
 }
 
@@ -374,9 +412,17 @@ function viewFunPack(pi) {
   el('bk').onclick = p.grp === 'science' ? viewSciencePicker : viewHome;
 }
 
+// science topics appropriate to the child's year (±1 year so there's always content)
+function sciencePacksFor() {
+  const yr = (state.child && state.child.year) || 4;
+  const all = PACKS.map((p, i) => ({ p, i })).filter((x) => x.p.grp === 'science');
+  const near = all.filter(({ p }) => !p.years || p.years.some((y) => Math.abs(y - yr) <= 1));
+  return near.length ? near : all;
+}
+
 // science topic picker (one tap → that unit's facts + questions)
 function viewSciencePicker() {
-  const entries = PACKS.map((p, i) => ({ p, i })).filter((x) => x.p.grp === 'science');
+  const entries = sciencePacksFor();
   render(`
     <div class="view" style="justify-content:center;text-align:center;gap:12px">
       <div style="font-size:3rem">🔬</div>
@@ -515,6 +561,7 @@ function runMission(plan, opts = {}) {
       saveState(state);
       viewDone(fin, spent);
     } else {
+      if (opts.subject === 'spelling') finalizeSpellingPlacement(state, results);
       const fin = finishSession(state, results, opts.subject || 'maths');
       saveState(state);
       viewDone(fin, spent);
@@ -861,7 +908,7 @@ function viewDone(fin, spent) {
 }
 
 // ---------- parent ----------
-function viewParentGate() {
+function viewParentGate(after) {
   const a = Math.floor(Math.random() * 21) + 10, b = Math.floor(Math.random() * 21) + 10;
   render(`
     <div class="view" style="justify-content:center;text-align:center;gap:12px">
@@ -871,7 +918,7 @@ function viewParentGate() {
       <div class="row" style="justify-content:center"><button id="pk" class="good">Enter</button><button id="bk" class="ghost">Back</button></div>
     </div>`);
   el('bk').onclick = viewHome;
-  el('pk').onclick = () => { Number(el('pin').value) === a + b ? viewParent() : (el('pin').value = '', el('pin').placeholder = 'try again'); };
+  el('pk').onclick = () => { Number(el('pin').value) === a + b ? (after ? after() : viewParent()) : (el('pin').value = '', el('pin').placeholder = 'try again'); };
 }
 
 function viewParent() {
@@ -895,8 +942,8 @@ function viewParent() {
       <h3 style="margin:8px 0 4px">Recent sessions</h3>
       <table class="pw">${s.sessions.slice(-7).reverse().map((x) => `<tr><td>${new Date(x.t).toLocaleDateString('en-GB', { weekday: 'short', day: 'numeric', month: 'short' })}</td><td>${x.correct}/${x.total}</td><td>${Math.round(100 * x.correct / x.total)}%</td></tr>`).join('') || '<tr><td class="muted">none yet</td></tr>'}</table>
       <p class="muted" style="font-size:.85rem">Prototype note: this summary, plus coins and streaks, is the stub of the milestone-ledger rewards layer. The maths engine (what's mastered, what's due, what's next) is deliberate and fully local — no AI runs during practice.</p>
-      <p class="muted" style="font-size:.8rem;margin-top:-6px">Version: <b>v0.6.1</b> (if this doesn't say v0.6.1, fully close and reopen the app twice)</p>
-      <div class="row"><button id="exp" class="ghost">Export data (JSON)</button><button id="voicetest" class="ghost">🔊 Voice check</button><button id="introbtn" class="ghost">🎩 Replay intro</button><button id="bn" class="ghost">${state.settings.bonus ? 'Bonus: ON' : 'Bonus: OFF'}</button><button id="rst" class="ghost" style="color:#b91c1c">Reset</button></div>
+      <p class="muted" style="font-size:.8rem;margin-top:-6px">Version: <b>v0.7.0</b> (if this doesn't say v0.7.0, fully close and reopen the app twice)</p>
+      <div class="row"><button id="exp" class="ghost">Export data (JSON)</button><button id="voicetest" class="ghost">🔊 Voice check</button><button id="introbtn" class="ghost">🎩 Replay intro</button><button id="addkid" class="ghost">➕ Add a child</button><button id="bn" class="ghost">${state.settings.bonus ? 'Bonus: ON' : 'Bonus: OFF'}</button><button id="rst" class="ghost" style="color:#b91c1c">Reset</button></div>
       <button id="bk2" style="margin-top:14px">⬅️ Back</button>
     </div>`);
   el('bk2').onclick = viewHome;
@@ -915,9 +962,13 @@ function viewParent() {
   };
   el('introbtn').onclick = () => viewIntro();
   el('bn').onclick = async () => { state.settings.bonus = !state.settings.bonus; await saveState(state); viewParent(); };
+  el('addkid').onclick = () => viewWelcome();
   el('rst').onclick = async () => {
-    if (confirm('Delete all progress on this device? This cannot be undone.')) {
-      await clearAll(); state = null; viewWelcome();
+    if (confirm(`Delete all progress for ${state.child.name} on this device? This cannot be undone.`)) {
+      await clearAll(state.child.id);
+      localStorage.removeItem('stretchCurrentChild');
+      state = null;
+      viewProfiles();
     }
   };
 }

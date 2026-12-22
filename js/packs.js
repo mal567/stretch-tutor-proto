@@ -74,6 +74,7 @@ export const PACKS = [
   {
     id: 'sound',
     grp: 'science',
+    years: [4],
     emoji: '🔊',
     subject: 'science',
     title: 'Sound',
@@ -112,6 +113,7 @@ export const PACKS = [
   {
     id: 'states',
     grp: 'science',
+    years: [4],
     emoji: '🧊',
     subject: 'science',
     title: 'States of Matter',

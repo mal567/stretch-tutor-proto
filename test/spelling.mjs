@@ -1,5 +1,5 @@
 // Spelling pack tests — word lists, item generation, session building.
-import { Y34, Y56, misspellings, makeSpellingItem, buildSpellingSession, recordSpellingResult } from '../js/spelling.js';
+import { Y34, Y56, misspellings, makeSpellingItem, buildSpellingSession, recordSpellingResult, finalizeSpellingPlacement } from '../js/spelling.js';
 import { defaultState, finishSession, sessionsToday } from '../js/engine.js';
 
 let pass = 0, fail = 0;
@@ -33,18 +33,30 @@ for (const w of Y56.slice(0, 20)) {
   ok(it.options.filter((o) => o === it.answer).length === 1, `answer once in options ${w}`);
 }
 
-// session building: 6 items, alternates listen/choose, advances progress
+// first session is a placement probe: 3 words sampled across the list
 const st = defaultState('Speller', 4);
+const probe = buildSpellingSession(st);
+ok(probe.length === 3 && probe.every((p) => p.probe), 'first session is a 3-word placement probe');
+ok(st.spelling.idx === 0, 'probe does not advance progress');
+// score 3/3 → start at 60% of the list
+finalizeSpellingPlacement(st, [true, true, true]);
+ok(st.spelling.placed && st.spelling.idx === Math.floor(Y34.length * 0.6), `placement sets start idx ${st.spelling.idx}`);
+// subsequent sessions: 6 items, alternating, advancing from the placed position
 const s1 = buildSpellingSession(st);
 ok(s1.length === 6, `session size ${s1.length}`);
 ok(s1[0].item.kind === 'text' && s1[1].item.kind === 'mcq', 'alternates listen/choose');
-ok(st.spelling.idx === 6, `progress advanced to ${st.spelling.idx}`);
-const s2 = buildSpellingSession(st);
-ok(s2[0].word === Y34[6], 'next session continues through list');
+const expectedStart = Math.floor(Y34.length * 0.6);
+ok(s1[0].word === Y34[expectedStart], 'session starts at placed position');
+ok(st.spelling.idx === (expectedStart + 6) % Y34.length, `progress advanced to ${st.spelling.idx}`);
+// low score → start near the beginning
+const stLow = defaultState('Low', 4);
+buildSpellingSession(stLow);
+finalizeSpellingPlacement(stLow, [false, false, true]);
+ok(stLow.spelling.idx === Math.floor(Y34.length * 0.15), 'low score starts near beginning');
 // older child gets Y5/6 list
 const stOlder = defaultState('Older', 6);
-buildSpellingSession(stOlder);
-ok(Y56.includes(stOlder.spelling && s2 && buildSpellingSession(stOlder)[0].word), 'Y5/6 list for older child');
+const olderProbe = buildSpellingSession(stOlder);
+ok(Y56.includes(olderProbe[0].word), 'Y5/6 list for older child');
 
 // recording + per-subject daily sessions
 recordSpellingResult(st, s1[0], true);

@@ -64,14 +64,32 @@ export function makeSpellingItem(word, mode) {
 
 // 6 items per session: alternate listen/choose, words advance through the list.
 // Year 4 and below work the Y3/4 list; older children the Y5/6 list.
+// First-ever session is a PLACEMENT probe: 3 words sampled across the list
+// (easy / middle / hardest); finalizeSpellingPlacement sets the start point.
 export function buildSpellingSession(state) {
   state.spelling = state.spelling || { idx: 0, results: {} };
   const year = (state.child && state.child.year) || 4;
   const list = year <= 4 ? Y34 : Y56;
+  if (!state.spelling.placed) {
+    const at = (frac) => list[Math.min(list.length - 1, Math.floor(list.length * frac))];
+    return [0.15, 0.5, 0.85].map((f) => ({ mode: 'new', probe: true, item: makeSpellingItem(at(f), 'choose'), word: at(f) }));
+  }
   const start = state.spelling.idx % list.length;
   const words = Array.from({ length: 6 }, (_, k) => list[(start + k) % list.length]);
   state.spelling.idx = (start + words.length) % list.length;
   return words.map((w, k) => ({ mode: 'new', item: makeSpellingItem(w, k % 2 === 0 ? 'listen' : 'choose'), word: w }));
+}
+
+// Called at the end of the probe session: set the list start point from the score.
+export function finalizeSpellingPlacement(state, results) {
+  if (!state.spelling || state.spelling.placed) return;
+  const year = (state.child && state.child.year) || 4;
+  const list = year <= 4 ? Y34 : Y56;
+  const score = results.filter(Boolean).length;
+  const frac = score >= 3 ? 0.6 : score === 2 ? 0.3 : score === 1 ? 0.15 : 0;
+  state.spelling.idx = Math.floor(list.length * frac);
+  state.spelling.placed = true;
+  state.spelling.placementScore = score;
 }
 
 export function recordSpellingResult(state, planItem, ok) {

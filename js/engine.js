@@ -16,7 +16,7 @@ export const LADDER = [1, 3, 7, 14, 30];
 
 export function defaultState(name, year) {
   const state = {
-    child: { name, year, created: Date.now() },
+    child: { name, year, created: Date.now(), id: `c${Date.now().toString(36)}${Math.floor(Math.random() * 1e6).toString(36)}` },
     placement: { done: false, probes: [] },
     strands: {},      // strandId -> { frontier: conceptId }
     concepts: {},     // conceptId -> { rung, streak, misses, attempts, correct, stability, nextDue, lastSeen, mastered }
