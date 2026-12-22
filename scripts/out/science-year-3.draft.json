@@ -1,0 +1,3352 @@
+{
+  "subject": "science",
+  "year": "year-3",
+  "importedAt": "2026-12-22T13:40:47.323Z",
+  "licence": "OGL-3.0 (Oak National Academy)",
+  "units": [
+    {
+      "unitSlug": "introduction-to-light-and-shadows",
+      "unitTitle": "Introduction to light and shadows",
+      "lessons": [
+        {
+          "lessonSlug": "making-shadows",
+          "lessonTitle": "Making shadows",
+          "items": [
+            {
+              "q": "Alex is classifying materials by how much light they let travel through them. Which groups should he put them into?",
+              "options": [
+                "waterproof and absorbent",
+                "rough and smooth",
+                "opaque, transparent and translucent"
+              ],
+              "a": 2,
+              "lesson": "making-shadows"
+            },
+            {
+              "q": "Which of these statements is true?",
+              "options": [
+                "Opaque materials let some light pass through them.",
+                "Opaque materials let light pass through them.",
+                "Opaque materials do not let light pass through them."
+              ],
+              "a": 2,
+              "lesson": "making-shadows"
+            },
+            {
+              "q": "Which of these images shows an object made from a transparent material?",
+              "options": [
+                "[object Object]",
+                "[object Object]",
+                "[object Object]"
+              ],
+              "a": 0,
+              "lesson": "making-shadows"
+            },
+            {
+              "q": "What kind of material does this image show?",
+              "options": [
+                "transparent",
+                "translucent",
+                "opaque"
+              ],
+              "a": 1,
+              "lesson": "making-shadows"
+            },
+            {
+              "q": "Which of these statements is true?",
+              "options": [
+                "[object Object]",
+                "[object Object]",
+                "[object Object]"
+              ],
+              "a": 0,
+              "lesson": "making-shadows"
+            },
+            {
+              "q": "A shadow is formed on a surface when an object blocks ...",
+              "options": [
+                "heat.",
+                "water.",
+                "light."
+              ],
+              "a": 2,
+              "lesson": "making-shadows"
+            },
+            {
+              "q": "Which of these images shows a shadow?",
+              "options": [
+                "[object Object]",
+                "[object Object]",
+                "[object Object]"
+              ],
+              "a": 0,
+              "lesson": "making-shadows"
+            },
+            {
+              "q": "Which of these objects is made from an opaque material?",
+              "options": [
+                "[object Object]",
+                "[object Object]",
+                "[object Object]"
+              ],
+              "a": 0,
+              "lesson": "making-shadows"
+            },
+            {
+              "q": "The shape of a shadow depends on ...",
+              "options": [
+                "the size of the object that is blocking the light.",
+                "the colour of the object that is blocking the light.",
+                "the shape of the object that is blocking the light."
+              ],
+              "a": 2,
+              "lesson": "making-shadows"
+            }
+          ]
+        },
+        {
+          "lessonSlug": "reflected-light-plan",
+          "lessonTitle": "Reflected light: plan",
+          "items": [
+            {
+              "q": "How are shadows created?",
+              "options": [
+                "When an object reflects light from a light source.",
+                "When an object blocks heat from a heat source.",
+                "When an object blocks light from a light source."
+              ],
+              "a": 2,
+              "lesson": "reflected-light-plan"
+            },
+            {
+              "q": "Objects made of which kind of material make the darkest shadows?",
+              "options": [
+                "transparent",
+                "opaque",
+                "translucent"
+              ],
+              "a": 1,
+              "lesson": "reflected-light-plan"
+            },
+            {
+              "q": "What is a surface?",
+              "options": [
+                "A surface is the top or outside layer of something.",
+                "A surface is underneath something.",
+                "A surface is the inside of something."
+              ],
+              "a": 0,
+              "lesson": "reflected-light-plan"
+            },
+            {
+              "q": "What happens to an object's shadow when the object moves further away from a light source?",
+              "options": [
+                "It gets smaller.",
+                "It stays the same.",
+                "It gets bigger."
+              ],
+              "a": 0,
+              "lesson": "reflected-light-plan"
+            },
+            {
+              "q": "Which word describes data that repeats in a recognisable way?",
+              "options": [
+                "a conclusion",
+                "a prediction",
+                "a pattern"
+              ],
+              "a": 2,
+              "lesson": "reflected-light-plan"
+            },
+            {
+              "q": "Why is it important for scientists to record the results of an investigation?",
+              "options": [
+                "So they know what equipment they need.",
+                "So they can share their results.",
+                "So they can make a prediction."
+              ],
+              "a": 1,
+              "lesson": "reflected-light-plan"
+            },
+            {
+              "q": "Reflection happens when ...",
+              "options": [
+                "light is blocked by a material.",
+                "light bounces off a surface.",
+                "light travels through a material."
+              ],
+              "a": 1,
+              "lesson": "reflected-light-plan"
+            },
+            {
+              "q": "What is the surface of a material?",
+              "options": [
+                "The inside of a material.",
+                "The top or outside layer of a material.",
+                "The underneath of a material."
+              ],
+              "a": 1,
+              "lesson": "reflected-light-plan"
+            },
+            {
+              "q": "When light travels towards a surface and bounces off it, this is called ...",
+              "options": [
+                "reflected light.",
+                "respected light.",
+                "elected light."
+              ],
+              "a": 0,
+              "lesson": "reflected-light-plan"
+            },
+            {
+              "q": "Which of these images shows a data logger?",
+              "options": [
+                "[object Object]",
+                "[object Object]",
+                "[object Object]"
+              ],
+              "a": 0,
+              "lesson": "reflected-light-plan"
+            },
+            {
+              "q": "What do data loggers do?",
+              "options": [
+                "record data",
+                "calculate results",
+                "present data"
+              ],
+              "a": 0,
+              "lesson": "reflected-light-plan"
+            }
+          ]
+        },
+        {
+          "lessonSlug": "opaque-transparent-and-translucent",
+          "lessonTitle": "Opaque, transparent and translucent",
+          "items": [
+            {
+              "q": "Which of these is a material?",
+              "options": [
+                "[object Object]",
+                "[object Object]",
+                "[object Object]"
+              ],
+              "a": 0,
+              "lesson": "opaque-transparent-and-translucent"
+            },
+            {
+              "q": "What material is the see-through part of a window made from?",
+              "options": [
+                "wood",
+                "metal",
+                "glass",
+                "plastic"
+              ],
+              "a": 2,
+              "lesson": "opaque-transparent-and-translucent"
+            },
+            {
+              "q": "Which of these objects is made from a material that won't let light through?",
+              "options": [
+                "[object Object]",
+                "[object Object]",
+                "[object Object]"
+              ],
+              "a": 0,
+              "lesson": "opaque-transparent-and-translucent"
+            },
+            {
+              "q": "Materials that we can see through are good for making ...",
+              "options": [
+                "curtains.",
+                "clothes.",
+                "glasses lenses."
+              ],
+              "a": 2,
+              "lesson": "opaque-transparent-and-translucent"
+            },
+            {
+              "q": "Materials that don't let any light through are useful for making ...",
+              "options": [
+                "walls.",
+                "light bulbs.",
+                "windows."
+              ],
+              "a": 0,
+              "lesson": "opaque-transparent-and-translucent"
+            },
+            {
+              "q": "When we put materials into groups, which science skill are we using?",
+              "options": [
+                "testing",
+                "researching",
+                "classifying"
+              ],
+              "a": 2,
+              "lesson": "opaque-transparent-and-translucent"
+            },
+            {
+              "q": "When we classify materials, what do we do?",
+              "options": [
+                "measure them",
+                "count them",
+                "sort them into groups"
+              ],
+              "a": 2,
+              "lesson": "opaque-transparent-and-translucent"
+            },
+            {
+              "q": "Opaque materials ...",
+              "options": [
+                "do not let light pass through them.",
+                "let light pass through them.",
+                "let some light pass through them."
+              ],
+              "a": 0,
+              "lesson": "opaque-transparent-and-translucent"
+            },
+            {
+              "q": "Which of these objects is made from an opaque material?",
+              "options": [
+                "[object Object]",
+                "[object Object]",
+                "[object Object]"
+              ],
+              "a": 0,
+              "lesson": "opaque-transparent-and-translucent"
+            },
+            {
+              "q": "Which of these statements about transparent materials is true?",
+              "options": [
+                "We can see objects clearly through transparent materials.",
+                "We can see objects through transparent materials but not clearly.",
+                "We cannot see objects through transparent materials."
+              ],
+              "a": 0,
+              "lesson": "opaque-transparent-and-translucent"
+            },
+            {
+              "q": "Which image shows an object made from a translucent material?",
+              "options": [
+                "[object Object]",
+                "[object Object]",
+                "[object Object]"
+              ],
+              "a": 0,
+              "lesson": "opaque-transparent-and-translucent"
+            },
+            {
+              "q": "Can objects be seen through translucent materials?",
+              "options": [
+                "[object Object]",
+                "[object Object]",
+                "[object Object]"
+              ],
+              "a": 0,
+              "lesson": "opaque-transparent-and-translucent"
+            }
+          ]
+        },
+        {
+          "lessonSlug": "protecting-our-eyes-from-the-sun-plan",
+          "lessonTitle": "Protecting our eyes from the Sun: plan",
+          "items": [
+            {
+              "q": "Which of these is a light source?",
+              "options": [
+                "water",
+                "soil",
+                "fire"
+              ],
+              "a": 2,
+              "lesson": "protecting-our-eyes-from-the-sun-plan"
+            },
+            {
+              "q": "Which of these statements is true?",
+              "options": [
+                "All light sources are made by humans.",
+                "Some light sources are made by humans.",
+                "No light sources are made by humans."
+              ],
+              "a": 1,
+              "lesson": "protecting-our-eyes-from-the-sun-plan"
+            },
+            {
+              "q": "Which of these is a natural light source?",
+              "options": [
+                "jellyfish",
+                "street light",
+                "torch"
+              ],
+              "a": 0,
+              "lesson": "protecting-our-eyes-from-the-sun-plan"
+            },
+            {
+              "q": "Which of these is not a light source?",
+              "options": [
+                "the Sun",
+                "the Moon",
+                "stars"
+              ],
+              "a": 1,
+              "lesson": "protecting-our-eyes-from-the-sun-plan"
+            },
+            {
+              "q": "Which statement is true?",
+              "options": [
+                "Living things can survive without heat and light from the Sun.",
+                "Living things cannot survive without heat and light from the Sun.",
+                "Only humans need heat and light from the Sun."
+              ],
+              "a": 1,
+              "lesson": "protecting-our-eyes-from-the-sun-plan"
+            },
+            {
+              "q": "Ultraviolet (UV) light can be dangerous. Where does it come from?",
+              "options": [
+                "the Sun",
+                "the Moon",
+                "the sea"
+              ],
+              "a": 0,
+              "lesson": "protecting-our-eyes-from-the-sun-plan"
+            },
+            {
+              "q": "Which of these can protect our eyes from UV light?",
+              "options": [
+                "[object Object]",
+                "[object Object]",
+                "[object Object]"
+              ],
+              "a": 0,
+              "lesson": "protecting-our-eyes-from-the-sun-plan"
+            },
+            {
+              "q": "What does protect mean?",
+              "options": [
+                "Keeping something in a dark place.",
+                "Keeping something safe from harm.",
+                "Keeping something even if it is broken."
+              ],
+              "a": 1,
+              "lesson": "protecting-our-eyes-from-the-sun-plan"
+            },
+            {
+              "q": "When is it safe to look at the Sun?",
+              "options": [
+                "If you are wearing sunglasses.",
+                "It is never safe to look at the Sun.",
+                "If it is a cloudy day."
+              ],
+              "a": 1,
+              "lesson": "protecting-our-eyes-from-the-sun-plan"
+            },
+            {
+              "q": "How can Alex find out which sunglasses will provide the best protection from UV light?",
+              "options": [
+                "Alex can plan an enquiry and test different sunglasses.",
+                "Alex can sort sunglasses into different sizes.",
+                "Alex can read a book about the Sun."
+              ],
+              "a": 0,
+              "lesson": "protecting-our-eyes-from-the-sun-plan"
+            }
+          ]
+        },
+        {
+          "lessonSlug": "reflected-light-do-and-review",
+          "lessonTitle": "Reflected light: do and review",
+          "items": [
+            {
+              "q": "When light is reflected, it ...",
+              "options": [
+                "hits a surface and disappears.",
+                "hits a surface and bounces off.",
+                "hits a surface and creates a shadow."
+              ],
+              "a": 1,
+              "lesson": "reflected-light-do-and-review"
+            },
+            {
+              "q": "Which of these can we use to record how much light there is?",
+              "options": [
+                "[object Object]",
+                "[object Object]",
+                "[object Object]"
+              ],
+              "a": 0,
+              "lesson": "reflected-light-do-and-review"
+            },
+            {
+              "q": "Light is measured in ...",
+              "options": [
+                "tux.",
+                "flux.",
+                "lux."
+              ],
+              "a": 2,
+              "lesson": "reflected-light-do-and-review"
+            },
+            {
+              "q": "What is reflected light?",
+              "options": [
+                "Light that has bounced off a surface.",
+                "Light that has been absorbed by a material.",
+                "Light that has travelled through a material."
+              ],
+              "a": 0,
+              "lesson": "reflected-light-do-and-review"
+            },
+            {
+              "q": "What do we use to measure the amount of light?",
+              "options": [
+                "[object Object]",
+                "[object Object]",
+                "[object Object]"
+              ],
+              "a": 0,
+              "lesson": "reflected-light-do-and-review"
+            },
+            {
+              "q": "What are the results of an investigation?",
+              "options": [
+                "How you will do an investigation.",
+                "A plan for an investigation.",
+                "The data you collected during an investigation."
+              ],
+              "a": 2,
+              "lesson": "reflected-light-do-and-review"
+            },
+            {
+              "q": "The results below have been recorded in a .....",
+              "options": [
+                "gragh.",
+                "diagram.",
+                "chart.",
+                "table."
+              ],
+              "a": 3,
+              "lesson": "reflected-light-do-and-review"
+            },
+            {
+              "q": "What kind of materials reflect the most light?",
+              "options": [
+                "Very dull materials such as baking paper.",
+                "Very smooth materials such as mirrors.",
+                "Very dark materials such as black card."
+              ],
+              "a": 1,
+              "lesson": "reflected-light-do-and-review"
+            },
+            {
+              "q": "What do scientists do when they evaluate an investigation?",
+              "options": [
+                "They suggest ways to improve it.",
+                "They do the whole investigation again.",
+                "They choose a different question to answer."
+              ],
+              "a": 0,
+              "lesson": "reflected-light-do-and-review"
+            }
+          ]
+        },
+        {
+          "lessonSlug": "protecting-our-eyes-from-the-sun-do-and-review",
+          "lessonTitle": "Protecting our eyes from the Sun: do and review",
+          "items": [
+            {
+              "q": "Why is the Sun important to humans?",
+              "options": [
+                "It provides UV light which protects our skin.",
+                "It provides the heat and light that humans need to survive.",
+                "It provides water for our rivers and seas."
+              ],
+              "a": 1,
+              "lesson": "protecting-our-eyes-from-the-sun-do-and-review"
+            },
+            {
+              "q": "Why is UV light from the Sun dangerous?",
+              "options": [
+                "It can damage our skin.",
+                "It is very bright.",
+                "It is very hot."
+              ],
+              "a": 0,
+              "lesson": "protecting-our-eyes-from-the-sun-do-and-review"
+            },
+            {
+              "q": "How can we protect our eyes from UV light from the Sun?",
+              "options": [
+                "wearing a long sleeved top",
+                "putting on sun cream",
+                "Wearing sunglasses"
+              ],
+              "a": 2,
+              "lesson": "protecting-our-eyes-from-the-sun-do-and-review"
+            },
+            {
+              "q": "Izzy is wearing sunglasses. She says, \"I can look at the Sun because my sunglasses will protect my eyes.\" Is Izzy correct?",
+              "options": [
+                "Izzy is correct. We can look at the Sun if we are wearing sunglasses.",
+                "Izzy is not correct. It is never safe to look at the Sun.",
+                "Izzy is not correct. We can only look at the Sun if the weather is cloudy."
+              ],
+              "a": 1,
+              "lesson": "protecting-our-eyes-from-the-sun-do-and-review"
+            },
+            {
+              "q": "What does damage mean?",
+              "options": [
+                "Something is planned or mapped out.",
+                "Something is kept safe.",
+                "Something is harmed or spoiled."
+              ],
+              "a": 2,
+              "lesson": "protecting-our-eyes-from-the-sun-do-and-review"
+            },
+            {
+              "q": "Alex wants to find out which sunglasses provide the most protection from UV light. What should he do?",
+              "options": [
+                "Test pairs of sunglasses to find out which let the least UV light through them.",
+                "Test pairs of sunglasses to find out which are magnetic.",
+                "Test pairs of sunglasses to find out which is made of the strongest material."
+              ],
+              "a": 0,
+              "lesson": "protecting-our-eyes-from-the-sun-do-and-review"
+            },
+            {
+              "q": "What does the UV index tell us?",
+              "options": [
+                "How much rain there is.",
+                "How strong UV rays from the Sun are.",
+                "How hot it is."
+              ],
+              "a": 1,
+              "lesson": "protecting-our-eyes-from-the-sun-do-and-review"
+            },
+            {
+              "q": "What does exposed mean?",
+              "options": [
+                "Putting or leaving something in a hot place.",
+                "Putting or leaving something in a dark place.",
+                "Putting or leaving something in an unprotected place."
+              ],
+              "a": 2,
+              "lesson": "protecting-our-eyes-from-the-sun-do-and-review"
+            },
+            {
+              "q": "What happens to UV beads when they are exposed to UV light from the Sun?",
+              "options": [
+                "They change colour.",
+                "They change shape.",
+                "They get smaller."
+              ],
+              "a": 0,
+              "lesson": "protecting-our-eyes-from-the-sun-do-and-review"
+            },
+            {
+              "q": "Which skill do we use when comparing UV beads before and after they have been exposed to the Sun?",
+              "options": [
+                "counting",
+                "observing",
+                "researching"
+              ],
+              "a": 1,
+              "lesson": "protecting-our-eyes-from-the-sun-do-and-review"
+            },
+            {
+              "q": "Which word means looking again at what you have done?",
+              "options": [
+                "revolt",
+                "revenge",
+                "review"
+              ],
+              "a": 2,
+              "lesson": "protecting-our-eyes-from-the-sun-do-and-review"
+            },
+            {
+              "q": "Izzy and Alex review their enquiry and explain what their results mean. This is called ...",
+              "options": [
+                "a connection.",
+                "a conclusion.",
+                "a construction."
+              ],
+              "a": 1,
+              "lesson": "protecting-our-eyes-from-the-sun-do-and-review"
+            }
+          ]
+        },
+        {
+          "lessonSlug": "light-pollution-non-statutory",
+          "lessonTitle": "Light pollution (non-statutory Climate Change & Sustainability)",
+          "items": [
+            {
+              "q": "Which of these is a natural light source?",
+              "options": [
+                "the Sun",
+                "a torch",
+                "a ceiling light"
+              ],
+              "a": 0,
+              "lesson": "light-pollution-non-statutory"
+            },
+            {
+              "q": "Which of these is a human-made light source?",
+              "options": [
+                "lightning",
+                "a florescent jellyfish",
+                "car lights"
+              ],
+              "a": 2,
+              "lesson": "light-pollution-non-statutory"
+            },
+            {
+              "q": "Which of these statements is true?",
+              "options": [
+                "Humans can see the same when it is dark as when it is light.",
+                "Humans can see in the dark once their eyes have got used to it.",
+                "Humans cannot see in the dark."
+              ],
+              "a": 2,
+              "lesson": "light-pollution-non-statutory"
+            },
+            {
+              "q": "The presence of too much human-made light at night is called ...",
+              "options": [
+                "light evolution.",
+                "light pollution.",
+                "light solution."
+              ],
+              "a": 1,
+              "lesson": "light-pollution-non-statutory"
+            },
+            {
+              "q": "Which of these images shows an urban area, where a greater population will create more light pollution?",
+              "options": [
+                "[object Object]",
+                "[object Object]",
+                "[object Object]"
+              ],
+              "a": 0,
+              "lesson": "light-pollution-non-statutory"
+            },
+            {
+              "q": "Which of these images shows a rural area?",
+              "options": [
+                "[object Object]",
+                "[object Object]",
+                "[object Object]"
+              ],
+              "a": 0,
+              "lesson": "light-pollution-non-statutory"
+            },
+            {
+              "q": "What is the name of some areas of the UK that have little or no light pollution?",
+              "options": [
+                "'Dark Sky' sites",
+                "'Dark Night' sites",
+                "'Starry Sky' sites"
+              ],
+              "a": 0,
+              "lesson": "light-pollution-non-statutory"
+            },
+            {
+              "q": "Why do some organisations campaign to tackle light pollution?",
+              "options": [
+                "To improve our view of the night sky and help animals sense when it is night.",
+                "To increase light pollution in rural areas.",
+                "To reduce the number of nocturnal animals."
+              ],
+              "a": 0,
+              "lesson": "light-pollution-non-statutory"
+            }
+          ]
+        },
+        {
+          "lessonSlug": "shadow-size-plan",
+          "lessonTitle": "Shadow size: plan",
+          "items": [
+            {
+              "q": "What happens when light falls on some objects?",
+              "options": [
+                "A dark shape is formed on the other side of the light source.",
+                "A dark shape is formed between the light source and the object.",
+                "A dark shape is formed on the other side of the object."
+              ],
+              "a": 2,
+              "lesson": "shadow-size-plan"
+            },
+            {
+              "q": "What is a shadow?",
+              "options": [
+                "A dark shape that is formed when an object blocks light.",
+                "A dark shape that is formed when an object blocks heat.",
+                "A dark shape that is formed when an object blocks water."
+              ],
+              "a": 0,
+              "lesson": "shadow-size-plan"
+            },
+            {
+              "q": "Which of these statements is correct?",
+              "options": [
+                "Opaque materials allow some light to pass through them.",
+                "Opaque materials do not allow light to pass through them.",
+                "Opaque materials allow all light to pass through them."
+              ],
+              "a": 1,
+              "lesson": "shadow-size-plan"
+            },
+            {
+              "q": "What is a light source?",
+              "options": [
+                "A light source is something that produces its own food.",
+                "A light source is something that produces its own heat.",
+                "A light source is something that produces its own light."
+              ],
+              "a": 2,
+              "lesson": "shadow-size-plan"
+            },
+            {
+              "q": "Which of these images shows the shadow of a mug?",
+              "options": [
+                "[object Object]",
+                "[object Object]",
+                "[object Object]"
+              ],
+              "a": 0,
+              "lesson": "shadow-size-plan"
+            },
+            {
+              "q": "How are shadows formed?",
+              "options": [
+                "Shadows are formed when heat is blocked by an object.",
+                "Shadows are formed when light is blocked by an object.",
+                "Shadows are formed when water is blocked by an object."
+              ],
+              "a": 1,
+              "lesson": "shadow-size-plan"
+            },
+            {
+              "q": "The size of a shadow changes depending on ...",
+              "options": [
+                "the distance of the object from the light source.",
+                "the size of the light source.",
+                "the brightness of the light source."
+              ],
+              "a": 0,
+              "lesson": "shadow-size-plan"
+            },
+            {
+              "q": "Why do scientists plan investigations?",
+              "options": [
+                "to answer questions",
+                "to record results",
+                "to test things"
+              ],
+              "a": 0,
+              "lesson": "shadow-size-plan"
+            },
+            {
+              "q": "A fair test investigation ...",
+              "options": [
+                "involves changing lots of things.",
+                "involves changing one thing and measuring another.",
+                "involves keeping everything the same."
+              ],
+              "a": 1,
+              "lesson": "shadow-size-plan"
+            }
+          ]
+        },
+        {
+          "lessonSlug": "light-and-seeing",
+          "lessonTitle": "Light and seeing",
+          "items": [
+            {
+              "q": "Which word describes a material that lets light pass through it?",
+              "options": [
+                "opaque",
+                "smooth",
+                "transparent"
+              ],
+              "a": 2,
+              "lesson": "light-and-seeing"
+            },
+            {
+              "q": "Which word describes a material that does not let light pass through it?",
+              "options": [
+                "transparent",
+                "opaque",
+                "waterproof"
+              ],
+              "a": 1,
+              "lesson": "light-and-seeing"
+            },
+            {
+              "q": "In summer the day length is ...",
+              "options": [
+                "shorter.",
+                "the same as every other season.",
+                "longer."
+              ],
+              "a": 2,
+              "lesson": "light-and-seeing"
+            },
+            {
+              "q": "Which of these images shows shadows?",
+              "options": [
+                "[object Object]",
+                "[object Object]",
+                "[object Object]"
+              ],
+              "a": 0,
+              "lesson": "light-and-seeing"
+            },
+            {
+              "q": "Which body part do humans use to see?",
+              "options": [
+                "[object Object]",
+                "[object Object]",
+                "[object Object]"
+              ],
+              "a": 0,
+              "lesson": "light-and-seeing"
+            },
+            {
+              "q": "What do humans need to be able to see?",
+              "options": [
+                "smell",
+                "light",
+                "noise"
+              ],
+              "a": 1,
+              "lesson": "light-and-seeing"
+            },
+            {
+              "q": "Which sense do humans use when they look at things?",
+              "options": [
+                "taste",
+                "sight",
+                "touch"
+              ],
+              "a": 1,
+              "lesson": "light-and-seeing"
+            },
+            {
+              "q": "When it is dark, there is ...",
+              "options": [
+                "no light.",
+                "a lot of light.",
+                "a little light."
+              ],
+              "a": 0,
+              "lesson": "light-and-seeing"
+            },
+            {
+              "q": "Which image shows total darkness?",
+              "options": [
+                "[object Object]",
+                "[object Object]",
+                "[object Object]"
+              ],
+              "a": 0,
+              "lesson": "light-and-seeing"
+            }
+          ]
+        },
+        {
+          "lessonSlug": "shadow-size-do",
+          "lessonTitle": "Shadow size: do",
+          "items": [
+            {
+              "q": "Shadows are formed when ...",
+              "options": [
+                "there is no light.",
+                "light is blocked by an object.",
+                "light passes through an object."
+              ],
+              "a": 1,
+              "lesson": "shadow-size-do"
+            },
+            {
+              "q": "Which of these is not a light source?",
+              "options": [
+                "a lamp",
+                "a torch",
+                "kitchen foil"
+              ],
+              "a": 2,
+              "lesson": "shadow-size-do"
+            },
+            {
+              "q": "The distance between an object and a light source changes ...",
+              "options": [
+                "the size of a shadow.",
+                "the shape of a shadow.",
+                "the colour of a shadow."
+              ],
+              "a": 0,
+              "lesson": "shadow-size-do"
+            },
+            {
+              "q": "How can scientists find the answers to questions?",
+              "options": [
+                "by planning and carrying out an investigation",
+                "by asking questions",
+                "by sorting objects into groups"
+              ],
+              "a": 0,
+              "lesson": "shadow-size-do"
+            },
+            {
+              "q": "What do we call an investigation where only one thing is changed to find its effect on another thing that is measured, and all other things are kept the same?",
+              "options": [
+                "grouping",
+                "fair test",
+                "researching"
+              ],
+              "a": 1,
+              "lesson": "shadow-size-do"
+            },
+            {
+              "q": "Which kind of material produces the darkest shadows?",
+              "options": [
+                "The darkest shadows are formed when a transparent object blocks the light.",
+                "The darkest shadows are formed when a translucent object blocks the light.",
+                "The darkest shadows are formed when an opaque object blocks the light."
+              ],
+              "a": 2,
+              "lesson": "shadow-size-do"
+            },
+            {
+              "q": "Which statement is true?",
+              "options": [
+                "Shadows do not change size.",
+                "Shadows change size if the light source is changed.",
+                "Shadows change size if an object is moved further away from a light source."
+              ],
+              "a": 2,
+              "lesson": "shadow-size-do"
+            },
+            {
+              "q": "Which of these can be used to measure the size of a shadow?",
+              "options": [
+                "a measuring jug",
+                "a stopwatch",
+                "a ruler"
+              ],
+              "a": 2,
+              "lesson": "shadow-size-do"
+            },
+            {
+              "q": "What is distance?",
+              "options": [
+                "How far away something is.",
+                "How heavy something is.",
+                "How bright something is."
+              ],
+              "a": 0,
+              "lesson": "shadow-size-do"
+            },
+            {
+              "q": "What do scientists use to record the results of an investigation?",
+              "options": [
+                "a plan",
+                "a chair",
+                "a table"
+              ],
+              "a": 2,
+              "lesson": "shadow-size-do"
+            },
+            {
+              "q": "Why do scientists put a heading at the top of each column in a table?",
+              "options": [
+                "to practice spelling useful words",
+                "to make the table look good",
+                "to help people understand the information"
+              ],
+              "a": 2,
+              "lesson": "shadow-size-do"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "unitSlug": "what-plants-do-and-what-they-need",
+      "unitTitle": "What plants do and what they need",
+      "lessons": [
+        {
+          "lessonSlug": "the-function-of-roots",
+          "lessonTitle": "The function of roots",
+          "items": [
+            {
+              "q": "What is the name for this part of the plant?",
+              "options": [
+                "roots",
+                "shoots",
+                "stem",
+                "nutrients"
+              ],
+              "a": 0,
+              "lesson": "the-function-of-roots"
+            },
+            {
+              "q": "What are nutrients?",
+              "options": [
+                "different types of soil",
+                "materials that can only be found in food",
+                "substances that plants and animals need to grow"
+              ],
+              "a": 2,
+              "lesson": "the-function-of-roots"
+            },
+            {
+              "q": "When scientists look closely at something and use their other senses to notice things about it, this is called making …",
+              "options": [
+                "investigations.",
+                "conclusions.",
+                "predictions.",
+                "observations."
+              ],
+              "a": 3,
+              "lesson": "the-function-of-roots"
+            },
+            {
+              "q": "What is the function of something?",
+              "options": [
+                "its name",
+                "its location or place",
+                "its task or purpose"
+              ],
+              "a": 2,
+              "lesson": "the-function-of-roots"
+            },
+            {
+              "q": "Where do the roots of a plant usually grow?",
+              "options": [
+                "at the bottom of the plant below the surface of the soil",
+                "at the top of the plant",
+                "around the stem of the plant"
+              ],
+              "a": 0,
+              "lesson": "the-function-of-roots"
+            },
+            {
+              "q": "How do roots take in water and nutrients from the soil?",
+              "options": [
+                "They suck them up.",
+                "They drink them.",
+                "They eat them.",
+                "They absorb them."
+              ],
+              "a": 3,
+              "lesson": "the-function-of-roots"
+            },
+            {
+              "q": "Which of these is not a function of roots?",
+              "options": [
+                "providing support for the plant by anchoring it in the soil",
+                "absorbing water and nutrients from the soil",
+                "making food for the plant"
+              ],
+              "a": 2,
+              "lesson": "the-function-of-roots"
+            },
+            {
+              "q": "Many roots are covered in tiny hairs. Why do they have these hairs?",
+              "options": [
+                "so they can look attractive to animals living under the soil",
+                "so they can absorb as much water as possible",
+                "so they can make food for the plant"
+              ],
+              "a": 1,
+              "lesson": "the-function-of-roots"
+            },
+            {
+              "q": "Andeep wants to make a model plant with roots that absorb water like real roots. What would be the best thing for him to use for the roots?",
+              "options": [
+                "[object Object]",
+                "[object Object]",
+                "[object Object]"
+              ],
+              "a": 0,
+              "lesson": "the-function-of-roots"
+            }
+          ]
+        },
+        {
+          "lessonSlug": "the-function-of-flowers",
+          "lessonTitle": "The function of flowers",
+          "items": [
+            {
+              "q": "What is the name of this part of the plant?",
+              "options": [
+                "stem",
+                "root",
+                "flower",
+                "leaf"
+              ],
+              "a": 2,
+              "lesson": "the-function-of-flowers"
+            },
+            {
+              "q": "Which of these is not a flower?",
+              "options": [
+                "[object Object]",
+                "[object Object]",
+                "[object Object]",
+                "[object Object]"
+              ],
+              "a": 0,
+              "lesson": "the-function-of-flowers"
+            },
+            {
+              "q": "What is a life cycle?",
+              "options": [
+                "the way a living thing changes as it ages",
+                "the amount of time a living thing is alive after it is born",
+                "what happens to an animal’s body after it dies",
+                "the way an animal is born"
+              ],
+              "a": 0,
+              "lesson": "the-function-of-flowers"
+            },
+            {
+              "q": "Plants with green leaves are very common. What does it mean if something is common?",
+              "options": [
+                "there are a lot of them",
+                "we know a lot of information about them",
+                "we don’t know much about them",
+                "there are very few of them"
+              ],
+              "a": 0,
+              "lesson": "the-function-of-flowers"
+            },
+            {
+              "q": "The function of flowers is to …",
+              "options": [
+                "allow the plant to make food for itself.",
+                "absorb water and nutrients from the soil.",
+                "allow the plant to reproduce.",
+                "store water and nutrients for the rest of the plant."
+              ],
+              "a": 2,
+              "lesson": "the-function-of-flowers"
+            },
+            {
+              "q": "How can we find out about which flower colours are most common in our local area?",
+              "options": [
+                "reading a book about how to grow flowers",
+                "carrying out a flower colour survey",
+                "carrying out a comparative test"
+              ],
+              "a": 1,
+              "lesson": "the-function-of-flowers"
+            },
+            {
+              "q": "Pollination happens when …",
+              "options": [
+                "pollen is made by the male parts of a flower.",
+                "pollen is transferred from the male parts of a flower to the female part.",
+                "pollen is moved from the male parts of a flower to the leaves."
+              ],
+              "a": 1,
+              "lesson": "the-function-of-flowers"
+            },
+            {
+              "q": "Why are flower petals often brightly coloured?",
+              "options": [
+                "so they are less likely to get trampled on by large animals",
+                "so it is easier for small animals to find them and pollinate them",
+                "so they look beautiful to humans"
+              ],
+              "a": 1,
+              "lesson": "the-function-of-flowers"
+            }
+          ]
+        },
+        {
+          "lessonSlug": "comparing-what-plants-need-in-different-habitats",
+          "lessonTitle": "Comparing what plants need in different habitats",
+          "items": [
+            {
+              "q": "What is a habitat?",
+              "options": [
+                "the bed or nest an animal sleeps in",
+                "the place where a plant or animal lives",
+                "the time an animal goes to sleep over winter"
+              ],
+              "a": 1,
+              "lesson": "comparing-what-plants-need-in-different-habitats"
+            },
+            {
+              "q": "Which of these habitats has very cold temperatures?",
+              "options": [
+                "[object Object]",
+                "[object Object]",
+                "[object Object]"
+              ],
+              "a": 0,
+              "lesson": "comparing-what-plants-need-in-different-habitats"
+            },
+            {
+              "q": "Which of these habitats has very hot, dry conditions?",
+              "options": [
+                "[object Object]",
+                "[object Object]",
+                "[object Object]"
+              ],
+              "a": 0,
+              "lesson": "comparing-what-plants-need-in-different-habitats"
+            },
+            {
+              "q": "Plants have certain requirements to survive and grow. What are requirements?",
+              "options": [
+                "things that they need",
+                "tests they have to pass",
+                "places they can grow"
+              ],
+              "a": 0,
+              "lesson": "comparing-what-plants-need-in-different-habitats"
+            },
+            {
+              "q": "What does it mean for something to vary?",
+              "options": [
+                "it takes a lot of time",
+                "it is very unusual",
+                "it is always the same",
+                "it can be different"
+              ],
+              "a": 3,
+              "lesson": "comparing-what-plants-need-in-different-habitats"
+            },
+            {
+              "q": "A good habitat for a plant provides the right combination of air, light, water, nutrients from the soil and …",
+              "options": [
+                "room to grow.",
+                "food to eat.",
+                "a nice plant pot."
+              ],
+              "a": 0,
+              "lesson": "comparing-what-plants-need-in-different-habitats"
+            },
+            {
+              "q": "This plant needs very little water and hot temperatures. Which habitat would best meet its requirements?",
+              "options": [
+                "Arctic",
+                "desert",
+                "pond"
+              ],
+              "a": 1,
+              "lesson": "comparing-what-plants-need-in-different-habitats"
+            },
+            {
+              "q": "This plant needs lots of water and can survive in cool and warm temperatures. Which habitat would best meet its requirements?",
+              "options": [
+                "Arctic",
+                "pond",
+                "desert"
+              ],
+              "a": 1,
+              "lesson": "comparing-what-plants-need-in-different-habitats"
+            },
+            {
+              "q": "Which statement is correct?",
+              "options": [
+                "All plants need exactly the same things.",
+                "All plants need humans to look after them.",
+                "The requirements of plants vary from plant to plant."
+              ],
+              "a": 2,
+              "lesson": "comparing-what-plants-need-in-different-habitats"
+            },
+            {
+              "q": "Many types of plant can only survive in certain habitats. Why can’t they survive in all types of habitat?",
+              "options": [
+                "Because plants don’t like some habitats.",
+                "Because some habitats don’t have any bees for pollination.",
+                "Because different habitats provide different conditions for plants."
+              ],
+              "a": 2,
+              "lesson": "comparing-what-plants-need-in-different-habitats"
+            }
+          ]
+        },
+        {
+          "lessonSlug": "what-plants-need-review",
+          "lessonTitle": "What plants need: review",
+          "items": [
+            {
+              "q": "A question is a type of sentence that…",
+              "options": [
+                "asks something.",
+                "explains something.",
+                "tells us what to do."
+              ],
+              "a": 0,
+              "lesson": "what-plants-need-review"
+            },
+            {
+              "q": "When scientists look at their enquiries and take measurements, it is called making…",
+              "options": [
+                "observations.",
+                "conclusions.",
+                "predictions.",
+                "questions."
+              ],
+              "a": 0,
+              "lesson": "what-plants-need-review"
+            },
+            {
+              "q": "What does it mean to record something?",
+              "options": [
+                "To explain where something is so it can be found by others.",
+                "To keep information so that it can be passed on to others.",
+                "To put it into a group so it can be identified by others."
+              ],
+              "a": 1,
+              "lesson": "what-plants-need-review"
+            },
+            {
+              "q": "When scientists carry out a comparative test, they…",
+              "options": [
+                "compare ideas with each other to choose the best method.",
+                "use secondary sources to learn more about something.",
+                "change one variable and measure another."
+              ],
+              "a": 2,
+              "lesson": "what-plants-need-review"
+            },
+            {
+              "q": "What is the name for this type of picture which we can use to show information about something?",
+              "options": [
+                "diagram",
+                "photograph",
+                "chart"
+              ],
+              "a": 0,
+              "lesson": "what-plants-need-review"
+            },
+            {
+              "q": "Which of these is a diagram?",
+              "options": [
+                "[object Object]",
+                "[object Object]",
+                "[object Object]"
+              ],
+              "a": 0,
+              "lesson": "what-plants-need-review"
+            },
+            {
+              "q": "Scientists gather and record __________ in a variety of ways to help in answering questions.",
+              "options": [
+                "data",
+                "equipment",
+                "guesses"
+              ],
+              "a": 0,
+              "lesson": "what-plants-need-review"
+            },
+            {
+              "q": "Alex is investigating what happens to a plant with no water. Here is his data so far. What would be a sensible prediction for his plant without water?",
+              "options": [
+                "It won’t grow at all.",
+                "It will grow taller than his plant with water.",
+                "It will grow many leaves and flowers."
+              ],
+              "a": 0,
+              "lesson": "what-plants-need-review"
+            }
+          ]
+        },
+        {
+          "lessonSlug": "how-water-is-transported-in-plants",
+          "lessonTitle": "How water is transported  in plants",
+          "items": [
+            {
+              "q": "What is the name of this part of the plant?",
+              "options": [
+                "stem",
+                "leaf",
+                "root",
+                "flower"
+              ],
+              "a": 0,
+              "lesson": "how-water-is-transported-in-plants"
+            },
+            {
+              "q": "Which of these is not a plant stem?",
+              "options": [
+                "[object Object]",
+                "[object Object]",
+                "[object Object]",
+                "[object Object]"
+              ],
+              "a": 0,
+              "lesson": "how-water-is-transported-in-plants"
+            },
+            {
+              "q": "What does it mean to absorb something?",
+              "options": [
+                "to soak it up",
+                "to clean it up",
+                "to release it into soil"
+              ],
+              "a": 0,
+              "lesson": "how-water-is-transported-in-plants"
+            },
+            {
+              "q": "The task, or purpose, of something is called its …",
+              "options": [
+                "location.",
+                "classification.",
+                "function."
+              ],
+              "a": 2,
+              "lesson": "how-water-is-transported-in-plants"
+            },
+            {
+              "q": "The function of leaves on a plant is to …",
+              "options": [
+                "support the plant and keep it upright.",
+                "absorb water for the plant.",
+                "anchor the plant in soil.",
+                "make food for the plant."
+              ],
+              "a": 3,
+              "lesson": "how-water-is-transported-in-plants"
+            },
+            {
+              "q": "How do plants get the water they need?",
+              "options": [
+                "their leaves collect it from the rain",
+                "their roots absorb it from the soil",
+                "their flowers gather it when humans water the plant"
+              ],
+              "a": 1,
+              "lesson": "how-water-is-transported-in-plants"
+            },
+            {
+              "q": "Plants can be ___________ to find out more about how they change.",
+              "options": [
+                "sorted into groups",
+                "observed over time",
+                "given scientific names"
+              ],
+              "a": 1,
+              "lesson": "how-water-is-transported-in-plants"
+            },
+            {
+              "q": "Jun left a celery stalk in water with some red dye. After a few hours, the leaves started to turn red. Why did this happen?",
+              "options": [
+                "The red water moved up through the stem to the leaves.",
+                "The leaves absorbed the red water from the glass.",
+                "Red dye must have been spilled on the leaves when the investigation was set.",
+                "The plant absorbed the red dye from the air around it."
+              ],
+              "a": 0,
+              "lesson": "how-water-is-transported-in-plants"
+            },
+            {
+              "q": "Which of these statements is incorrect?",
+              "options": [
+                "The leaves and flowers of a plant need water.",
+                "Water is absorbed from the soil by roots.",
+                "Water is transported around the plant in the stem.",
+                "Leaves absorb water to keep the plant healthy."
+              ],
+              "a": 3,
+              "lesson": "how-water-is-transported-in-plants"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "unitSlug": "simple-forces-including-magnets",
+      "unitTitle": "Simple forces including magnets",
+      "lessons": [
+        {
+          "lessonSlug": "different-surfaces-plan",
+          "lessonTitle": "Different surfaces: plan",
+          "items": [
+            {
+              "q": "Which of these is not a material?",
+              "options": [
+                "[object Object]",
+                "[object Object]",
+                "[object Object]",
+                "[object Object]"
+              ],
+              "a": 0,
+              "lesson": "different-surfaces-plan"
+            },
+            {
+              "q": "Which of these materials would feel the softest?",
+              "options": [
+                "wet clay",
+                "rock",
+                "wood"
+              ],
+              "a": 0,
+              "lesson": "different-surfaces-plan"
+            },
+            {
+              "q": "How are \"human-made\" materials made?",
+              "options": [
+                "only by plants",
+                "only by men",
+                "only by people",
+                "only by women"
+              ],
+              "a": 2,
+              "lesson": "different-surfaces-plan"
+            },
+            {
+              "q": "Which one of these materials is human-made?",
+              "options": [
+                "[object Object]",
+                "[object Object]",
+                "[object Object]",
+                "[object Object]"
+              ],
+              "a": 0,
+              "lesson": "different-surfaces-plan"
+            },
+            {
+              "q": "Which of these is not a surface?",
+              "options": [
+                "[object Object]",
+                "[object Object]",
+                "[object Object]",
+                "[object Object]"
+              ],
+              "a": 0,
+              "lesson": "different-surfaces-plan"
+            },
+            {
+              "q": "How many things should be changed in a comparative test investigation each time a measurement is made?",
+              "options": [
+                "1",
+                "it does not matter",
+                "0",
+                "2"
+              ],
+              "a": 0,
+              "lesson": "different-surfaces-plan"
+            },
+            {
+              "q": "Which thing would you change if you wanted find out how different types of hat affect the temperature of a person's head?",
+              "options": [
+                "the type of hat",
+                "the person wearing the hat",
+                "the temperature of the room"
+              ],
+              "a": 0,
+              "lesson": "different-surfaces-plan"
+            }
+          ]
+        },
+        {
+          "lessonSlug": "using-magnets-to-solve-problems-non-statutory-scientists-and-engineers",
+          "lessonTitle": "Using magnets to solve problems (non-statutory: Scientists and Engineers)",
+          "items": [
+            {
+              "q": "Which of these is not an electronic device?",
+              "options": [
+                "[object Object]",
+                "[object Object]",
+                "[object Object]",
+                "[object Object]"
+              ],
+              "a": 0,
+              "lesson": "using-magnets-to-solve-problems-non-statutory-scientists-and-engineers"
+            },
+            {
+              "q": "If two magnets repel each other, what will they do?",
+              "options": [
+                "move closer together",
+                "stay in the same place",
+                "move away from each other"
+              ],
+              "a": 2,
+              "lesson": "using-magnets-to-solve-problems-non-statutory-scientists-and-engineers"
+            },
+            {
+              "q": "If you hang a bar magnet from a piece of string looped around its middle, it will spin freely until...",
+              "options": [
+                "one end points up and one end points down",
+                "one end faces east and one faces west",
+                "one end faces north and one faces south"
+              ],
+              "a": 2,
+              "lesson": "using-magnets-to-solve-problems-non-statutory-scientists-and-engineers"
+            },
+            {
+              "q": "Men and women can become many types of engineer, but what is an engineer?",
+              "options": [
+                "A person who drives trains.",
+                "A person who cleans things.",
+                "A person who designs and builds things."
+              ],
+              "a": 2,
+              "lesson": "using-magnets-to-solve-problems-non-statutory-scientists-and-engineers"
+            },
+            {
+              "q": "How do Maglev trains move?",
+              "options": [
+                "They use magnets.",
+                "They have a diesel engine.",
+                "They have a petrol engine.",
+                "They use chains like bicycles."
+              ],
+              "a": 0,
+              "lesson": "using-magnets-to-solve-problems-non-statutory-scientists-and-engineers"
+            }
+          ]
+        },
+        {
+          "lessonSlug": "strongest-magnet-non-statutory",
+          "lessonTitle": "Strongest magnet (non-statutory)",
+          "items": [
+            {
+              "q": "Which material are all magnets made of?",
+              "options": [
+                "metal",
+                "plastic",
+                "wood"
+              ],
+              "a": 0,
+              "lesson": "strongest-magnet-non-statutory"
+            },
+            {
+              "q": "A magnet is a metal which attracts...",
+              "options": [
+                "some plastics",
+                "all plastics",
+                "some metals",
+                "all metals"
+              ],
+              "a": 2,
+              "lesson": "strongest-magnet-non-statutory"
+            },
+            {
+              "q": "What does the S on the end of a bar magnet stand for?",
+              "options": [
+                "south-seeking",
+                "south-facing",
+                "south-avoiding"
+              ],
+              "a": 0,
+              "lesson": "strongest-magnet-non-statutory"
+            },
+            {
+              "q": "If a force acts without objects touching each other, it is called a ...",
+              "options": [
+                "contact force",
+                "contact free force",
+                "touching force",
+                "non-contact force"
+              ],
+              "a": 3,
+              "lesson": "strongest-magnet-non-statutory"
+            },
+            {
+              "q": "Magnets do not need to be __________ an object to cause a force.",
+              "options": [
+                "close to",
+                "touching",
+                "near"
+              ],
+              "a": 1,
+              "lesson": "strongest-magnet-non-statutory"
+            }
+          ]
+        },
+        {
+          "lessonSlug": "contact-forces",
+          "lessonTitle": "Contact forces",
+          "items": [
+            {
+              "q": "Which of these pictures shows a squash?",
+              "options": [
+                "[object Object]",
+                "[object Object]",
+                "[object Object]"
+              ],
+              "a": 0,
+              "lesson": "contact-forces"
+            },
+            {
+              "q": "What do friction forces do to moving objects?",
+              "options": [
+                "slow them down",
+                "change their colour",
+                "speed them up",
+                "change their weight"
+              ],
+              "a": 0,
+              "lesson": "contact-forces"
+            },
+            {
+              "q": "Which material can you squash?",
+              "options": [
+                "dough",
+                "wood",
+                "brick"
+              ],
+              "a": 0,
+              "lesson": "contact-forces"
+            },
+            {
+              "q": "How would you make this light switch work?",
+              "options": [
+                "push it",
+                "pull it",
+                "twist it"
+              ],
+              "a": 0,
+              "lesson": "contact-forces"
+            },
+            {
+              "q": "Which of these activities involves both pushing and pulling?",
+              "options": [
+                "opening curtains",
+                "closing a cupboard door",
+                "rowing a boat"
+              ],
+              "a": 2,
+              "lesson": "contact-forces"
+            }
+          ]
+        },
+        {
+          "lessonSlug": "magnetic-and-non-magnetic-materials",
+          "lessonTitle": "Magnetic and non-magnetic materials",
+          "items": [
+            {
+              "q": "Which materials do magnets attract?",
+              "options": [
+                "[object Object]",
+                "[object Object]",
+                "[object Object]",
+                "[object Object]"
+              ],
+              "a": 0,
+              "lesson": "magnetic-and-non-magnetic-materials"
+            },
+            {
+              "q": "Why is steel magnetic?",
+              "options": [
+                "Because it is the same colour as aluminium.",
+                "Because it contains aluminium.",
+                "Because it is the same colour as iron.",
+                "Because it contains iron."
+              ],
+              "a": 3,
+              "lesson": "magnetic-and-non-magnetic-materials"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "unitSlug": "rocks-and-soils",
+      "unitTitle": "Rocks and soils",
+      "lessons": [
+        {
+          "lessonSlug": "the-appearance-of-rocks",
+          "lessonTitle": "The appearance of rocks",
+          "items": [
+            {
+              "q": "A rock is a type of ...",
+              "options": [
+                "material.",
+                "fabric.",
+                "plant.",
+                "animal."
+              ],
+              "a": 0,
+              "lesson": "the-appearance-of-rocks"
+            },
+            {
+              "q": "Which of these materials is man-made?",
+              "options": [
+                "[object Object]",
+                "[object Object]",
+                "[object Object]",
+                "[object Object]"
+              ],
+              "a": 0,
+              "lesson": "the-appearance-of-rocks"
+            },
+            {
+              "q": "Scientists observe the appearance of rocks more closely using a __________ or a microscope.",
+              "options": [
+                "telescope",
+                "binoculars",
+                "hand lens"
+              ],
+              "a": 2,
+              "lesson": "the-appearance-of-rocks"
+            },
+            {
+              "q": "If we want to compare and group things by their appearance, what would we do?",
+              "options": [
+                "divide them into equal groups",
+                "decide which ones we like and we don't like",
+                "compare their similarities and differences"
+              ],
+              "a": 2,
+              "lesson": "the-appearance-of-rocks"
+            },
+            {
+              "q": "Which property could help you to identify and name this rock just by its appearance?",
+              "options": [
+                "how many pieces of rock there are",
+                "how waterproof the rock is",
+                "the colour of the rock"
+              ],
+              "a": 2,
+              "lesson": "the-appearance-of-rocks"
+            }
+          ]
+        },
+        {
+          "lessonSlug": "introduction-to-rocks",
+          "lessonTitle": "Introduction to rocks",
+          "items": [
+            {
+              "q": "Where do rocks come from?",
+              "options": [
+                "building and construction shops",
+                "factories",
+                "Earth",
+                "the sky"
+              ],
+              "a": 2,
+              "lesson": "introduction-to-rocks"
+            }
+          ]
+        },
+        {
+          "lessonSlug": "physical-properties-of-rocks-permeability",
+          "lessonTitle": "Physical properties of rocks: permeability",
+          "items": [
+            {
+              "q": "Rocks come from the Earth's crust. We often dig them out of the ground from ...",
+              "options": [
+                "a cafe",
+                "a shop",
+                "an aquarium",
+                "a quarry"
+              ],
+              "a": 3,
+              "lesson": "physical-properties-of-rocks-permeability"
+            },
+            {
+              "q": "Which of these describes what a rock is?",
+              "options": [
+                "Rock is a natural material that is made in a factory.",
+                "Rock is a human-made material that is made from different minerals.",
+                "Rock is a natural material that is made from different minerals.",
+                "Rock is a human-made material from concrete."
+              ],
+              "a": 2,
+              "lesson": "physical-properties-of-rocks-permeability"
+            },
+            {
+              "q": "Jun has four different rocks that he drops water onto to see if it can pass through. What is he testing for?",
+              "options": [
+                "the strength of the rocks",
+                "the permeability of the rocks",
+                "the flexibility of the rocks",
+                "the hardness of the rocks"
+              ],
+              "a": 1,
+              "lesson": "physical-properties-of-rocks-permeability"
+            },
+            {
+              "q": "Which of these words describes the physical property of a rock that does let liquids such as water passes through?",
+              "options": [
+                "permeable",
+                "impermeable",
+                "opaque",
+                "translucent"
+              ],
+              "a": 0,
+              "lesson": "physical-properties-of-rocks-permeability"
+            },
+            {
+              "q": "Which of these words describes the physical property of a rock that does not let liquids such as water passes through?",
+              "options": [
+                "rough",
+                "impermeable",
+                "permeable",
+                "hard"
+              ],
+              "a": 1,
+              "lesson": "physical-properties-of-rocks-permeability"
+            },
+            {
+              "q": "Which of these rocks would be suitable to mend a leaking roof?",
+              "options": [
+                "limestone",
+                "slate",
+                "chalk",
+                "sandstone"
+              ],
+              "a": 1,
+              "lesson": "physical-properties-of-rocks-permeability"
+            }
+          ]
+        },
+        {
+          "lessonSlug": "mohs-scale-of-hardness-non-statutory",
+          "lessonTitle": "Mohs' scale of hardness (non-statutory)",
+          "items": [
+            {
+              "q": "Which of these rocks do you think was used to make this statue?",
+              "options": [
+                "[object Object]",
+                "[object Object]",
+                "[object Object]",
+                "[object Object]"
+              ],
+              "a": 0,
+              "lesson": "mohs-scale-of-hardness-non-statutory"
+            },
+            {
+              "q": "Which scientist from the past helped us to learn about the physical properties of rocks through their investigations?",
+              "options": [
+                "Rosalind Franklin",
+                "Friedrich Mohs",
+                "Isaac Newton",
+                "Marie Curie"
+              ],
+              "a": 1,
+              "lesson": "mohs-scale-of-hardness-non-statutory"
+            }
+          ]
+        },
+        {
+          "lessonSlug": "mary-anning-non-statutory",
+          "lessonTitle": "Mary Anning (non-statutory)",
+          "items": [
+            {
+              "q": "How long does it take a fossil to form? At least ...",
+              "options": [
+                "100 years",
+                "1 year",
+                "10 years",
+                "10, 000 years"
+              ],
+              "a": 3,
+              "lesson": "mary-anning-non-statutory"
+            },
+            {
+              "q": "Do all living things form a fossil when they die?",
+              "options": [
+                "Living things do not form fossils when they die.",
+                "Only a few living things form fossils when they die depending on the conditions.",
+                "All living things form a fossil when they die."
+              ],
+              "a": 1,
+              "lesson": "mary-anning-non-statutory"
+            },
+            {
+              "q": "Using _________ in science is helpful as it can help us to understand how fossils have been formed. We cannot experience this for ourselves as it takes too long.",
+              "options": [
+                "ideas",
+                "scientists",
+                "models",
+                "ingredients"
+              ],
+              "a": 2,
+              "lesson": "mary-anning-non-statutory"
+            },
+            {
+              "q": "What type of scientists was Mary Anning?",
+              "options": [
+                "A palaeontologist",
+                "A zoologist",
+                "A physicist",
+                "A chemist"
+              ],
+              "a": 0,
+              "lesson": "mary-anning-non-statutory"
+            },
+            {
+              "q": "Which statement about Mary Anning is true?",
+              "options": [
+                "She is known only in England.",
+                "She is known all over the world.",
+                "She is known only in Lyme Regis."
+              ],
+              "a": 1,
+              "lesson": "mary-anning-non-statutory"
+            },
+            {
+              "q": "Mary's fossil discoveries led to an increase in public interest in geology and palaeontology during her lifetime. Where in London can people see her discoveries now?",
+              "options": [
+                "The Natural History Museum",
+                "The London Eye",
+                "Buckingham Palace",
+                "Royal Botanical Gardens"
+              ],
+              "a": 0,
+              "lesson": "mary-anning-non-statutory"
+            },
+            {
+              "q": "Which statement is true about fossil hunting today?",
+              "options": [
+                "There are no fossils left to be found.",
+                "We need to wait another 10, 000 years for more fossils to be found.",
+                "There are lots of fossils waiting to be found."
+              ],
+              "a": 2,
+              "lesson": "mary-anning-non-statutory"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "unitSlug": "healthy-eating",
+      "unitTitle": "Healthy eating",
+      "lessons": [
+        {
+          "lessonSlug": "amounts-of-food",
+          "lessonTitle": "Amounts of food",
+          "items": [
+            {
+              "q": "What do fruit and vegetables provide our bodies with?",
+              "options": [
+                "protein",
+                "fibre",
+                "fat"
+              ],
+              "a": 1,
+              "lesson": "amounts-of-food"
+            },
+            {
+              "q": "Why is it important to eat foods containing carbohydrates?",
+              "options": [
+                "They give us fibre which helps us to go to the toilet regularly.",
+                "They help to keep our bones healthy.",
+                "They give us energy."
+              ],
+              "a": 2,
+              "lesson": "amounts-of-food"
+            },
+            {
+              "q": "Which of these foods is a good source of protein?",
+              "options": [
+                "fish",
+                "bananas",
+                "bread"
+              ],
+              "a": 0,
+              "lesson": "amounts-of-food"
+            },
+            {
+              "q": "Why is it important to eat food containing protein?",
+              "options": [
+                "They help our body to grow and repair itself.",
+                "They give us energy.",
+                "They contain vitamins and fibre."
+              ],
+              "a": 0,
+              "lesson": "amounts-of-food"
+            },
+            {
+              "q": "Which of these statements is true?",
+              "options": [
+                "To have a healthy diet, humans should not eat any food containing fat.",
+                "To have a healthy diet, humans should eat some foods containing some fat.",
+                "To have a healthy diet, humans should eat a lot of food containing a lot of fat."
+              ],
+              "a": 1,
+              "lesson": "amounts-of-food"
+            },
+            {
+              "q": "What is the name for a scientist that studies food and advises people on their food choices?",
+              "options": [
+                "a geologist",
+                "a dietician",
+                "a botanist"
+              ],
+              "a": 1,
+              "lesson": "amounts-of-food"
+            },
+            {
+              "q": "What is an amount of food?",
+              "options": [
+                "how healthy a food is",
+                "how spicy a food is",
+                "how much food there is"
+              ],
+              "a": 2,
+              "lesson": "amounts-of-food"
+            },
+            {
+              "q": "Where can we find information about the amounts of food we should eat?",
+              "options": [
+                "a method",
+                "a secondary source",
+                "a prediction"
+              ],
+              "a": 1,
+              "lesson": "amounts-of-food"
+            },
+            {
+              "q": "What does the Eatwell plate show us?",
+              "options": [
+                "how much food we should eat from each food group",
+                "how much sleep we should get each night",
+                "how much exercise we should do"
+              ],
+              "a": 0,
+              "lesson": "amounts-of-food"
+            }
+          ]
+        },
+        {
+          "lessonSlug": "types-of-food",
+          "lessonTitle": "Types of food",
+          "items": [
+            {
+              "q": "What do living things need to stay alive?",
+              "options": [
+                "Food, water and clothing.",
+                "Food, air and water.",
+                "Air, water and a bed."
+              ],
+              "a": 1,
+              "lesson": "types-of-food"
+            },
+            {
+              "q": "Where do plants get their food from?",
+              "options": [
+                "Plants buy food from a shop.",
+                "Plants make their own food.",
+                "Plants find food in their habitat."
+              ],
+              "a": 1,
+              "lesson": "types-of-food"
+            },
+            {
+              "q": "Complete this sentence. Humans get their food ...",
+              "options": [
+                "by grazing on grass.",
+                "from a shop or by growing it in a garden.",
+                "by making it themselves inside their bodies."
+              ],
+              "a": 1,
+              "lesson": "types-of-food"
+            },
+            {
+              "q": "Do all animals eat the same foods?",
+              "options": [
+                "All animals are herbivores and only eat plants.",
+                "Some animals eat other animals, some animals eat plants, some animals eat both.",
+                "All animals are carnivores and only eat other animals."
+              ],
+              "a": 1,
+              "lesson": "types-of-food"
+            },
+            {
+              "q": "Why is it important for humans to eat a healthy diet?",
+              "options": [
+                "To stay healthy.",
+                "To get stronger and fitter.",
+                "To look good."
+              ],
+              "a": 0,
+              "lesson": "types-of-food"
+            },
+            {
+              "q": "Why is it important to eat fruit and vegetables?",
+              "options": [
+                "They help to repair our muscles.",
+                "They provide vitamins and fibre.",
+                "They help to keep our bones strong."
+              ],
+              "a": 1,
+              "lesson": "types-of-food"
+            },
+            {
+              "q": "Which of these foods is a good source of carbohydrates?",
+              "options": [
+                "pasta",
+                "eggs",
+                "olive oil"
+              ],
+              "a": 0,
+              "lesson": "types-of-food"
+            },
+            {
+              "q": "Foods containing protein ...",
+              "options": [
+                "contain calcium which is good for our bones.",
+                "give us energy which helps to keep us active.",
+                "help our body to grow and repair itself."
+              ],
+              "a": 2,
+              "lesson": "types-of-food"
+            },
+            {
+              "q": "How much fat should a healthy diet contain?",
+              "options": [
+                "no fat",
+                "a large amount of fat",
+                "a small amount of fat"
+              ],
+              "a": 2,
+              "lesson": "types-of-food"
+            }
+          ]
+        },
+        {
+          "lessonSlug": "sustainable-sources-of-food-non-statutory",
+          "lessonTitle": "Sustainable sources of food (non-statutory Climate Change & Sustainability)",
+          "items": [
+            {
+              "q": "What do animals, including humans, need to stay alive?",
+              "options": [
+                "water, air and shelter",
+                "food, air and shelter",
+                "food, water and air"
+              ],
+              "a": 2,
+              "lesson": "sustainable-sources-of-food-non-statutory"
+            },
+            {
+              "q": "Which of these statements is true?",
+              "options": [
+                "Plants produce their own food using sunlight, carbon dioxide and water.",
+                "Humans produce their own food using sunlight, carbon dioxide and water.",
+                "Some animals produce their own food using sunlight, carbon dioxide and water."
+              ],
+              "a": 0,
+              "lesson": "sustainable-sources-of-food-non-statutory"
+            },
+            {
+              "q": "If a person is worried about animal welfare, what might they remove from their diet?",
+              "options": [
+                "meat",
+                "pasta",
+                "fruit"
+              ],
+              "a": 0,
+              "lesson": "sustainable-sources-of-food-non-statutory"
+            },
+            {
+              "q": "Why is important that we think about where our food comes from?",
+              "options": [
+                "There are more animals in the world.",
+                "There are more trees in the world.",
+                "There are more people in the world."
+              ],
+              "a": 2,
+              "lesson": "sustainable-sources-of-food-non-statutory"
+            },
+            {
+              "q": "If food is local then it has ...",
+              "options": [
+                "come from the area that is nearby.",
+                "travelled a long way to get to us.",
+                "come from another country."
+              ],
+              "a": 0,
+              "lesson": "sustainable-sources-of-food-non-statutory"
+            },
+            {
+              "q": "Why should we buy local food that is in season?",
+              "options": [
+                "It travels a shorter distance.",
+                "It look better than food from other countries.",
+                "It costs less to buy."
+              ],
+              "a": 0,
+              "lesson": "sustainable-sources-of-food-non-statutory"
+            },
+            {
+              "q": "Why do some farmers allow their animals to roam and graze outdoors in large fields?",
+              "options": [
+                "They are concerned about the cost of their animals.",
+                "They are concerned about the age of their animals.",
+                "They are considerate towards the health of their animals."
+              ],
+              "a": 2,
+              "lesson": "sustainable-sources-of-food-non-statutory"
+            },
+            {
+              "q": "How can we reduce food waste?",
+              "options": [
+                "only buy what we plan to eat",
+                "regularly buy lots of food",
+                "only go shopping once a week"
+              ],
+              "a": 0,
+              "lesson": "sustainable-sources-of-food-non-statutory"
+            }
+          ]
+        },
+        {
+          "lessonSlug": "making-or-finding-food",
+          "lessonTitle": "Making or finding food",
+          "items": [
+            {
+              "q": "A herbivore is an animal that eats ...",
+              "options": [
+                "plants.",
+                "meat and plants.",
+                "other animals."
+              ],
+              "a": 0,
+              "lesson": "making-or-finding-food"
+            },
+            {
+              "q": "What is the name for an animal that eats both other animals and plants?",
+              "options": [
+                "herbivore",
+                "omnivore",
+                "carnivore"
+              ],
+              "a": 1,
+              "lesson": "making-or-finding-food"
+            },
+            {
+              "q": "What does the word 'health' mean?",
+              "options": [
+                "How big or small a living thing is.",
+                "How well or ill a living thing is.",
+                "How rich or poor a living thing is."
+              ],
+              "a": 1,
+              "lesson": "making-or-finding-food"
+            },
+            {
+              "q": "What do we call the things that a living thing must have in order to stay alive?",
+              "options": [
+                "basic needs",
+                "basic feeds",
+                "basic speeds"
+              ],
+              "a": 0,
+              "lesson": "making-or-finding-food"
+            },
+            {
+              "q": "Which statement is true?",
+              "options": [
+                "Plants hunt for their food.",
+                "Plants make their own food.",
+                "Plants do not need food."
+              ],
+              "a": 1,
+              "lesson": "making-or-finding-food"
+            },
+            {
+              "q": "Which of these is a wild animal?",
+              "options": [
+                "A pet dog",
+                "A magpie that has flown into a garden.",
+                "A guinea pig that is fed vegetables and looked after by a human."
+              ],
+              "a": 1,
+              "lesson": "making-or-finding-food"
+            },
+            {
+              "q": "Where do wild animals get their food from?",
+              "options": [
+                "Wild animals make their own food.",
+                "Wild animals graze or hunt for food in their habitat.",
+                "Wild animals buy their food from a shop."
+              ],
+              "a": 1,
+              "lesson": "making-or-finding-food"
+            },
+            {
+              "q": "What do humans feed pets and animals that are kept in captivity?",
+              "options": [
+                "Foods that are similar to their natural diet.",
+                "The same foods as humans.",
+                "Food made from plants."
+              ],
+              "a": 0,
+              "lesson": "making-or-finding-food"
+            }
+          ]
+        },
+        {
+          "lessonSlug": "fats-in-food-plan-and-do-non-statutory",
+          "lessonTitle": "Fats in food: plan and do (non-statutory)",
+          "items": [
+            {
+              "q": "Which of these can help us to make decisions about the food that we eat?",
+              "options": [
+                "a food label",
+                "a supermarket display",
+                "a website about animals"
+              ],
+              "a": 0,
+              "lesson": "fats-in-food-plan-and-do-non-statutory"
+            },
+            {
+              "q": "Why is it important that humans have a diet that contains some fat?",
+              "options": [
+                "Fat gives humans energy.",
+                "Fat helps a human's body to repair itself.",
+                "Fat helps a human's bones to stay healthy."
+              ],
+              "a": 0,
+              "lesson": "fats-in-food-plan-and-do-non-statutory"
+            },
+            {
+              "q": "Fat is a type of ...",
+              "options": [
+                "nutrient",
+                "carbohydrate",
+                "protein"
+              ],
+              "a": 0,
+              "lesson": "fats-in-food-plan-and-do-non-statutory"
+            },
+            {
+              "q": "Which of these foods has a high fat content?",
+              "options": [
+                "[object Object]",
+                "[object Object]",
+                "[object Object]"
+              ],
+              "a": 0,
+              "lesson": "fats-in-food-plan-and-do-non-statutory"
+            },
+            {
+              "q": "Which of these food labels shows a high fat content?",
+              "options": [
+                "[object Object]",
+                "[object Object]",
+                "[object Object]"
+              ],
+              "a": 0,
+              "lesson": "fats-in-food-plan-and-do-non-statutory"
+            },
+            {
+              "q": "How can we find out more about nutrients in food?",
+              "options": [
+                "by measuring different foods",
+                "by testing different foods",
+                "by eating different foods"
+              ],
+              "a": 1,
+              "lesson": "fats-in-food-plan-and-do-non-statutory"
+            },
+            {
+              "q": "What is a nutrient?",
+              "options": [
+                "the name of a vegetable",
+                "a type of carbohydrate",
+                "a substance that plants or animals need in order to live and grow"
+              ],
+              "a": 2,
+              "lesson": "fats-in-food-plan-and-do-non-statutory"
+            },
+            {
+              "q": "Should humans eat foods that contain fats?",
+              "options": [
+                "Yes, humans should have some foods that contain fat as part of a balanced diet.",
+                "Yes, humans should have a diet made up of mostly foods that are high in fat.",
+                "No, humans should not eat any foods that contain fat."
+              ],
+              "a": 0,
+              "lesson": "fats-in-food-plan-and-do-non-statutory"
+            },
+            {
+              "q": "How can we find out which foods contain fat?",
+              "options": [
+                "We can smell them to see which ones smell the best.",
+                "We can eat them and see which ones taste the saltiest.",
+                "We can place them on paper and see which ones produces the largest greasy mark."
+              ],
+              "a": 2,
+              "lesson": "fats-in-food-plan-and-do-non-statutory"
+            },
+            {
+              "q": "Greasy marks left by some foods are easy to see. Why is this useful?",
+              "options": [
+                "It helps us to identify foods that contain dairy.",
+                "It helps us to identify foods that contain protein.",
+                "It helps us to identify foods that contain fat."
+              ],
+              "a": 2,
+              "lesson": "fats-in-food-plan-and-do-non-statutory"
+            },
+            {
+              "q": "Which of these foods would we expect to create the largest greasy mark?",
+              "options": [
+                "a small piece bread",
+                "a tomato",
+                "a crisp"
+              ],
+              "a": 2,
+              "lesson": "fats-in-food-plan-and-do-non-statutory"
+            }
+          ]
+        },
+        {
+          "lessonSlug": "fats-in-food-review-non-statutory",
+          "lessonTitle": "Fats in food: review (non-statutory)",
+          "items": [
+            {
+              "q": "Fats are a type of...",
+              "options": [
+                "fibre.",
+                "vitamin.",
+                "nutrient."
+              ],
+              "a": 2,
+              "lesson": "fats-in-food-review-non-statutory"
+            },
+            {
+              "q": "Which of these statements is true?",
+              "options": [
+                "Eating a diet that is very high in fat is good for our teeth and bones.",
+                "Eating a diet that is very high in fat helps our bodies to repair.",
+                "Eating a diet that is very high in fat is not healthy for humans."
+              ],
+              "a": 2,
+              "lesson": "fats-in-food-review-non-statutory"
+            },
+            {
+              "q": "Some foods leave a greasy mark on paper. What does this tell us about the food?",
+              "options": [
+                "The food contains fats.",
+                "The food contains protein.",
+                "The food contains carbohydrates."
+              ],
+              "a": 0,
+              "lesson": "fats-in-food-review-non-statutory"
+            },
+            {
+              "q": "What can scientists do to find out the answers to questions?",
+              "options": [
+                "They can carry out an investigation.",
+                "They can make a prediction.",
+                "They can draw a diagram."
+              ],
+              "a": 0,
+              "lesson": "fats-in-food-review-non-statutory"
+            },
+            {
+              "q": "Which of these foods contain fats?",
+              "options": [
+                "[object Object]",
+                "[object Object]",
+                "[object Object]"
+              ],
+              "a": 0,
+              "lesson": "fats-in-food-review-non-statutory"
+            },
+            {
+              "q": "Why do scientists write conclusions?",
+              "options": [
+                "to say what they think will happen in an investigation",
+                "to explain what results say or mean",
+                "to choose the correct equipment"
+              ],
+              "a": 1,
+              "lesson": "fats-in-food-review-non-statutory"
+            },
+            {
+              "q": "What do scientists suggest when they evaluate an investigation?",
+              "options": [
+                "predictions",
+                "conclusions",
+                "improvements"
+              ],
+              "a": 2,
+              "lesson": "fats-in-food-review-non-statutory"
+            },
+            {
+              "q": "In an investigation about how much fat different crisps contain, we can compare the results with ...",
+              "options": [
+                "[object Object]",
+                "[object Object]",
+                "[object Object]"
+              ],
+              "a": 0,
+              "lesson": "fats-in-food-review-non-statutory"
+            },
+            {
+              "q": "We can compare the greasy marks on paper in order to conclude which food contains a higher amount of fats. Which crisp below is likely to contain the most fat?",
+              "options": [
+                "crisp A",
+                "crisp C",
+                "crisp B"
+              ],
+              "a": 2,
+              "lesson": "fats-in-food-review-non-statutory"
+            },
+            {
+              "q": "Look at the nutritional information below. Which crisp would you expect to have the smallest greasy mark?",
+              "options": [
+                "[object Object]",
+                "[object Object]",
+                "[object Object]"
+              ],
+              "a": 0,
+              "lesson": "fats-in-food-review-non-statutory"
+            }
+          ]
+        },
+        {
+          "lessonSlug": "nutrition-from-food",
+          "lessonTitle": "Nutrition from food",
+          "items": [
+            {
+              "q": "We can use texts, images or objects created using information gathered by others. What do we call these?",
+              "options": [
+                "secondary sources",
+                "conclusions",
+                "units of measurement"
+              ],
+              "a": 0,
+              "lesson": "nutrition-from-food"
+            },
+            {
+              "q": "Which of these gives us information about amounts of food?",
+              "options": [
+                "a website about animal habitats",
+                "the Eatwell plate",
+                "a book about magnets"
+              ],
+              "a": 1,
+              "lesson": "nutrition-from-food"
+            },
+            {
+              "q": "The Eatwell plate shows us that we should not eat a lot of which type of food?",
+              "options": [
+                "oils and spreads",
+                "carbohydrates",
+                "fruit and vegetables"
+              ],
+              "a": 0,
+              "lesson": "nutrition-from-food"
+            },
+            {
+              "q": "Why is it important to know the nutritional information of what we eat and drink?",
+              "options": [
+                "We can find out how to cook different foods.",
+                "We can find out which foods taste the best.",
+                "We can make informed choices about what we eat and drink."
+              ],
+              "a": 2,
+              "lesson": "nutrition-from-food"
+            },
+            {
+              "q": "Why do we colour-code food labels?",
+              "options": [
+                "to make the food healthier",
+                "to make the label look nice",
+                "to make nutritional information simple and quick to understand"
+              ],
+              "a": 2,
+              "lesson": "nutrition-from-food"
+            },
+            {
+              "q": "Nutritional information can be provided per ...",
+              "options": [
+                "100 millilitres or grams.",
+                "100 metres.",
+                "100 hours."
+              ],
+              "a": 0,
+              "lesson": "nutrition-from-food"
+            },
+            {
+              "q": "Nutritional information helps us to choose foods that are high in fat...",
+              "options": [
+                "less often and in small amounts.",
+                "less often and in large amounts.",
+                "more often and in large amounts."
+              ],
+              "a": 0,
+              "lesson": "nutrition-from-food"
+            }
+          ]
+        },
+        {
+          "lessonSlug": "nutrient-rich-meal-doing-and-reviewing-non-statutory",
+          "lessonTitle": "Nutrient-rich meal: doing and reviewing (non-statutory)",
+          "items": [
+            {
+              "q": "A balanced diet helps humans to...",
+              "options": [
+                "do more exercise.",
+                "eat lots of food.",
+                "have good health."
+              ],
+              "a": 2,
+              "lesson": "nutrient-rich-meal-doing-and-reviewing-non-statutory"
+            },
+            {
+              "q": "What is a nutrient?",
+              "options": [
+                "a type of exercise",
+                "a way of having good hygiene",
+                "a substance that plants and animals need in order to live and grow"
+              ],
+              "a": 2,
+              "lesson": "nutrient-rich-meal-doing-and-reviewing-non-statutory"
+            },
+            {
+              "q": "Which of these foods gives us energy?",
+              "options": [
+                "carbohydrates",
+                "protein",
+                "fruit and vegetables"
+              ],
+              "a": 0,
+              "lesson": "nutrient-rich-meal-doing-and-reviewing-non-statutory"
+            },
+            {
+              "q": "What can we write to help us to eat a balanced diet?",
+              "options": [
+                "a healthy eating plan",
+                "a conclusion",
+                "an investigation plan"
+              ],
+              "a": 0,
+              "lesson": "nutrient-rich-meal-doing-and-reviewing-non-statutory"
+            },
+            {
+              "q": "Which of these statements is true?",
+              "options": [
+                "A meal plan you have written is a secondary source.",
+                "Investigating food is a secondary source.",
+                "A recipe book is a secondary source."
+              ],
+              "a": 2,
+              "lesson": "nutrient-rich-meal-doing-and-reviewing-non-statutory"
+            },
+            {
+              "q": "Which of these secondary sources can help us to plan a nutrient-rich meal?",
+              "options": [
+                "a website about plants",
+                "a blog about scientists",
+                "an online recipe"
+              ],
+              "a": 2,
+              "lesson": "nutrient-rich-meal-doing-and-reviewing-non-statutory"
+            },
+            {
+              "q": "Why is a healthy eating plan useful?",
+              "options": [
+                "to make sure your body gets the right nutrients",
+                "to make sure you get the right amount of exercise",
+                "to make sure you eat only foods you like"
+              ],
+              "a": 0,
+              "lesson": "nutrient-rich-meal-doing-and-reviewing-non-statutory"
+            },
+            {
+              "q": "What is a life skill?",
+              "options": [
+                "something that is important or useful for life",
+                "something that helps us to have good handwriting",
+                "something that is important for recording investigation results"
+              ],
+              "a": 0,
+              "lesson": "nutrient-rich-meal-doing-and-reviewing-non-statutory"
+            },
+            {
+              "q": "Which of these is a life skill?",
+              "options": [
+                "learning to play the piano",
+                "playing video games",
+                "cooking"
+              ],
+              "a": 2,
+              "lesson": "nutrient-rich-meal-doing-and-reviewing-non-statutory"
+            }
+          ]
+        },
+        {
+          "lessonSlug": "food-miles-non-statutory",
+          "lessonTitle": "Food miles (non-statutory Climate Change & Sustainability)",
+          "items": [
+            {
+              "q": "Which foods have to travel the greatest distance to get to us?",
+              "options": [
+                "foods grown locally",
+                "foods grown abroad",
+                "foods grown in this country"
+              ],
+              "a": 1,
+              "lesson": "food-miles-non-statutory"
+            },
+            {
+              "q": "Food that is local ...",
+              "options": [
+                "comes from other countries.",
+                "comes from hotter countries.",
+                "comes from areas that are nearby."
+              ],
+              "a": 2,
+              "lesson": "food-miles-non-statutory"
+            },
+            {
+              "q": "What is seasonal food?",
+              "options": [
+                "food that must be stored in a fridge",
+                "food that is only available at certain times of year",
+                "food that only grows in hot countries"
+              ],
+              "a": 1,
+              "lesson": "food-miles-non-statutory"
+            },
+            {
+              "q": "Why should we eat seasonal, local foods?",
+              "options": [
+                "Seasonal, local foods are easier to find in the shops than foods from abroad.",
+                "Seasonal, local foods are better for the environment than foods from abroad.",
+                "Seasonal, local foods are quicker to grow than foods from abroad."
+              ],
+              "a": 1,
+              "lesson": "food-miles-non-statutory"
+            },
+            {
+              "q": "Almonds are grown in California in America. How can this be harmful to the environment?",
+              "options": [
+                "Almonds need a lot of water to grow and California receives a lot of rain.",
+                "Almonds need a little water to grow and California receives a lot of rain.",
+                "Almonds need a lot of water to grow and California does not have a lot of rain."
+              ],
+              "a": 2,
+              "lesson": "food-miles-non-statutory"
+            },
+            {
+              "q": "How can foods that take up a lot of space to grow have a negative effect on the environment?",
+              "options": [
+                "They are only available at certain times of year.",
+                "They take a long time to grow or be ready.",
+                "The habitats of plants and wild animals are destroyed to make room for them."
+              ],
+              "a": 2,
+              "lesson": "food-miles-non-statutory"
+            },
+            {
+              "q": "How do farmers choose which foods to grow?",
+              "options": [
+                "how much they like to eat them",
+                "demand from people",
+                "whether they enjoy growing them"
+              ],
+              "a": 1,
+              "lesson": "food-miles-non-statutory"
+            },
+            {
+              "q": "A food that is seasonal ...",
+              "options": [
+                "is only harvested at certain times of year.",
+                "can be harvested throughout the year.",
+                "is only harvested in the summer."
+              ],
+              "a": 0,
+              "lesson": "food-miles-non-statutory"
+            },
+            {
+              "q": "What are food miles?",
+              "options": [
+                "The distance between the shop where food is sold and where it is eaten.",
+                "The distance between where food is grown or made and the shop where it is sold.",
+                "The distance between where food is produced and where it is eaten."
+              ],
+              "a": 2,
+              "lesson": "food-miles-non-statutory"
+            },
+            {
+              "q": "The food miles of which of these foods will likely have the least harmful impact on the environment?",
+              "options": [
+                "apples from New Zealand (11,426 food miles)",
+                "potatoes from a local farm (12 food miles)",
+                "green beans from Egypt (2608 food miles)"
+              ],
+              "a": 1,
+              "lesson": "food-miles-non-statutory"
+            },
+            {
+              "q": "Why might foods with a greater number of food miles have a greater impact on the environment?",
+              "options": [
+                "They have to travel further and this can cause pollution.",
+                "They have to travel less far and this can cause pollution.",
+                "They have to travel further and this takes a lot of time."
+              ],
+              "a": 0,
+              "lesson": "food-miles-non-statutory"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "unitSlug": "introduction-to-the-human-skeleton-and-muscles",
+      "unitTitle": "Introduction to the human skeleton and muscles",
+      "lessons": [
+        {
+          "lessonSlug": "bone-length-plan-and-do",
+          "lessonTitle": "Bone length: plan and do",
+          "items": [
+            {
+              "q": "Plants and animals are living things and they all...",
+              "options": [
+                "run around",
+                "make a noise",
+                "grow",
+                "sleep"
+              ],
+              "a": 2,
+              "lesson": "bone-length-plan-and-do"
+            },
+            {
+              "q": "Which pieces of equipment would you use to measure length?",
+              "options": [
+                "weighing scales",
+                "ruler",
+                "thermometer",
+                "timer"
+              ],
+              "a": 1,
+              "lesson": "bone-length-plan-and-do"
+            },
+            {
+              "q": "Which statement about the human skeleton is true?",
+              "options": [
+                "My skeleton will continue to grow into early adulthood.",
+                "My skeleton has grown but will stop growing when I go to secondary school.",
+                "My skeleton is the same height as it was when I was born.",
+                "My skeleton gets smaller as I get older."
+              ],
+              "a": 0,
+              "lesson": "bone-length-plan-and-do"
+            }
+          ]
+        },
+        {
+          "lessonSlug": "muscles-for-movement",
+          "lessonTitle": "Muscles for movement",
+          "items": [
+            {
+              "q": "Which of these statements describes a skeleton?",
+              "options": [
+                "A skeleton is made up of one big bone.",
+                "A skeleton is made up of lots of bones that are all the same shape and size.",
+                "A skeleton is made up of lots of bones which are different shapes and sizes."
+              ],
+              "a": 2,
+              "lesson": "muscles-for-movement"
+            },
+            {
+              "q": "Which of these statements is true?",
+              "options": [
+                "Plants have muscles to help them balance, move and stand.",
+                "Most animals have muscles to help them balance, move and stand.",
+                "Only humans have muscles to help them balance, move and stand."
+              ],
+              "a": 1,
+              "lesson": "muscles-for-movement"
+            },
+            {
+              "q": "Which of these statements is true?",
+              "options": [
+                "Our body does not need muscles to help us balance and move.",
+                "Our body has many different muscles that help us balance and move.",
+                "Our body is made up of one big muscle which helps us balance and move."
+              ],
+              "a": 1,
+              "lesson": "muscles-for-movement"
+            }
+          ]
+        },
+        {
+          "lessonSlug": "animals-without-bones",
+          "lessonTitle": "Animals without bones",
+          "items": [
+            {
+              "q": "Which of these describes the properties of a bone?",
+              "options": [
+                "Bones are hard and rigid. They don't break easily.",
+                "Bones are soft and flexible. They bend easily.",
+                "Bones are soft and rigid. They break easily."
+              ],
+              "a": 0,
+              "lesson": "animals-without-bones"
+            },
+            {
+              "q": "Where would you find a vertebrate's spine?",
+              "options": [
+                "In its head.",
+                "In its back.",
+                "In its feet.",
+                "In its mouth."
+              ],
+              "a": 1,
+              "lesson": "animals-without-bones"
+            },
+            {
+              "q": "Where is the skeleton of an animal that has an endoskeleton?",
+              "options": [
+                "next to its body",
+                "inside its body",
+                "underneath its body",
+                "on the outside of its body"
+              ],
+              "a": 1,
+              "lesson": "animals-without-bones"
+            },
+            {
+              "q": "Do all animals have bones?",
+              "options": [
+                "Only humans have bones.",
+                "Some animals have bones.",
+                "Yes, all animals have bones."
+              ],
+              "a": 1,
+              "lesson": "animals-without-bones"
+            },
+            {
+              "q": "What is the scientific name for the hard layer, or covering, that protects some invertebrates?",
+              "options": [
+                "a shell",
+                "its armour",
+                "an exoskeleton",
+                "an endoskeleton"
+              ],
+              "a": 2,
+              "lesson": "animals-without-bones"
+            },
+            {
+              "q": "Which of these animals has an exoskeleton?",
+              "options": [
+                "octopus",
+                "turtle",
+                "snail",
+                "snake"
+              ],
+              "a": 2,
+              "lesson": "animals-without-bones"
+            }
+          ]
+        },
+        {
+          "lessonSlug": "animal-skeletons",
+          "lessonTitle": "Animal skeletons",
+          "items": [
+            {
+              "q": "What is the framework inside our body called that is made up of bones?",
+              "options": [
+                "skeleton",
+                "heart",
+                "brain",
+                "lungs"
+              ],
+              "a": 0,
+              "lesson": "animal-skeletons"
+            },
+            {
+              "q": "What does endoskeleton mean?",
+              "options": [
+                "It means the skeleton is on the outside of the body.",
+                "It means there is no skeleton.",
+                "It means the skeleton is inside the body.",
+                "It means the skeleton is next to the body."
+              ],
+              "a": 2,
+              "lesson": "animal-skeletons"
+            },
+            {
+              "q": "Birds bones are different to other animal bones because they are...",
+              "options": [
+                "hollow and light.",
+                "soft and spongy.",
+                "heavy and very thick."
+              ],
+              "a": 0,
+              "lesson": "animal-skeletons"
+            },
+            {
+              "q": "All vertebrates...",
+              "options": [
+                "have a spine.",
+                "have fur.",
+                "have scales.",
+                "have a beak."
+              ],
+              "a": 0,
+              "lesson": "animal-skeletons"
+            }
+          ]
+        },
+        {
+          "lessonSlug": "bone-length-review",
+          "lessonTitle": "Bone length: review",
+          "items": [
+            {
+              "q": "Which piece of measuring equipment would you use to measure the length of your leg?",
+              "options": [
+                "ruler",
+                "tape measure",
+                "trundle wheel"
+              ],
+              "a": 1,
+              "lesson": "bone-length-review"
+            },
+            {
+              "q": "What type of science investigation would a scientist do if they wanted to find out if your head gets bigger as you get older?",
+              "options": [
+                "grouping",
+                "pattern seeking",
+                "classifying",
+                "research"
+              ],
+              "a": 1,
+              "lesson": "bone-length-review"
+            },
+            {
+              "q": "What does looking for patterns in data help a scientist do?",
+              "options": [
+                "Understand how to record their data.",
+                "Understand what equipment to use.",
+                "Understand how one thing affects another.",
+                "Understand what question to investigate."
+              ],
+              "a": 2,
+              "lesson": "bone-length-review"
+            },
+            {
+              "q": "Which of these conclusions would explain what happens to the size of your foot as you get older?",
+              "options": [
+                "Bones get smaller as you get older.",
+                "Bones are dead so they do not change.",
+                "Bones stay the same size all your life.",
+                "Bones grow until you reach adulthood."
+              ],
+              "a": 3,
+              "lesson": "bone-length-review"
+            }
+          ]
+        },
+        {
+          "lessonSlug": "the-human-skeleton-protection",
+          "lessonTitle": "The human skeleton: protection",
+          "items": [
+            {
+              "q": "What structure inside your body supports your body from falling over?",
+              "options": [
+                "crutches",
+                "skeleton",
+                "walking stick"
+              ],
+              "a": 1,
+              "lesson": "the-human-skeleton-protection"
+            },
+            {
+              "q": "What is a human skeleton made from and why?",
+              "options": [
+                "Bones as they are hard and strong.",
+                "Plastic as it is bendy and flexible.",
+                "Bones as they are soft and floppy.",
+                "Metal as it is strong and hard."
+              ],
+              "a": 0,
+              "lesson": "the-human-skeleton-protection"
+            },
+            {
+              "q": "Which statement about bones is true?",
+              "options": [
+                "Some bones in your skeleton are dead and some are living.",
+                "The bones in your skeleton are living.",
+                "The bones in your skeleton are dead."
+              ],
+              "a": 1,
+              "lesson": "the-human-skeleton-protection"
+            },
+            {
+              "q": "This person has had an accident. Look at the X-ray, what can you see?",
+              "options": [
+                "No damage, they are fine.",
+                "They have broken their skull.",
+                "They have broken their arm.",
+                "They have broken their spine."
+              ],
+              "a": 2,
+              "lesson": "the-human-skeleton-protection"
+            },
+            {
+              "q": "What is a human skeleton made from?",
+              "options": [
+                "hair",
+                "skin",
+                "organs",
+                "bones"
+              ],
+              "a": 3,
+              "lesson": "the-human-skeleton-protection"
+            },
+            {
+              "q": "Which statement about bones is true?",
+              "options": [
+                "Bones are strong but they sometimes break.",
+                "Bones are flexible so they sometimes break.",
+                "Bones are soft so they sometimes break.",
+                "Bones are strong so they never break."
+              ],
+              "a": 0,
+              "lesson": "the-human-skeleton-protection"
+            },
+            {
+              "q": "Which two organs does the rib cage protect?",
+              "options": [
+                "brain and heart",
+                "heart and lungs",
+                "lungs and brain"
+              ],
+              "a": 1,
+              "lesson": "the-human-skeleton-protection"
+            }
+          ]
+        },
+        {
+          "lessonSlug": "muscle-strength-plan-non-statutory",
+          "lessonTitle": "Muscle strength: plan (non-statutory)",
+          "items": [
+            {
+              "q": "Do humans have muscles?",
+              "options": [
+                "Yes, they are on the outside of our bodies.",
+                "Yes they are on the inside of our bodies.",
+                "No, humans do not have muscles but some other animals do."
+              ],
+              "a": 1,
+              "lesson": "muscle-strength-plan-non-statutory"
+            },
+            {
+              "q": "If you were measuring muscle strength by how far a person can throw a heavy ball, which unit of measurement would you use to measure the distance the ball was thrown?",
+              "options": [
+                "centimetres",
+                "kilograms",
+                "seconds",
+                "millilitres"
+              ],
+              "a": 0,
+              "lesson": "muscle-strength-plan-non-statutory"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

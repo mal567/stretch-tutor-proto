@@ -1,0 +1,4130 @@
+{
+  "subject": "science",
+  "year": "year-5",
+  "importedAt": "2026-12-22T13:41:12.325Z",
+  "licence": "OGL-3.0 (Oak National Academy)",
+  "units": [
+    {
+      "unitSlug": "reproduction-and-life-cycles-animals",
+      "unitTitle": "Reproduction and life cycles: animals",
+      "lessons": [
+        {
+          "lessonSlug": "comparing-the-life-cycles-of-mammals-and-birds",
+          "lessonTitle": "Comparing the life cycles of mammals and birds",
+          "items": [
+            {
+              "q": "Birds lay eggs. Which life process is laying eggs part of?",
+              "options": [
+                "nutrition",
+                "reproduction",
+                "movement",
+                "growth"
+              ],
+              "a": 1,
+              "lesson": "comparing-the-life-cycles-of-mammals-and-birds"
+            },
+            {
+              "q": "Which one of these can an adult bird do, but a fledgling bird cannot?",
+              "options": [
+                "sense the world around them",
+                "move",
+                "reproduce",
+                "eat"
+              ],
+              "a": 2,
+              "lesson": "comparing-the-life-cycles-of-mammals-and-birds"
+            },
+            {
+              "q": "Which life cycle stage do mammals and birds share?",
+              "options": [
+                "egg",
+                "hatchling",
+                "fledgling",
+                "adult"
+              ],
+              "a": 3,
+              "lesson": "comparing-the-life-cycles-of-mammals-and-birds"
+            },
+            {
+              "q": "What is the name for this type of diagram that can be used to compare and contrast things?",
+              "options": [
+                "Venn diagram",
+                "Circle diagram",
+                "Life cycle diagram",
+                "Carroll diagram"
+              ],
+              "a": 0,
+              "lesson": "comparing-the-life-cycles-of-mammals-and-birds"
+            },
+            {
+              "q": "Which of these is a reason for scientists to use a table or diagram?",
+              "options": [
+                "To make information look nicer.",
+                "To translate information into another language.",
+                "To make information more complex.",
+                "To organise information clearly."
+              ],
+              "a": 3,
+              "lesson": "comparing-the-life-cycles-of-mammals-and-birds"
+            }
+          ]
+        },
+        {
+          "lessonSlug": "more-about-endangered-animals-non-statutory",
+          "lessonTitle": "More about endangered animals (non-statutory Climate Change & Sustainability)",
+          "items": [
+            {
+              "q": "What is a species?",
+              "options": [
+                "A group of animals with very few similar characteristics",
+                "An animal that has adapted to its habitat",
+                "An extinct animal",
+                "A distinct type of living organism"
+              ],
+              "a": 3,
+              "lesson": "more-about-endangered-animals-non-statutory"
+            },
+            {
+              "q": "What are endangered animals at risk of?",
+              "options": [
+                "Producing too many offspring",
+                "Becoming dangerous to humans",
+                "Becoming extinct"
+              ],
+              "a": 2,
+              "lesson": "more-about-endangered-animals-non-statutory"
+            },
+            {
+              "q": "What does it mean when a species has become extinct?",
+              "options": [
+                "The species has lost its food source",
+                "There will never be any more of that species.",
+                "The species has lost its habitat.",
+                "It will be very hard for that species to reproduce."
+              ],
+              "a": 1,
+              "lesson": "more-about-endangered-animals-non-statutory"
+            },
+            {
+              "q": "Which of these is an example of climate change?",
+              "options": [
+                "The weather being warmer today than it was yesterday",
+                "The temperature of the ocean steadily warming up over time",
+                "Forests being cut down to make way for new buildings",
+                "Hot weather in summer in the UK"
+              ],
+              "a": 1,
+              "lesson": "more-about-endangered-animals-non-statutory"
+            },
+            {
+              "q": "Why do scientists present their findings in a clear and interesting way?",
+              "options": [
+                "Because they want to seem clever",
+                "Because they want very few people to understand it",
+                "Because they want as many people as possible to understand it"
+              ],
+              "a": 2,
+              "lesson": "more-about-endangered-animals-non-statutory"
+            },
+            {
+              "q": "What does it mean to communicate something?",
+              "options": [
+                "To move something from one place to another",
+                "To have something in common",
+                "To share or exchange information",
+                "To exclude something"
+              ],
+              "a": 2,
+              "lesson": "more-about-endangered-animals-non-statutory"
+            },
+            {
+              "q": "Which of these is not work that conservationists do?",
+              "options": [
+                "Finding sites for deforestation",
+                "Raising awareness about endangered animals",
+                "Protecting endangered species",
+                "Observing endangered species in the wild"
+              ],
+              "a": 0,
+              "lesson": "more-about-endangered-animals-non-statutory"
+            }
+          ]
+        },
+        {
+          "lessonSlug": "animal-gestation-periods",
+          "lessonTitle": "Animal gestation periods",
+          "items": [
+            {
+              "q": "Which of these animal types give birth to live young?",
+              "options": [
+                "Mammals",
+                "Amphibians",
+                "Insects",
+                "Reptiles"
+              ],
+              "a": 0,
+              "lesson": "animal-gestation-periods"
+            },
+            {
+              "q": "Which of these is not a mammal?",
+              "options": [
+                "Human",
+                "Penguin",
+                "Chimpanzee",
+                "Dolphin"
+              ],
+              "a": 1,
+              "lesson": "animal-gestation-periods"
+            },
+            {
+              "q": "What are an animal’s offspring?",
+              "options": [
+                "Their body coverings.",
+                "Their young (babies).",
+                "Their food sources.",
+                "Their habitats."
+              ],
+              "a": 1,
+              "lesson": "animal-gestation-periods"
+            },
+            {
+              "q": "Which of these words means to find out more about something by using other sources of information?",
+              "options": [
+                "Research",
+                "Estimate",
+                "Measure",
+                "Question"
+              ],
+              "a": 0,
+              "lesson": "animal-gestation-periods"
+            },
+            {
+              "q": "Which of these animals is likely to have the shortest gestation period?",
+              "options": [
+                "Dog",
+                "Horse",
+                "Rhinoceros",
+                "Gerbil"
+              ],
+              "a": 3,
+              "lesson": "animal-gestation-periods"
+            },
+            {
+              "q": "Which of these animals would not spend time gestating inside its mother’s body?",
+              "options": [
+                "Elephant",
+                "Bat",
+                "Human",
+                "Frog"
+              ],
+              "a": 3,
+              "lesson": "animal-gestation-periods"
+            },
+            {
+              "q": "Look at the table. What would be a sensible prediction for the gestation period of a fox?",
+              "options": [
+                "300 days",
+                "50 days",
+                "10 days",
+                "200 days"
+              ],
+              "a": 1,
+              "lesson": "animal-gestation-periods"
+            }
+          ]
+        },
+        {
+          "lessonSlug": "bird-life-cycles",
+          "lessonTitle": "Bird life cycles",
+          "items": [
+            {
+              "q": "Which of these is a living thing?",
+              "options": [
+                "an owl",
+                "a lit candle",
+                "a leaf fallen from a tree"
+              ],
+              "a": 0,
+              "lesson": "bird-life-cycles"
+            },
+            {
+              "q": "Which of these descriptions is about birds?",
+              "options": [
+                "They are warm-blooded with feathers, wings and a beak.",
+                "They are cold-blooded and lay eggs.",
+                "They are cold-blooded and have feathers.",
+                "They are warm-blooded with hair or fur."
+              ],
+              "a": 0,
+              "lesson": "bird-life-cycles"
+            },
+            {
+              "q": "Which of these animals is not a bird?",
+              "options": [
+                "[object Object]",
+                "[object Object]",
+                "[object Object]",
+                "[object Object]"
+              ],
+              "a": 0,
+              "lesson": "bird-life-cycles"
+            },
+            {
+              "q": "What does 'reproduce' mean?",
+              "options": [
+                "To move something to a different home.",
+                "To make more of something.",
+                "To look after something."
+              ],
+              "a": 1,
+              "lesson": "bird-life-cycles"
+            },
+            {
+              "q": "What does an animal life cycle diagram show us?",
+              "options": [
+                "The way an animal moves.",
+                "The stages an animal goes through over time.",
+                "Where an animal lives.",
+                "How an animal finds its food."
+              ],
+              "a": 1,
+              "lesson": "bird-life-cycles"
+            },
+            {
+              "q": "Which statement about eggs is correct?",
+              "options": [
+                "The bird inside the egg doesn't change.",
+                "The bird inside an egg is not alive.",
+                "The bird inside the egg needs time to fully form."
+              ],
+              "a": 2,
+              "lesson": "bird-life-cycles"
+            }
+          ]
+        },
+        {
+          "lessonSlug": "insect-life-cycles",
+          "lessonTitle": "Insect life cycles",
+          "items": [
+            {
+              "q": "Insects are invertebrates. What does ‘invertebrate’ mean?",
+              "options": [
+                "An animal without a spine (backbone)",
+                "An animal without a digestive system",
+                "An animal without a brain",
+                "An animal without legs"
+              ],
+              "a": 0,
+              "lesson": "insect-life-cycles"
+            },
+            {
+              "q": "Which of these is not part of an insect’s segmented body?",
+              "options": [
+                "Abdomen",
+                "Torso",
+                "Thorax",
+                "Head"
+              ],
+              "a": 1,
+              "lesson": "insect-life-cycles"
+            },
+            {
+              "q": "Animals can reproduce. What does this mean?",
+              "options": [
+                "They live together with animals of the same type",
+                "They make more animals of the same type",
+                "They hunt for food",
+                "They have a life cycle"
+              ],
+              "a": 1,
+              "lesson": "insect-life-cycles"
+            },
+            {
+              "q": "What are insect antennae for?",
+              "options": [
+                "Tasting food",
+                "Sensing the world around them",
+                "Extra legs",
+                "Scaring away predators"
+              ],
+              "a": 1,
+              "lesson": "insect-life-cycles"
+            },
+            {
+              "q": "Which stage does not appear in the insect life cycle?",
+              "options": [
+                "Pupa",
+                "Tadpole",
+                "Egg",
+                "Larva"
+              ],
+              "a": 1,
+              "lesson": "insect-life-cycles"
+            },
+            {
+              "q": "Which statement is false?",
+              "options": [
+                "Insects are cold-blooded",
+                "Insects are invertebrates",
+                "Insects hatch from eggs",
+                "Insects drink milk form their mother when young"
+              ],
+              "a": 3,
+              "lesson": "insect-life-cycles"
+            },
+            {
+              "q": "Which diagram would be best for communicating the stages an insect goes through as it ages?",
+              "options": [
+                "Life cycle diagram",
+                "Table",
+                "Venn diagram",
+                "Food chain"
+              ],
+              "a": 0,
+              "lesson": "insect-life-cycles"
+            }
+          ]
+        },
+        {
+          "lessonSlug": "animal-groups",
+          "lessonTitle": "Animal groups",
+          "items": [
+            {
+              "q": "Vertebrates and invertebrates are different types of animals. What do vertebrates have that invertebrates do not have?",
+              "options": [
+                "Fur",
+                "A tail",
+                "A backbone (spine)",
+                "Arms and legs"
+              ],
+              "a": 2,
+              "lesson": "animal-groups"
+            },
+            {
+              "q": "What do fish use gills for?",
+              "options": [
+                "Hunting for food",
+                "Breathing under water",
+                "Digesting food"
+              ],
+              "a": 1,
+              "lesson": "animal-groups"
+            },
+            {
+              "q": "What does 'having things in common' mean?",
+              "options": [
+                "Having features or characteristics which are the same.",
+                "Having features or characteristics that are different.",
+                "Having the most popular of something."
+              ],
+              "a": 0,
+              "lesson": "animal-groups"
+            },
+            {
+              "q": "How do scientists decide which group an animal belongs in?",
+              "options": [
+                "They look at the habitat the animal lives in.",
+                "They see which group it has the most characteristics in common with.",
+                "They observe it to see if it can fly or swim."
+              ],
+              "a": 1,
+              "lesson": "animal-groups"
+            },
+            {
+              "q": "Which of these animals is not a mammal?",
+              "options": [
+                "fox",
+                "dolphin",
+                "frog",
+                "bat"
+              ],
+              "a": 2,
+              "lesson": "animal-groups"
+            },
+            {
+              "q": "Which of these characteristics is not common for all birds?",
+              "options": [
+                "They can fly.",
+                "They have wings, feathers and a beak.",
+                "They are warm-blooded.",
+                "They lay eggs."
+              ],
+              "a": 0,
+              "lesson": "animal-groups"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "unitSlug": "human-development",
+      "unitTitle": "Human development",
+      "lessons": [
+        {
+          "lessonSlug": "more-about-human-development",
+          "lessonTitle": "More about human development",
+          "items": [
+            {
+              "q": "Which of these statements about humans is not true?",
+              "options": [
+                "They stop growing taller at the end of puberty.",
+                "They grow and develop inside their mother's womb during a gestation period.",
+                "They are mammals who give birth to live young.",
+                "They all reach development milestones at the same time."
+              ],
+              "a": 3,
+              "lesson": "more-about-human-development"
+            },
+            {
+              "q": "What is a survey?",
+              "options": [
+                "a set of statements giving information",
+                "a set of questions used to gather information",
+                "a set of numbers that tell us about populations",
+                "a set of coordinates used to locate something on a map"
+              ],
+              "a": 1,
+              "lesson": "more-about-human-development"
+            },
+            {
+              "q": "Which of these questions would not be relevant to a human development survey?",
+              "options": [
+                "How old were you when you took your first steps?",
+                "How old were you when your first tooth fell out?",
+                "How old were you when you had your first holiday?",
+                "How old were you when you noticed your first grey hairs?"
+              ],
+              "a": 2,
+              "lesson": "more-about-human-development"
+            },
+            {
+              "q": "Which of these statements about surveys is not true?",
+              "options": [
+                "Surveys use a sample of people to help us understand whole populations.",
+                "Survey questions should be planned carefully.",
+                "Surveys must be done with every single person in a particular population.",
+                "Surveys can include different types of questions."
+              ],
+              "a": 2,
+              "lesson": "more-about-human-development"
+            },
+            {
+              "q": "Why are surveys taken from a sample of people, not every single person in a population?",
+              "options": [
+                "The amount of people surveyed won’t have any effect on the results.",
+                "Everyone will give the same answers.",
+                "It would not be possible to get every single person to respond."
+              ],
+              "a": 2,
+              "lesson": "more-about-human-development"
+            }
+          ]
+        },
+        {
+          "lessonSlug": "the-impact-of-population-growth-non-statutory",
+          "lessonTitle": "The impact of population growth ( non-statutory Climate Change & Sustainability)",
+          "items": [
+            {
+              "q": "What is life expectancy?",
+              "options": [
+                "the measure of how long a person may live",
+                "the measure of a person’s height over time",
+                "the measure of how many humans there are on Earth"
+              ],
+              "a": 0,
+              "lesson": "the-impact-of-population-growth-non-statutory"
+            },
+            {
+              "q": "When something increases, what does this mean?",
+              "options": [
+                "it grows or gets bigger",
+                "it stays the same",
+                "it shrinks or gets smaller",
+                "it gets folded up"
+              ],
+              "a": 0,
+              "lesson": "the-impact-of-population-growth-non-statutory"
+            },
+            {
+              "q": "Scientists can use line graphs to make predictions about what may happen in future. What is a prediction?",
+              "options": [
+                "an estimate or guess about a number",
+                "a statement about what might happen",
+                "the findings from research",
+                "a question about what might happen"
+              ],
+              "a": 1,
+              "lesson": "the-impact-of-population-growth-non-statutory"
+            },
+            {
+              "q": "Which type of diagram is best for showing how something changes over time?",
+              "options": [
+                "a table",
+                "a line graph",
+                "a bar chart",
+                "a Venn diagram"
+              ],
+              "a": 1,
+              "lesson": "the-impact-of-population-growth-non-statutory"
+            },
+            {
+              "q": "Which of these is the main factor contributing to population growth?",
+              "options": [
+                "more food being produced",
+                "people living longer",
+                "more babies being born",
+                "more houses being built"
+              ],
+              "a": 1,
+              "lesson": "the-impact-of-population-growth-non-statutory"
+            },
+            {
+              "q": "What is population growth?",
+              "options": [
+                "the increase in average human mass over time",
+                "the increase in the number of humans on Earth over time",
+                "the increase in average human height over time",
+                "the increase in life expectancy of humans over time"
+              ],
+              "a": 1,
+              "lesson": "the-impact-of-population-growth-non-statutory"
+            },
+            {
+              "q": "Which of these things would not increase as the global population grows?",
+              "options": [
+                "waste production",
+                "electricity use",
+                "spaces for wildlife habitats",
+                "demand for food"
+              ],
+              "a": 2,
+              "lesson": "the-impact-of-population-growth-non-statutory"
+            }
+          ]
+        },
+        {
+          "lessonSlug": "changes-in-childhood",
+          "lessonTitle": "Changes in  childhood",
+          "items": [
+            {
+              "q": "Young mammals grow and develop in which organ inside their mother's?",
+              "options": [
+                "Liver",
+                "Stomach",
+                "Womb",
+                "Intestines"
+              ],
+              "a": 2,
+              "lesson": "changes-in-childhood"
+            },
+            {
+              "q": "How long are humans considered to be babies?",
+              "options": [
+                "2 years",
+                "1 year",
+                "1 month",
+                "6 months"
+              ],
+              "a": 1,
+              "lesson": "changes-in-childhood"
+            },
+            {
+              "q": "Which of these statements about mammals is not true?",
+              "options": [
+                "Mammals grow inside their mother’s wombs.",
+                "Mammals are born living from their mothers.",
+                "Mammals are hatched from eggs.",
+                "Mammal offspring show some resemblance to their parents."
+              ],
+              "a": 2,
+              "lesson": "changes-in-childhood"
+            },
+            {
+              "q": "At what age do humans start eating foods other than milk?",
+              "options": [
+                "Around 6 years",
+                "Around 6 days",
+                "Around 6 months",
+                "Around 6 weeks"
+              ],
+              "a": 2,
+              "lesson": "changes-in-childhood"
+            },
+            {
+              "q": "At what age do children become toddlers?",
+              "options": [
+                "6 months old",
+                "12 months old",
+                "3 years old",
+                "2 years old"
+              ],
+              "a": 1,
+              "lesson": "changes-in-childhood"
+            },
+            {
+              "q": "Which of these skills do most humans not usually learn as children?",
+              "options": [
+                "Understanding numbers",
+                "Reading",
+                "Writing",
+                "Driving"
+              ],
+              "a": 3,
+              "lesson": "changes-in-childhood"
+            },
+            {
+              "q": "Which of these statements about children is not true?",
+              "options": [
+                "Children’s social skills improve as they get older.",
+                "Many children learn to ride a bike.",
+                "All children develop at the same rate.",
+                "Children usually need some help from their carers to survive and stay healthy."
+              ],
+              "a": 2,
+              "lesson": "changes-in-childhood"
+            },
+            {
+              "q": "Which of these would be a good way to record different stages of human development?",
+              "options": [
+                "A photograph of a baby",
+                "A Venn diagram",
+                "A line graph",
+                "A timeline"
+              ],
+              "a": 3,
+              "lesson": "changes-in-childhood"
+            }
+          ]
+        },
+        {
+          "lessonSlug": "changes-during-puberty",
+          "lessonTitle": "Changes during puberty",
+          "items": [
+            {
+              "q": "Which of these animals is a mammal?",
+              "options": [
+                "Humans",
+                "Clownfish",
+                "Penguins",
+                "Crocodiles"
+              ],
+              "a": 0,
+              "lesson": "changes-during-puberty"
+            },
+            {
+              "q": "Humans become toddlers when they are around ...",
+              "options": [
+                "ten years old.",
+                "one year old.",
+                "five years old.",
+                "two years old."
+              ],
+              "a": 1,
+              "lesson": "changes-during-puberty"
+            },
+            {
+              "q": "At what stage in their development do humans usually stop growing?",
+              "options": [
+                "Adult",
+                "Child",
+                "Baby",
+                "Toddler"
+              ],
+              "a": 0,
+              "lesson": "changes-during-puberty"
+            },
+            {
+              "q": "What can human adults do that human children cannot?",
+              "options": [
+                "Eat a range of foods",
+                "Communicate",
+                "Walk",
+                "Reproduce"
+              ],
+              "a": 3,
+              "lesson": "changes-during-puberty"
+            },
+            {
+              "q": "Between what ages are young humans considered to be children?",
+              "options": [
+                "1-3 years old",
+                "12-20 years old",
+                "3-12 years old",
+                "0-1 years old"
+              ],
+              "a": 2,
+              "lesson": "changes-during-puberty"
+            },
+            {
+              "q": "What is puberty?",
+              "options": [
+                "The name for a group of organs inside a human’s body",
+                "The time humans are aged from 13-19 years old",
+                "The time when human bodies change to be more like adult bodies",
+                "A type of body hair grown by humans"
+              ],
+              "a": 2,
+              "lesson": "changes-during-puberty"
+            },
+            {
+              "q": "When does puberty usually start for girls?",
+              "options": [
+                "Between the ages of 15 and 20",
+                "Between the ages of 12 and 16",
+                "Between the ages of 10 and 14",
+                "Between the ages of 8 and 12"
+              ],
+              "a": 2,
+              "lesson": "changes-during-puberty"
+            },
+            {
+              "q": "When does puberty usually begin for boys?",
+              "options": [
+                "Between the ages of 10 and 14",
+                "Between the ages of 12 and 16",
+                "Between the ages of 8 and 12",
+                "Between the ages of 15 and 20"
+              ],
+              "a": 1,
+              "lesson": "changes-during-puberty"
+            }
+          ]
+        },
+        {
+          "lessonSlug": "changes-in-old-age",
+          "lessonTitle": "Changes in old age",
+          "items": [
+            {
+              "q": "What are muscles for?",
+              "options": [
+                "Movement",
+                "Sensing the world around us",
+                "Protecting our organs"
+              ],
+              "a": 0,
+              "lesson": "changes-in-old-age"
+            },
+            {
+              "q": "What is a person's vision?",
+              "options": [
+                "Their ability to hear",
+                "Their ability to run",
+                "Their ability to see",
+                "Their ability to plan ahead"
+              ],
+              "a": 2,
+              "lesson": "changes-in-old-age"
+            },
+            {
+              "q": "Which of these statements about humans is not true?",
+              "options": [
+                "Humans are amphibians",
+                "Humans are vertebrates",
+                "Humans are mammals",
+                "Humans are animals"
+              ],
+              "a": 0,
+              "lesson": "changes-in-old-age"
+            },
+            {
+              "q": "Around what age does the elderly stage of a human’s life generally begin?",
+              "options": [
+                "75",
+                "65",
+                "45",
+                "55"
+              ],
+              "a": 1,
+              "lesson": "changes-in-old-age"
+            },
+            {
+              "q": "How could we find out about the changes our elderly friends and family experience during old age?",
+              "options": [
+                "Asking them questions",
+                "Reading a book about humans",
+                "Researching online",
+                "Carrying out a fair test"
+              ],
+              "a": 0,
+              "lesson": "changes-in-old-age"
+            }
+          ]
+        },
+        {
+          "lessonSlug": "changes-in-humans-before-and-after-birth",
+          "lessonTitle": "Changes in humans before and after birth",
+          "items": [
+            {
+              "q": "Which statement below describes a feature of a mammal?",
+              "options": [
+                "Mammals have scales.",
+                "Mammals have feathers.",
+                "Mammals have hair or fur."
+              ],
+              "a": 2,
+              "lesson": "changes-in-humans-before-and-after-birth"
+            },
+            {
+              "q": "Which statement below is true about mammals?",
+              "options": [
+                "Most female mammals do not have babies.",
+                "Most female mammals lay eggs.",
+                "Most female mammals carry their babies inside them."
+              ],
+              "a": 2,
+              "lesson": "changes-in-humans-before-and-after-birth"
+            },
+            {
+              "q": "Which word refers to a human in the first stage of life?",
+              "options": [
+                "adult",
+                "teenager",
+                "child",
+                "baby"
+              ],
+              "a": 3,
+              "lesson": "changes-in-humans-before-and-after-birth"
+            },
+            {
+              "q": "Which word does not refer to an animal when it is a baby or child?",
+              "options": [
+                "parent",
+                "offspring",
+                "young"
+              ],
+              "a": 0,
+              "lesson": "changes-in-humans-before-and-after-birth"
+            },
+            {
+              "q": "Mammals give birth to live young. Which of these animals is not a mammal?",
+              "options": [
+                "human",
+                "horse",
+                "penguin",
+                "pig"
+              ],
+              "a": 2,
+              "lesson": "changes-in-humans-before-and-after-birth"
+            },
+            {
+              "q": "Approximately how long does it take for most humans to grow and develop inside of their mother's body before they are born?",
+              "options": [
+                "9 weeks",
+                "9 days",
+                "9 months",
+                "9 years"
+              ],
+              "a": 2,
+              "lesson": "changes-in-humans-before-and-after-birth"
+            }
+          ]
+        },
+        {
+          "lessonSlug": "changes-in-adulthood",
+          "lessonTitle": "Changes in adulthood",
+          "items": [
+            {
+              "q": "What are muscles for?",
+              "options": [
+                "Growing",
+                "Learning",
+                "Protection",
+                "Moving"
+              ],
+              "a": 3,
+              "lesson": "changes-in-adulthood"
+            },
+            {
+              "q": "When we talk about our intellectual development we mean the way our ____________ develops.",
+              "options": [
+                "muscles",
+                "brain",
+                "bones"
+              ],
+              "a": 1,
+              "lesson": "changes-in-adulthood"
+            },
+            {
+              "q": "Around what age does the middle age stage of adulthood begin?",
+              "options": [
+                "40 years old",
+                "50 years old",
+                "60 years old",
+                "30 years old"
+              ],
+              "a": 0,
+              "lesson": "changes-in-adulthood"
+            },
+            {
+              "q": "By which stage have humans fully developed physically and intellectually?",
+              "options": [
+                "Adolescent",
+                "Adult",
+                "Child",
+                "Baby"
+              ],
+              "a": 1,
+              "lesson": "changes-in-adulthood"
+            },
+            {
+              "q": "Which of these body changes happens during middle age?",
+              "options": [
+                "Hair begins turning grey",
+                "More body hair grows",
+                "Adult teeth start coming in",
+                "Voice gets deeper"
+              ],
+              "a": 0,
+              "lesson": "changes-in-adulthood"
+            },
+            {
+              "q": "Which of these would not be a good way to record the changes that happen during adulthood?",
+              "options": [
+                "A timeline",
+                "A sequencing diagram",
+                "A photograph of an adult",
+                "A diary explaining changes over time"
+              ],
+              "a": 2,
+              "lesson": "changes-in-adulthood"
+            }
+          ]
+        },
+        {
+          "lessonSlug": "representing-data-about-human-height",
+          "lessonTitle": "Representing data about human height",
+          "items": [
+            {
+              "q": "At which age group do humans generally stop growing taller?",
+              "options": [
+                "adult",
+                "toddler",
+                "child",
+                "baby"
+              ],
+              "a": 0,
+              "lesson": "representing-data-about-human-height"
+            },
+            {
+              "q": "Which of these statements about human growth is correct?",
+              "options": [
+                "Humans only grow taller on their birthdays.",
+                "Humans grow taller continuously from birth until the end of adolescence.",
+                "Humans only grow taller when they eat healthy food.",
+                "Humans grow taller continuously from birth until the end of childhood."
+              ],
+              "a": 1,
+              "lesson": "representing-data-about-human-height"
+            },
+            {
+              "q": "How can we find out how tall a human is?",
+              "options": [
+                "by measuring their height",
+                "by weighing them",
+                "by making an estimate",
+                "by asking their age"
+              ],
+              "a": 0,
+              "lesson": "representing-data-about-human-height"
+            },
+            {
+              "q": "What number is the arrow pointing to on this number line?",
+              "options": [
+                "85",
+                "91",
+                "90",
+                "95"
+              ],
+              "a": 1,
+              "lesson": "representing-data-about-human-height"
+            },
+            {
+              "q": "What does calculate mean?",
+              "options": [
+                "to plan something",
+                "to add, subtract, divide or multiply numbers",
+                "to find the total of a set of numbers",
+                "to use a calculator"
+              ],
+              "a": 1,
+              "lesson": "representing-data-about-human-height"
+            },
+            {
+              "q": "What sort of graph would we use to show changes in human height from birth to adulthood?",
+              "options": [
+                "line graph",
+                "bar chart",
+                "pie chart"
+              ],
+              "a": 0,
+              "lesson": "representing-data-about-human-height"
+            },
+            {
+              "q": "On this graph, what variable is shown on the x-axis?",
+              "options": [
+                "the number of children measured",
+                "the age of children",
+                "the height of children"
+              ],
+              "a": 1,
+              "lesson": "representing-data-about-human-height"
+            },
+            {
+              "q": "Which of these graphs could show how human height changes from birth to adolescence?",
+              "options": [
+                "[object Object]",
+                "[object Object]",
+                "[object Object]"
+              ],
+              "a": 0,
+              "lesson": "representing-data-about-human-height"
+            },
+            {
+              "q": "Andeep has measured the height of some children and would like to plot his data on a line graph. What does plot mean?",
+              "options": [
+                "Find the total of a set of data.",
+                "Mark each point on a line graph in the correct position.",
+                "Find the answer to a calculation.",
+                "Label the axes on a line graph."
+              ],
+              "a": 1,
+              "lesson": "representing-data-about-human-height"
+            },
+            {
+              "q": "Why might scientists find a mean average of a set of numbers?",
+              "options": [
+                "To practise their calculation skills.",
+                "To make it easier to analyse large data sets.",
+                "To find the largest and smallest numbers in their data set.",
+                "To find a total for all of their data together."
+              ],
+              "a": 1,
+              "lesson": "representing-data-about-human-height"
+            },
+            {
+              "q": "What is the mean average of these three children’s heights?",
+              "options": [
+                "105 cm",
+                "100 cm",
+                "104 cm",
+                "312 cm"
+              ],
+              "a": 2,
+              "lesson": "representing-data-about-human-height"
+            }
+          ]
+        },
+        {
+          "lessonSlug": "finding-out-about-human-height",
+          "lessonTitle": "Finding out about human height",
+          "items": [
+            {
+              "q": "By what age approximately have humans generally stopped growing?",
+              "options": [
+                "30",
+                "20",
+                "10",
+                "40"
+              ],
+              "a": 1,
+              "lesson": "finding-out-about-human-height"
+            },
+            {
+              "q": "During which stage of human development does puberty take place?",
+              "options": [
+                "baby",
+                "child",
+                "adolescent",
+                "adult"
+              ],
+              "a": 2,
+              "lesson": "finding-out-about-human-height"
+            },
+            {
+              "q": "What does ‘continuous’ mean?",
+              "options": [
+                "moving at different speeds",
+                "happening constantly without stopping",
+                "happening very slowly",
+                "stopping and starting repeatedly"
+              ],
+              "a": 1,
+              "lesson": "finding-out-about-human-height"
+            },
+            {
+              "q": "What do we mean when we describe food as ‘nutritious’?",
+              "options": [
+                "It contains lots of different types of food.",
+                "It contains lots of fat and sugar.",
+                "It contains no fat or sugar.",
+                "It contains lots of nutrients that are good for our bodies."
+              ],
+              "a": 3,
+              "lesson": "finding-out-about-human-height"
+            },
+            {
+              "q": "How do humans grow from birth to adulthood?",
+              "options": [
+                "continuously",
+                "just on their birthdays",
+                "in spurts",
+                "just when they eat healthily"
+              ],
+              "a": 0,
+              "lesson": "finding-out-about-human-height"
+            },
+            {
+              "q": "Which of these people is likely to be the shortest?",
+              "options": [
+                "an adult woman born in 2000",
+                "an adult woman born in 1850",
+                "an adult man born in 1850",
+                "An adult woman born in 2000"
+              ],
+              "a": 1,
+              "lesson": "finding-out-about-human-height"
+            }
+          ]
+        },
+        {
+          "lessonSlug": "analysing-data-about-human-height",
+          "lessonTitle": "Analysing data about human height",
+          "items": [
+            {
+              "q": "What number is marked on this number line?",
+              "options": [
+                "6",
+                "7.5",
+                "6.5",
+                "7"
+              ],
+              "a": 2,
+              "lesson": "analysing-data-about-human-height"
+            },
+            {
+              "q": "Which of these units can be used to measure human height?",
+              "options": [
+                "kilograms",
+                "grams",
+                "kilometres",
+                "centimetres"
+              ],
+              "a": 3,
+              "lesson": "analysing-data-about-human-height"
+            },
+            {
+              "q": "Why might scientists use a line graph to show their results?",
+              "options": [
+                "To make their data more confusing.",
+                "To make their data look prettier.",
+                "To practise their maths and science skills.",
+                "To make their data easier to understand and analyse."
+              ],
+              "a": 3,
+              "lesson": "analysing-data-about-human-height"
+            },
+            {
+              "q": "Which of these diagrams is a bar chart?",
+              "options": [
+                "[object Object]",
+                "A",
+                "[object Object]"
+              ],
+              "a": 1,
+              "lesson": "analysing-data-about-human-height"
+            },
+            {
+              "q": "Which of these graphs could show changes in human height between the ages of 25 and 40?",
+              "options": [
+                "[object Object]",
+                "[object Object]",
+                "[object Object]"
+              ],
+              "a": 0,
+              "lesson": "analysing-data-about-human-height"
+            },
+            {
+              "q": "According to this graph, how tall is a 1½-year-old likely to be?",
+              "options": [
+                "around 85 cm",
+                "around 80 cm",
+                "around 75 cm",
+                "around 90 cm"
+              ],
+              "a": 1,
+              "lesson": "analysing-data-about-human-height"
+            },
+            {
+              "q": "Andeep’s sister is 67 cm tall. Use the graph to predict how old she is likely to be.",
+              "options": [
+                "around 6 months old",
+                "around 9 months old",
+                "around 3 months old",
+                "around 1 year old"
+              ],
+              "a": 0,
+              "lesson": "analysing-data-about-human-height"
+            }
+          ]
+        },
+        {
+          "lessonSlug": "life-expectancy-non-statutory",
+          "lessonTitle": "Life expectancy (non-statutory Climate Change & Sustainability)",
+          "items": [
+            {
+              "q": "Which of these types of diagram is a line graph?",
+              "options": [
+                "[object Object]",
+                "[object Object]",
+                "[object Object]"
+              ],
+              "a": 0,
+              "lesson": "life-expectancy-non-statutory"
+            },
+            {
+              "q": "What is pollution?",
+              "options": [
+                "When people use electricity.",
+                "When harmful materials are put into the environment.",
+                "When there is not enough of something to go round everyone.",
+                "When animals, including humans, become ill."
+              ],
+              "a": 1,
+              "lesson": "life-expectancy-non-statutory"
+            },
+            {
+              "q": "What is a person’s diet?",
+              "options": [
+                "The healthy foods that they eat.",
+                "All of the foods they eat regularly.",
+                "What they eat when they are trying to reduce calories.",
+                "The meal they have in the evening."
+              ],
+              "a": 1,
+              "lesson": "life-expectancy-non-statutory"
+            },
+            {
+              "q": "On this graph, what is shown on the y axis?",
+              "options": [
+                "the age of children measured",
+                "the number of children measured",
+                "the height of children measured"
+              ],
+              "a": 2,
+              "lesson": "life-expectancy-non-statutory"
+            },
+            {
+              "q": "Why would we use a line graph to represent life expectancy each century from 1200 CE to now?",
+              "options": [
+                "Because line graphs are simple to draw.",
+                "Because line graphs show changes over time.",
+                "Because line graphs make it easy to find an average."
+              ],
+              "a": 1,
+              "lesson": "life-expectancy-non-statutory"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "unitSlug": "earth-sun-and-moon",
+      "unitTitle": "Earth, Sun and Moon",
+      "lessons": [
+        {
+          "lessonSlug": "the-shape-of-earth",
+          "lessonTitle": "The shape of Earth",
+          "items": [
+            {
+              "q": "What is the name of this object in space?",
+              "options": [
+                "Earth",
+                "The Moon",
+                "Mars",
+                "The Sun"
+              ],
+              "a": 0,
+              "lesson": "the-shape-of-earth"
+            },
+            {
+              "q": "What is the name of this object in space?",
+              "options": [
+                "The Sun",
+                "Earth",
+                "Saturn",
+                "The Moon"
+              ],
+              "a": 0,
+              "lesson": "the-shape-of-earth"
+            },
+            {
+              "q": "What is the name of this object in space?",
+              "options": [
+                "The Moon",
+                "Earth",
+                "Jupiter",
+                "The Sun"
+              ],
+              "a": 0,
+              "lesson": "the-shape-of-earth"
+            },
+            {
+              "q": "Light from the Sun can be dangerous. Which item is *not* something that can help protect us from the Sun?",
+              "options": [
+                "sun cream",
+                "sun flower",
+                "sun hat",
+                "sun glasses"
+              ],
+              "a": 1,
+              "lesson": "the-shape-of-earth"
+            },
+            {
+              "q": "What is the name of this shape?",
+              "options": [
+                "cylinder",
+                "sphere",
+                "circle",
+                "disc"
+              ],
+              "a": 1,
+              "lesson": "the-shape-of-earth"
+            },
+            {
+              "q": "Which statement about the shape of Earth is true?",
+              "options": [
+                "People have disagreed about the shape of Earth.",
+                "No one has ever thought about the shape of Earth.",
+                "People have always agreed about the shape of Earth."
+              ],
+              "a": 0,
+              "lesson": "the-shape-of-earth"
+            },
+            {
+              "q": "Which statement is *not* a reason why scientists gather information called evidence?",
+              "options": [
+                "To help us to know which scientists are the best.",
+                "To help us to understand if something is true or not true.",
+                "To help us to understand and explain the world better."
+              ],
+              "a": 0,
+              "lesson": "the-shape-of-earth"
+            },
+            {
+              "q": "Which of these could people in ancient history do to collect evidence about Earth?",
+              "options": [
+                "Study video recordings from space",
+                "Take a photograph",
+                "Make observations"
+              ],
+              "a": 2,
+              "lesson": "the-shape-of-earth"
+            },
+            {
+              "q": "Which evidence helps us to understand that Earth is round?",
+              "options": [
+                "You can see the top of a ship first as it moves towards you from the horizon.",
+                "You can see the bottom of a ship first as it moves towards you from the horizon.",
+                "You can see all of a ship as it moves towards you from the horizon."
+              ],
+              "a": 0,
+              "lesson": "the-shape-of-earth"
+            },
+            {
+              "q": "What is the name of the shape of Earth?",
+              "options": [
+                "disc",
+                "cylinder",
+                "sphere",
+                "circle"
+              ],
+              "a": 2,
+              "lesson": "the-shape-of-earth"
+            }
+          ]
+        },
+        {
+          "lessonSlug": "scientific-theories-from-the-past-non-statutory",
+          "lessonTitle": "Scientific theories from the past (non-statutory)",
+          "items": [
+            {
+              "q": "Which of these statements is true?",
+              "options": [
+                "Earth orbits the Sun.",
+                "The Sun orbits Earth.",
+                "The Moon orbits the Sun.",
+                "The Sun orbits the Moon."
+              ],
+              "a": 0,
+              "lesson": "scientific-theories-from-the-past-non-statutory"
+            },
+            {
+              "q": "What do the Sun, Earth and Moon all have in common?",
+              "options": [
+                "They are all stars.",
+                "They are all approximately spherical.",
+                "They all travel around the solar system.",
+                "They are all planets."
+              ],
+              "a": 1,
+              "lesson": "scientific-theories-from-the-past-non-statutory"
+            },
+            {
+              "q": "What equipment might scientists on Earth use to find out more about objects in space?",
+              "options": [
+                "thermometer",
+                "ruler",
+                "telescope",
+                "microscope"
+              ],
+              "a": 2,
+              "lesson": "scientific-theories-from-the-past-non-statutory"
+            },
+            {
+              "q": "What is the name of a scientist who studies space?",
+              "options": [
+                "biologist",
+                "chemist",
+                "astronomer",
+                "engineer"
+              ],
+              "a": 2,
+              "lesson": "scientific-theories-from-the-past-non-statutory"
+            },
+            {
+              "q": "Why does the Sun appear to move across the sky each day?",
+              "options": [
+                "Because Earth rotates on its axis.",
+                "Because the Sun rotates on its axis.",
+                "Because the Sun orbits Earth."
+              ],
+              "a": 0,
+              "lesson": "scientific-theories-from-the-past-non-statutory"
+            },
+            {
+              "q": "Which statement is true about scientists' ideas about the solar system?",
+              "options": [
+                "They have stayed the same over time.",
+                "They will never change.",
+                "They have changed over time."
+              ],
+              "a": 2,
+              "lesson": "scientific-theories-from-the-past-non-statutory"
+            },
+            {
+              "q": "Which of these objects in space is at the centre of the geocentric model of the solar system?",
+              "options": [
+                "The Sun",
+                "The Moon",
+                "Earth"
+              ],
+              "a": 2,
+              "lesson": "scientific-theories-from-the-past-non-statutory"
+            }
+          ]
+        },
+        {
+          "lessonSlug": "why-we-have-day-and-night",
+          "lessonTitle": "Why we have day and night",
+          "items": [
+            {
+              "q": "Which object would not be good to make a model of the Sun?",
+              "options": [
+                "[object Object]",
+                "[object Object]",
+                "[object Object]"
+              ],
+              "a": 0,
+              "lesson": "why-we-have-day-and-night"
+            },
+            {
+              "q": "How many hours are there in one day?",
+              "options": [
+                "12 hours",
+                "24 hours",
+                "365 hours"
+              ],
+              "a": 1,
+              "lesson": "why-we-have-day-and-night"
+            },
+            {
+              "q": "Where would you find the North Pole and South Pole of Earth?",
+              "options": [
+                "At the top and bottom of Earth",
+                "At the sides of Earth",
+                "At the start and finish of Earth",
+                "All the way around Earth"
+              ],
+              "a": 0,
+              "lesson": "why-we-have-day-and-night"
+            },
+            {
+              "q": "What is the imaginary line through the centre of Earth called?",
+              "options": [
+                "equator",
+                "horizon",
+                "axis"
+              ],
+              "a": 2,
+              "lesson": "why-we-have-day-and-night"
+            },
+            {
+              "q": "How does Earth move to cause day and night?",
+              "options": [
+                "Earth spins, or rotates, on its axis.",
+                "Earth bounces up and down on its axis.",
+                "Earth swings forwards and backwards on its axis."
+              ],
+              "a": 0,
+              "lesson": "why-we-have-day-and-night"
+            },
+            {
+              "q": "Which statement correctly explains why we have night time on Earth?",
+              "options": [
+                "At night time, our part of Earth is facing away from the Sun.",
+                "At night time, our part of Earth is facing the Moon.",
+                "At night time, the Sun goes behind the clouds."
+              ],
+              "a": 0,
+              "lesson": "why-we-have-day-and-night"
+            },
+            {
+              "q": "How long does it takes for Earth to rotate once on its axis?",
+              "options": [
+                "24 hours",
+                "24 minutes",
+                "24 days",
+                "24 weeks"
+              ],
+              "a": 0,
+              "lesson": "why-we-have-day-and-night"
+            },
+            {
+              "q": "Which object could you use for the Sun's light in a model to show why we have day and night?",
+              "options": [
+                "a yellow plate",
+                "a mirror",
+                "a torch"
+              ],
+              "a": 2,
+              "lesson": "why-we-have-day-and-night"
+            }
+          ]
+        },
+        {
+          "lessonSlug": "more-about-the-sun-non-statutory",
+          "lessonTitle": "More about the Sun (non-statutory)",
+          "items": [
+            {
+              "q": "Which of these objects in space is the largest?",
+              "options": [
+                "[object Object]",
+                "[object Object]",
+                "[object Object]"
+              ],
+              "a": 0,
+              "lesson": "more-about-the-sun-non-statutory"
+            },
+            {
+              "q": "What is the surface of something?",
+              "options": [
+                "The centre or middle",
+                "The underside",
+                "The outside or top layer"
+              ],
+              "a": 2,
+              "lesson": "more-about-the-sun-non-statutory"
+            },
+            {
+              "q": "What units of measure do we use for temperature?",
+              "options": [
+                "degrees Celsius",
+                "centimetres",
+                "kilograms",
+                "kilometres"
+              ],
+              "a": 0,
+              "lesson": "more-about-the-sun-non-statutory"
+            },
+            {
+              "q": "What is the primary source of heat and light on Earth?",
+              "options": [
+                "[object Object]",
+                "[object Object]",
+                "[object Object]"
+              ],
+              "a": 0,
+              "lesson": "more-about-the-sun-non-statutory"
+            },
+            {
+              "q": "What is the Sun?",
+              "options": [
+                "a star",
+                "a moon",
+                "a planet"
+              ],
+              "a": 0,
+              "lesson": "more-about-the-sun-non-statutory"
+            },
+            {
+              "q": "What is the Sun made of?",
+              "options": [
+                "fire",
+                "rock",
+                "gas",
+                "magma"
+              ],
+              "a": 2,
+              "lesson": "more-about-the-sun-non-statutory"
+            },
+            {
+              "q": "Which of these is not a good way of finding out more about the Sun?",
+              "options": [
+                "speaking to an expert",
+                "reading non-fiction texts",
+                "using specially designed safety telescopes to make observations",
+                "looking directly at the Sun"
+              ],
+              "a": 3,
+              "lesson": "more-about-the-sun-non-statutory"
+            }
+          ]
+        },
+        {
+          "lessonSlug": "the-movement-of-the-planets-around-the-sun",
+          "lessonTitle": "The movement of the planets around the Sun",
+          "items": [
+            {
+              "q": "Which of these is a planet?",
+              "options": [
+                "[object Object]",
+                "[object Object]",
+                "[object Object]"
+              ],
+              "a": 0,
+              "lesson": "the-movement-of-the-planets-around-the-sun"
+            },
+            {
+              "q": "Which of these explains why the Sun appears to move across the sky each day?",
+              "options": [
+                "The Sun rotates on its axis.",
+                "The Sun travels through space from east to west.",
+                "The Sun moves around Earth.",
+                "Earth rotates on its axis."
+              ],
+              "a": 3,
+              "lesson": "the-movement-of-the-planets-around-the-sun"
+            },
+            {
+              "q": "What is at the centre of our solar system?",
+              "options": [
+                "[object Object]",
+                "[object Object]",
+                "[object Object]",
+                "[object Object]"
+              ],
+              "a": 0,
+              "lesson": "the-movement-of-the-planets-around-the-sun"
+            },
+            {
+              "q": "How long does it take for Earth to complete a full orbit of the Sun?",
+              "options": [
+                "365 1/4 days",
+                "356 1/4 years",
+                "366 1/4 hours",
+                "365 1/4 hours"
+              ],
+              "a": 0,
+              "lesson": "the-movement-of-the-planets-around-the-sun"
+            },
+            {
+              "q": "A leap year happens every four years. What is a leap year?",
+              "options": [
+                "A year where we add an extra day to make up for the missing quarter days.",
+                "A year where Earth takes a little less time to orbit the Sun.",
+                "A year where Earth takes a little longer to orbit the Sun.",
+                "A year where we have one less day to make up for the missing quarter days."
+              ],
+              "a": 0,
+              "lesson": "the-movement-of-the-planets-around-the-sun"
+            },
+            {
+              "q": "Why do different planets take different lengths of time to orbit the Sun?",
+              "options": [
+                "They are different sizes.",
+                "They rotate at different speeds.",
+                "They are different shapes.",
+                "They are different distances from the Sun."
+              ],
+              "a": 3,
+              "lesson": "the-movement-of-the-planets-around-the-sun"
+            }
+          ]
+        },
+        {
+          "lessonSlug": "the-relative-sizes-of-the-earth-sun-and-moon-non-statutory",
+          "lessonTitle": "The relative sizes of the Earth, Sun and Moon (non-statutory)",
+          "items": [
+            {
+              "q": "Which of these objects is a sphere?",
+              "options": [
+                "basketball",
+                "egg",
+                "pizza"
+              ],
+              "a": 0,
+              "lesson": "the-relative-sizes-of-the-earth-sun-and-moon-non-statutory"
+            },
+            {
+              "q": "If something has been divided into four equal parts, how much is each part?",
+              "options": [
+                "A fifth",
+                "A quarter",
+                "A third",
+                "A half"
+              ],
+              "a": 1,
+              "lesson": "the-relative-sizes-of-the-earth-sun-and-moon-non-statutory"
+            },
+            {
+              "q": "How big is a kilometre?",
+              "options": [
+                "1,000 centimetres",
+                "100 metres",
+                "100 centimetres",
+                "1,000 metres"
+              ],
+              "a": 3,
+              "lesson": "the-relative-sizes-of-the-earth-sun-and-moon-non-statutory"
+            },
+            {
+              "q": "If we wanted to find out facts about something, which of these would not be a good place to look for information?",
+              "options": [
+                "The internet",
+                "A non-fiction book",
+                "A story book"
+              ],
+              "a": 2,
+              "lesson": "the-relative-sizes-of-the-earth-sun-and-moon-non-statutory"
+            },
+            {
+              "q": "What do we mean when we talk about the relative size of objects in space?",
+              "options": [
+                "The distance they are from each other",
+                "Their size in comparison with each other",
+                "Their size measured in kilometres"
+              ],
+              "a": 1,
+              "lesson": "the-relative-sizes-of-the-earth-sun-and-moon-non-statutory"
+            },
+            {
+              "q": "Why is it useful to use a scale when drawing or modelling the sizes of objects in space?",
+              "options": [
+                "It makes it easier to understand smaller numbers.",
+                "It is helpful to know how much each object weighs",
+                "They are too big to draw or model in their actual size."
+              ],
+              "a": 2,
+              "lesson": "the-relative-sizes-of-the-earth-sun-and-moon-non-statutory"
+            },
+            {
+              "q": "How many times could Earth fit into the Sun?",
+              "options": [
+                "10 million",
+                "10 thousand",
+                "1 million",
+                "Ten"
+              ],
+              "a": 2,
+              "lesson": "the-relative-sizes-of-the-earth-sun-and-moon-non-statutory"
+            }
+          ]
+        },
+        {
+          "lessonSlug": "why-the-sun-appears-to-move-across-the-sky",
+          "lessonTitle": "Why the Sun appears to move across the sky",
+          "items": [
+            {
+              "q": "Which word do scientists use to describe the skill of looking at something very closely?",
+              "options": [
+                "observe",
+                "test",
+                "classify",
+                "measure"
+              ],
+              "a": 0,
+              "lesson": "why-the-sun-appears-to-move-across-the-sky"
+            },
+            {
+              "q": "When light shines on an object outside during the day, a shadow can form. Where does the light come from?",
+              "options": [
+                "[object Object]",
+                "[object Object]",
+                "[object Object]"
+              ],
+              "a": 0,
+              "lesson": "why-the-sun-appears-to-move-across-the-sky"
+            },
+            {
+              "q": "A person makes a shadow when they block light from the Sun because they are...",
+              "options": [
+                "smooth",
+                "heavy",
+                "tall",
+                "opaque"
+              ],
+              "a": 3,
+              "lesson": "why-the-sun-appears-to-move-across-the-sky"
+            },
+            {
+              "q": "Which statement about shadows is true?",
+              "options": [
+                "Shadows can be made indoors and outdoors.",
+                "Shadows can only be made indoors.",
+                "Shadows can only be made outdoors."
+              ],
+              "a": 0,
+              "lesson": "why-the-sun-appears-to-move-across-the-sky"
+            },
+            {
+              "q": "Which unit would you use for measuring the length of a very short shadow?",
+              "options": [
+                "millimetres",
+                "minutes",
+                "millilitres",
+                "miles"
+              ],
+              "a": 0,
+              "lesson": "why-the-sun-appears-to-move-across-the-sky"
+            },
+            {
+              "q": "Which of the following must be used to look at the Sun safely?",
+              "options": [
+                "solar viewing glasses",
+                "sunglasses",
+                "magnifying glasses"
+              ],
+              "a": 0,
+              "lesson": "why-the-sun-appears-to-move-across-the-sky"
+            },
+            {
+              "q": "Which statement is correct for why the Sun appears to move across the sky during the day?",
+              "options": [
+                "The Sun rotates on its axis.",
+                "Earth rotates on its axis.",
+                "The Sun moves around Earth."
+              ],
+              "a": 1,
+              "lesson": "why-the-sun-appears-to-move-across-the-sky"
+            },
+            {
+              "q": "From Earth, it looks like the Sun disappears every night. Which statement below is correct?",
+              "options": [
+                "The Sun looks like it disappears as where we are on Earth we spin away from it.",
+                "The Sun looks like it disappears as where we are on Earth we spin towards it.",
+                "The Sun looks like it disappears because it only gives out light during the day.",
+                "The Sun looks like it disappears because it is covered by clouds at night."
+              ],
+              "a": 0,
+              "lesson": "why-the-sun-appears-to-move-across-the-sky"
+            },
+            {
+              "q": "Which movement in space causes the shadows on Earth to change during a day?",
+              "options": [
+                "Earth rotating",
+                "The Sun rotating",
+                "Earth orbiting",
+                "The Sun orbiting"
+              ],
+              "a": 0,
+              "lesson": "why-the-sun-appears-to-move-across-the-sky"
+            }
+          ]
+        },
+        {
+          "lessonSlug": "the-movement-of-the-moon",
+          "lessonTitle": "The movement of the Moon",
+          "items": [
+            {
+              "q": "Approximately how many miles away from Earth is the Moon?",
+              "options": [
+                "1 mile",
+                "200 miles",
+                "2,000 miles",
+                "20,000 miles"
+              ],
+              "a": 2,
+              "lesson": "the-movement-of-the-moon"
+            },
+            {
+              "q": "Which statement about the Moon is true?",
+              "options": [
+                "No-one has ever travelled to the Moon.",
+                "People have travelled to the Moon and walked on its surface.",
+                "People have travelled to the Moon but not landed on it."
+              ],
+              "a": 1,
+              "lesson": "the-movement-of-the-moon"
+            },
+            {
+              "q": "Which of these objects produces its own light?",
+              "options": [
+                "A mirror",
+                "Cat's eyes",
+                "The Moon",
+                "The Sun"
+              ],
+              "a": 3,
+              "lesson": "the-movement-of-the-moon"
+            },
+            {
+              "q": "Which statement is *not* a scientific skill involved in looking at the Moon every night for a month.",
+              "options": [
+                "Enjoying the shapes of the Moon.",
+                "Describing the shapes of the Moon.",
+                "Observing the shapes of the Moon.",
+                "Recording the shapes of the Moon."
+              ],
+              "a": 0,
+              "lesson": "the-movement-of-the-moon"
+            },
+            {
+              "q": "Some objects in space move in different ways. Which statement is not true?",
+              "options": [
+                "Earth orbits the Sun.",
+                "Earth rotates on its axis.",
+                "The Moon orbits Earth.",
+                "The Sun orbits Earth."
+              ],
+              "a": 3,
+              "lesson": "the-movement-of-the-moon"
+            },
+            {
+              "q": "Approximately, how long does it take the Moon to orbit Earth?",
+              "options": [
+                "1 day",
+                "7 days",
+                "28 days",
+                "365 days"
+              ],
+              "a": 2,
+              "lesson": "the-movement-of-the-moon"
+            },
+            {
+              "q": "Why do scientists use the word approximately to describe how long it takes the Moon to orbit Earth?",
+              "options": [
+                "It is not exactly 28 days, it actually takes 27.3 days.",
+                "Because no-one knows exactly how long it takes.",
+                "Sometimes it takes more than 28 days and sometimes it takes less than 28 days."
+              ],
+              "a": 0,
+              "lesson": "the-movement-of-the-moon"
+            },
+            {
+              "q": "Which statement about the Moon is *not* true?",
+              "options": [
+                "The Moon orbits Earth.",
+                "The Moon rotates on its axis.",
+                "From Earth, we only ever see the same side of the Moon.",
+                "From Earth, we see all of the Moon as it spins."
+              ],
+              "a": 3,
+              "lesson": "the-movement-of-the-moon"
+            },
+            {
+              "q": "Which statement explains what is happening when we see a full Moon in the night sky from Earth?",
+              "options": [
+                "All of the Moon is being lit by the Sun.",
+                "From Earth, the side of the Moon being lit by the Sun is facing us.",
+                "None of the Moon is being lit by the Sun.",
+                "From Earth, the side of the Moon being lit by the Sun is not facing us."
+              ],
+              "a": 1,
+              "lesson": "the-movement-of-the-moon"
+            },
+            {
+              "q": "Which statement explains what is happening when there is a new Moon in the night sky from Earth?",
+              "options": [
+                "None of the Moon is being lit by the Sun.",
+                "From Earth, the side of the Moon being lit by the Sun is not facing us.",
+                "All of the Moon is being lit by the Sun.",
+                "From Earth, the side of the Moon being lit by the Sun is facing us."
+              ],
+              "a": 1,
+              "lesson": "the-movement-of-the-moon"
+            }
+          ]
+        },
+        {
+          "lessonSlug": "the-shape-of-objects-in-space",
+          "lessonTitle": "The shape of objects in space",
+          "items": [
+            {
+              "q": "Which object would not make a good model of Earth?",
+              "options": [
+                "an orange",
+                "a cereal box",
+                "a football"
+              ],
+              "a": 1,
+              "lesson": "the-shape-of-objects-in-space"
+            },
+            {
+              "q": "Which object would make a good model of Earth?",
+              "options": [
+                "a tin of beans",
+                "a tennis ball",
+                "a hula hoop"
+              ],
+              "a": 1,
+              "lesson": "the-shape-of-objects-in-space"
+            },
+            {
+              "q": "Which word means shaped like a sphere?",
+              "options": [
+                "circular",
+                "diagonal",
+                "spherical"
+              ],
+              "a": 2,
+              "lesson": "the-shape-of-objects-in-space"
+            },
+            {
+              "q": "Scientists tell us that Earth is approximately spherical. What does 'approximately' mean?",
+              "options": [
+                "Approximately means they do not know so are just making a guess.",
+                "Approximately means nearly or close to.",
+                "Approximately means exactly."
+              ],
+              "a": 1,
+              "lesson": "the-shape-of-objects-in-space"
+            },
+            {
+              "q": "What is the name of this object that is used to represent the spherical Earth?",
+              "options": [
+                "spinning ball",
+                "globe",
+                "atlas"
+              ],
+              "a": 1,
+              "lesson": "the-shape-of-objects-in-space"
+            },
+            {
+              "q": "People have always disagreed about the shape of objects in space. Which of these statements about the Sun is true?",
+              "options": [
+                "The Sun doesn't have a shape because it is always changing.",
+                "The Sun is round like a sphere.",
+                "The Sun is flat like a pancake."
+              ],
+              "a": 1,
+              "lesson": "the-shape-of-objects-in-space"
+            },
+            {
+              "q": "The Moon appears to change shape at different times of the month. Which statement about the Moon is true?",
+              "options": [
+                "The Moon looks like it changes shape but it is always a circle.",
+                "The Moon looks like it changes shape so it is lots of different shapes.",
+                "The Moon looks like it changes shape but it is always a sphere."
+              ],
+              "a": 2,
+              "lesson": "the-shape-of-objects-in-space"
+            },
+            {
+              "q": "Why do scientists say Earth, the Sun and the Moon are approximately spherical? What does approximately mean?",
+              "options": [
+                "opposite",
+                "almost",
+                "exactly"
+              ],
+              "a": 1,
+              "lesson": "the-shape-of-objects-in-space"
+            },
+            {
+              "q": "How did the invention of flight (aeroplanes and hot air balloons) provide evidence about the shape of Earth?",
+              "options": [
+                "People could get much higher above the surface of Earth.",
+                "People could move much faster across the sky.",
+                "People became much braver to make new discoveries."
+              ],
+              "a": 0,
+              "lesson": "the-shape-of-objects-in-space"
+            },
+            {
+              "q": "Which is something that can be used to send images of objects in space back to Earth?",
+              "options": [
+                "microscope",
+                "magnifying glass",
+                "satellite"
+              ],
+              "a": 2,
+              "lesson": "the-shape-of-objects-in-space"
+            },
+            {
+              "q": "Images and measurements taken from space provide us with evidence. What does evidence mean?",
+              "options": [
+                "Information that helps you decide if something is true.",
+                "Information that gives you directions to somewhere on Earth.",
+                "Information that has been made up."
+              ],
+              "a": 0,
+              "lesson": "the-shape-of-objects-in-space"
+            }
+          ]
+        },
+        {
+          "lessonSlug": "the-planets-in-our-solar-system-non-statutory",
+          "lessonTitle": "The planets in our solar system (non-statutory)",
+          "items": [
+            {
+              "q": "What is Earth?",
+              "options": [
+                "A moon",
+                "A star",
+                "A planet"
+              ],
+              "a": 2,
+              "lesson": "the-planets-in-our-solar-system-non-statutory"
+            },
+            {
+              "q": "Which of these is a star?",
+              "options": [
+                "The Moon",
+                "The Sun",
+                "Earth"
+              ],
+              "a": 1,
+              "lesson": "the-planets-in-our-solar-system-non-statutory"
+            },
+            {
+              "q": "Which of these is not true?",
+              "options": [
+                "The Sun is a planet.",
+                "The Sun is a star.",
+                "The Sun is approximately spherical.",
+                "The Sun is very hot."
+              ],
+              "a": 0,
+              "lesson": "the-planets-in-our-solar-system-non-statutory"
+            },
+            {
+              "q": "Which of these objects is largest?",
+              "options": [
+                "Earth",
+                "The Sun",
+                "The Moon"
+              ],
+              "a": 1,
+              "lesson": "the-planets-in-our-solar-system-non-statutory"
+            },
+            {
+              "q": "Which of these objects is at the centre of our solar system?",
+              "options": [
+                "Mars",
+                "Earth",
+                "The Sun",
+                "The Moon"
+              ],
+              "a": 2,
+              "lesson": "the-planets-in-our-solar-system-non-statutory"
+            },
+            {
+              "q": "Which of these statements about the solar system is true?",
+              "options": [
+                "The Earth is the only planet that travels around the Sun.",
+                "The Sun and planets travel around Earth.",
+                "All the planets travel around the Sun.",
+                "The Sun travels around all the planets."
+              ],
+              "a": 2,
+              "lesson": "the-planets-in-our-solar-system-non-statutory"
+            }
+          ]
+        },
+        {
+          "lessonSlug": "observing-the-moon",
+          "lessonTitle": "Observing the Moon",
+          "items": [
+            {
+              "q": "Which object would not be good to make a model of the Moon?",
+              "options": [
+                "egg",
+                "ping-pong ball",
+                "marble"
+              ],
+              "a": 0,
+              "lesson": "observing-the-moon"
+            },
+            {
+              "q": "Which object does not make things appear larger or closer to us?",
+              "options": [
+                "[object Object]",
+                "[object Object]",
+                "[object Object]"
+              ],
+              "a": 0,
+              "lesson": "observing-the-moon"
+            },
+            {
+              "q": "What is the name of this tool that we can use to observe objects in space?",
+              "options": [
+                "microscope",
+                "binoculars",
+                "telescope"
+              ],
+              "a": 2,
+              "lesson": "observing-the-moon"
+            },
+            {
+              "q": "When are we most likely to see the Moon?",
+              "options": [
+                "At night",
+                "All day every day",
+                "During the day"
+              ],
+              "a": 0,
+              "lesson": "observing-the-moon"
+            },
+            {
+              "q": "Which statement about the surface of the Moon is not true?",
+              "options": [
+                "The surface of the Moon is smooth and shiny.",
+                "The surface of the Moon is rough and rocky.",
+                "The surface of the Moon has large darker areas.",
+                "The surface of the Moon is covered in holes."
+              ],
+              "a": 0,
+              "lesson": "observing-the-moon"
+            },
+            {
+              "q": "We now have evidence from photos and videos about the surface of the Moon. Which statement below is not true?",
+              "options": [
+                "Only satellites have taken photos and videos of the Moon.",
+                "Astronauts have taken photos and videos of the Moon whilst travelling in space.",
+                "Astronauts have taken photos and videos of the Moon when they have walked on it."
+              ],
+              "a": 0,
+              "lesson": "observing-the-moon"
+            },
+            {
+              "q": "Why do we use binoculars and telescopes to look at the Moon?",
+              "options": [
+                "You can't see the Moon using just your eyes.",
+                "They make the Moon appear closer to Earth.",
+                "They make the Moon appear further away from Earth."
+              ],
+              "a": 1,
+              "lesson": "observing-the-moon"
+            },
+            {
+              "q": "Which would not be a good way to record the changing shape of the Moon each night over one month?",
+              "options": [
+                "a graph",
+                "a drawing",
+                "a photograph"
+              ],
+              "a": 0,
+              "lesson": "observing-the-moon"
+            }
+          ]
+        },
+        {
+          "lessonSlug": "how-we-see-the-moon-from-earth",
+          "lessonTitle": "How we see the Moon from Earth",
+          "items": [
+            {
+              "q": "Which statement best describes the Moon?",
+              "options": [
+                "The Moon is a meteorite.",
+                "The Moon is a star.",
+                "The Moon is a planet.",
+                "The Moon is the closest object in space to Earth."
+              ],
+              "a": 3,
+              "lesson": "how-we-see-the-moon-from-earth"
+            },
+            {
+              "q": "Which of these is not a light source?",
+              "options": [
+                "candle",
+                "stars",
+                "television",
+                "clouds"
+              ],
+              "a": 3,
+              "lesson": "how-we-see-the-moon-from-earth"
+            },
+            {
+              "q": "Which of these is the main natural light source for planet Earth?",
+              "options": [
+                "The Sun",
+                "lamp",
+                "fire",
+                "lightning"
+              ],
+              "a": 0,
+              "lesson": "how-we-see-the-moon-from-earth"
+            },
+            {
+              "q": "Which word do we use to describe how Earth moves around the Sun?",
+              "options": [
+                "orbit",
+                "turn",
+                "rotate",
+                "twist"
+              ],
+              "a": 0,
+              "lesson": "how-we-see-the-moon-from-earth"
+            },
+            {
+              "q": "Why do we use binoculars and telescopes to look in detail at the Moon's surface?",
+              "options": [
+                "The Moon is very far away from Earth.",
+                "The Moon is very close to Earth.",
+                "The Moon is always dark so we can't see it."
+              ],
+              "a": 0,
+              "lesson": "how-we-see-the-moon-from-earth"
+            },
+            {
+              "q": "Which statement about the Moon is true?",
+              "options": [
+                "The Moon only comes out at night.",
+                "The Moon reflects light from the Sun.",
+                "The Moon makes its own light."
+              ],
+              "a": 1,
+              "lesson": "how-we-see-the-moon-from-earth"
+            },
+            {
+              "q": "True or False? Moonlight is actually sunlight that shines on the Moon and bounces off.",
+              "options": [
+                "True",
+                "It is impossible to tell",
+                "False"
+              ],
+              "a": 0,
+              "lesson": "how-we-see-the-moon-from-earth"
+            },
+            {
+              "q": "Which of these is not a light source?",
+              "options": [
+                "The Moon",
+                "A star",
+                "The Sun"
+              ],
+              "a": 0,
+              "lesson": "how-we-see-the-moon-from-earth"
+            },
+            {
+              "q": "Which statement explains why the Moon does not produce its own light?",
+              "options": [
+                "The Moon is made of rock and dust, which does not produce light.",
+                "The Moon is mostly made of water, which does not produce light.",
+                "The Moon is too small to produce light.",
+                "The Moon is too far away to produce light."
+              ],
+              "a": 0,
+              "lesson": "how-we-see-the-moon-from-earth"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "unitSlug": "forces-including-simple-machines",
+      "unitTitle": "Forces including simple machines",
+      "lessons": [
+        {
+          "lessonSlug": "simple-machines",
+          "lessonTitle": "Simple machines",
+          "items": [
+            {
+              "q": "Which simple machines are shown in this image?",
+              "options": [
+                "levers",
+                "gears",
+                "pulleys"
+              ],
+              "a": 1,
+              "lesson": "simple-machines"
+            },
+            {
+              "q": "Which of these words is not associated with pulleys?",
+              "options": [
+                "pivot",
+                "effort",
+                "wheel",
+                "rope"
+              ],
+              "a": 0,
+              "lesson": "simple-machines"
+            },
+            {
+              "q": "What is the name given to the thing you try to move using simple machines?",
+              "options": [
+                "mass",
+                "load",
+                "effort"
+              ],
+              "a": 1,
+              "lesson": "simple-machines"
+            },
+            {
+              "q": "If the smaller gear is turned, how will this affect the speed and force of the larger gear?",
+              "options": [
+                "it will be faster and with more force",
+                "it will be faster and with less force",
+                "it will be slower and with more force",
+                "it will be slower and with less force"
+              ],
+              "a": 2,
+              "lesson": "simple-machines"
+            },
+            {
+              "q": "Which statement is true about simple machines?",
+              "options": [
+                "They reduce the effort required to perform tasks.",
+                "They keep the effort the same required to perform tasks.",
+                "They increase the effort required to perform tasks."
+              ],
+              "a": 0,
+              "lesson": "simple-machines"
+            },
+            {
+              "q": "What is the name for a new machine that has not been made or used before?",
+              "options": [
+                "invention",
+                "product",
+                "mechanism",
+                "design"
+              ],
+              "a": 0,
+              "lesson": "simple-machines"
+            },
+            {
+              "q": "Which simple machine is shown in the image?",
+              "options": [
+                "wedge",
+                "pulley",
+                "wheel with axle",
+                "inclined plane"
+              ],
+              "a": 0,
+              "lesson": "simple-machines"
+            },
+            {
+              "q": "Which simple machine is shown in the image to help cars to board the ferry?",
+              "options": [
+                "wedge",
+                "inclined plane",
+                "wheel with axle",
+                "pulley"
+              ],
+              "a": 1,
+              "lesson": "simple-machines"
+            },
+            {
+              "q": "Which simple machine is shown in the image?",
+              "options": [
+                "wedge",
+                "inclined plane",
+                "pulley",
+                "wheel with axle"
+              ],
+              "a": 3,
+              "lesson": "simple-machines"
+            }
+          ]
+        },
+        {
+          "lessonSlug": "friction-plan",
+          "lessonTitle": "Friction: plan",
+          "items": [
+            {
+              "q": "Which of these describes a surface?",
+              "options": [
+                "The top or outside layer of an object or material.",
+                "The space around an object.",
+                "The inside of an object.",
+                "The area beneath an object."
+              ],
+              "a": 0,
+              "lesson": "friction-plan"
+            },
+            {
+              "q": "What is a variable in an experiment?",
+              "options": [
+                "A tool used to collect data.",
+                "Something that is changed, measured or controlled in an experiment.",
+                "A measurement of the final result of the experiment."
+              ],
+              "a": 1,
+              "lesson": "friction-plan"
+            },
+            {
+              "q": "If the enquiry question is, \"Does the type of sports shoe affect the amount of friction created between the shoe and the floor?\", which variable should you change?",
+              "options": [
+                "the floor surface",
+                "the type of sports shoe",
+                "the equipment used to measure the size of the force"
+              ],
+              "a": 1,
+              "lesson": "friction-plan"
+            },
+            {
+              "q": "In an investigation we should control...",
+              "options": [
+                "no variables.",
+                "all variables.",
+                "all but one variable.",
+                "one variable."
+              ],
+              "a": 2,
+              "lesson": "friction-plan"
+            },
+            {
+              "q": "Why is it important to change only one variable in a scientific investigation?",
+              "options": [
+                "To make the experiment more complicated and harder to analyse.",
+                "To make the experiment quicker and easier to do.",
+                "To make sure we know which variable caused the change."
+              ],
+              "a": 2,
+              "lesson": "friction-plan"
+            }
+          ]
+        },
+        {
+          "lessonSlug": "how-gears-can-help-us",
+          "lessonTitle": "How gears can help us",
+          "items": [
+            {
+              "q": "What effect do simple machines have?",
+              "options": [
+                "some make it easier and some make it harder to perform tasks",
+                "they make it harder to perform tasks",
+                "they make it easier to perform tasks"
+              ],
+              "a": 2,
+              "lesson": "how-gears-can-help-us"
+            },
+            {
+              "q": "With this pulley, in which direction is the effort compared to the movement of the load?",
+              "options": [
+                "it depends how you use it",
+                "same",
+                "opposite"
+              ],
+              "a": 2,
+              "lesson": "how-gears-can-help-us"
+            },
+            {
+              "q": "Gears are simple mechanisms or machines which are useful for _____ things.",
+              "options": [
+                "turning",
+                "lowering",
+                "lifting"
+              ],
+              "a": 0,
+              "lesson": "how-gears-can-help-us"
+            },
+            {
+              "q": "What is the name of the rod that holds a gear in place?",
+              "options": [
+                "load",
+                "axle",
+                "pivot",
+                "stick"
+              ],
+              "a": 1,
+              "lesson": "how-gears-can-help-us"
+            },
+            {
+              "q": "What is the name for the parts which stick out on the edge of a cog?",
+              "options": [
+                "zig-zags",
+                "wheels",
+                "teeth",
+                "ridges"
+              ],
+              "a": 2,
+              "lesson": "how-gears-can-help-us"
+            },
+            {
+              "q": "If you have two gears, in which direction does the second one turn compared to the first?",
+              "options": [
+                "it depends how you turn it",
+                "the opposite direction",
+                "the same direction"
+              ],
+              "a": 1,
+              "lesson": "how-gears-can-help-us"
+            }
+          ]
+        },
+        {
+          "lessonSlug": "air-resistance-plan",
+          "lessonTitle": "Air resistance: plan",
+          "items": [
+            {
+              "q": "What is the type of force that acts between two surfaces trying to move across each other?",
+              "options": [
+                "friction",
+                "magnetism",
+                "gravity",
+                "twists"
+              ],
+              "a": 0,
+              "lesson": "air-resistance-plan"
+            },
+            {
+              "q": "What does friction do to moving objects?",
+              "options": [
+                "speeds them up",
+                "slows them down",
+                "nothing"
+              ],
+              "a": 1,
+              "lesson": "air-resistance-plan"
+            },
+            {
+              "q": "In which of these situations is friction useful?",
+              "options": [
+                "Going as fast as possible down a slide.",
+                "The moving parts in engines heating up.",
+                "Rubbing your hands together to warm them."
+              ],
+              "a": 2,
+              "lesson": "air-resistance-plan"
+            },
+            {
+              "q": "How does a parachute work?",
+              "options": [
+                "air pushes up against the canopy",
+                "air pushes the canopy sideways",
+                "air pushes down on the canopy"
+              ],
+              "a": 0,
+              "lesson": "air-resistance-plan"
+            },
+            {
+              "q": "In which direction does air resistance act?",
+              "options": [
+                "the same direction as the movement",
+                "across the direction of the movement",
+                "the opposite direction to the movement"
+              ],
+              "a": 2,
+              "lesson": "air-resistance-plan"
+            }
+          ]
+        },
+        {
+          "lessonSlug": "how-levers-can-help-us",
+          "lessonTitle": "How levers can help us",
+          "items": [
+            {
+              "q": "Which of the following is not caused by a force?",
+              "options": [
+                "changing temperature",
+                "slowing down",
+                "changing direction",
+                "speeding up"
+              ],
+              "a": 0,
+              "lesson": "how-levers-can-help-us"
+            },
+            {
+              "q": "Which type of force do you use when you close scissors to cut paper?",
+              "options": [
+                "push",
+                "pull",
+                "twist"
+              ],
+              "a": 0,
+              "lesson": "how-levers-can-help-us"
+            },
+            {
+              "q": "What unit are forces measured in?",
+              "options": [
+                "newtons",
+                "litres",
+                "seconds",
+                "metres"
+              ],
+              "a": 0,
+              "lesson": "how-levers-can-help-us"
+            },
+            {
+              "q": "What is another name for force meters?",
+              "options": [
+                "Anning meters",
+                "Attenborough meters",
+                "Newton meters",
+                "Einstein meters"
+              ],
+              "a": 2,
+              "lesson": "how-levers-can-help-us"
+            },
+            {
+              "q": "Which of the following is a type of friction force?",
+              "options": [
+                "gravity",
+                "magnetism",
+                "water resistance"
+              ],
+              "a": 2,
+              "lesson": "how-levers-can-help-us"
+            },
+            {
+              "q": "A __________ is a simple mechanism or machine which is useful for lifting or moving things. A seesaw is an example of one of these.",
+              "options": [
+                "pulley",
+                "force",
+                "lever"
+              ],
+              "a": 2,
+              "lesson": "how-levers-can-help-us"
+            },
+            {
+              "q": "A lever allows a smaller force to have a __________ effect.",
+              "options": [
+                "smaller",
+                "lesser",
+                "greater"
+              ],
+              "a": 2,
+              "lesson": "how-levers-can-help-us"
+            },
+            {
+              "q": "When you use a lever, the object you are lifting or moving is called ...",
+              "options": [
+                "the effort.",
+                "the load.",
+                "the pivot."
+              ],
+              "a": 1,
+              "lesson": "how-levers-can-help-us"
+            },
+            {
+              "q": "When you use a lever, the force you apply to make an object move is called...",
+              "options": [
+                "the load.",
+                "the pivot.",
+                "the effort."
+              ],
+              "a": 2,
+              "lesson": "how-levers-can-help-us"
+            },
+            {
+              "q": "Look at the position of the pivot in these diagrams. In which one would the least effort be needed to lift the load?",
+              "options": [
+                "[object Object]",
+                "[object Object]",
+                "[object Object]"
+              ],
+              "a": 0,
+              "lesson": "how-levers-can-help-us"
+            }
+          ]
+        },
+        {
+          "lessonSlug": "water-resistance-plan",
+          "lessonTitle": "Water resistance: plan",
+          "items": [
+            {
+              "q": "These shapes are all made with the same mass of sticky tack. Which one of them has the greatest surface area?",
+              "options": [
+                "[object Object]",
+                "[object Object]",
+                "[object Object]"
+              ],
+              "a": 0,
+              "lesson": "water-resistance-plan"
+            },
+            {
+              "q": "Which of these is not a liquid at room temperature?",
+              "options": [
+                "air",
+                "milk",
+                "water",
+                "oil"
+              ],
+              "a": 0,
+              "lesson": "water-resistance-plan"
+            },
+            {
+              "q": "Why might scientists ask questions about water resistance?",
+              "options": [
+                "To help them understand how planes move in the air.",
+                "To help them understand how cars move on different surfaces.",
+                "To help them understand how boats move in water."
+              ],
+              "a": 2,
+              "lesson": "water-resistance-plan"
+            },
+            {
+              "q": "What type of force is water resistance?",
+              "options": [
+                "gravitational",
+                "friction",
+                "magnetic",
+                "tension"
+              ],
+              "a": 1,
+              "lesson": "water-resistance-plan"
+            }
+          ]
+        },
+        {
+          "lessonSlug": "air-resistance-do-and-review",
+          "lessonTitle": "Air resistance: do and review",
+          "items": [
+            {
+              "q": "What does air resistance do to moving objects?",
+              "options": [
+                "slow them down",
+                "speed them up",
+                "nothing"
+              ],
+              "a": 0,
+              "lesson": "air-resistance-do-and-review"
+            },
+            {
+              "q": "Which of these pictures shows the direction of air resistance correctly?",
+              "options": [
+                "[object Object]",
+                "[object Object]",
+                "[object Object]"
+              ],
+              "a": 0,
+              "lesson": "air-resistance-do-and-review"
+            },
+            {
+              "q": "Which of these is not a reason that scientists repeat tests?",
+              "options": [
+                "to gather more information",
+                "to create large tables of data",
+                "to check results are reliable"
+              ],
+              "a": 1,
+              "lesson": "air-resistance-do-and-review"
+            },
+            {
+              "q": "How does surface area affect air resistance on moving objects?",
+              "options": [
+                "the smaller the surface area, the greater the air resistance",
+                "the greater the surface area, the lower the air resistance",
+                "the greater the surface area, the greater the air resistance"
+              ],
+              "a": 2,
+              "lesson": "air-resistance-do-and-review"
+            },
+            {
+              "q": "Why are aeroplanes designed to be long and thin?",
+              "options": [
+                "to maximise air resistance",
+                "to minimise passenger space",
+                "to minimise air resistance",
+                "to maximise passenger space"
+              ],
+              "a": 2,
+              "lesson": "air-resistance-do-and-review"
+            }
+          ]
+        },
+        {
+          "lessonSlug": "how-pulleys-can-help-us",
+          "lessonTitle": "How pulleys can help us",
+          "items": [
+            {
+              "q": "What do pull forces do?",
+              "options": [
+                "keep objects in the same position",
+                "move objects closer",
+                "move objects further away"
+              ],
+              "a": 1,
+              "lesson": "how-pulleys-can-help-us"
+            },
+            {
+              "q": "When you use a lever, what do you call the force used to move an object.",
+              "options": [
+                "the pull",
+                "the push",
+                "the load",
+                "the effort"
+              ],
+              "a": 3,
+              "lesson": "how-pulleys-can-help-us"
+            },
+            {
+              "q": "Which of these images shows a correctly labelled pulley?",
+              "options": [
+                "[object Object]",
+                "[object Object]",
+                "[object Object]"
+              ],
+              "a": 0,
+              "lesson": "how-pulleys-can-help-us"
+            }
+          ]
+        },
+        {
+          "lessonSlug": "friction-do-and-review",
+          "lessonTitle": "Friction: do and review",
+          "items": [
+            {
+              "q": "If the enquiry question is, 'Do different gloves create different amounts of friction?', which variable should be changed?",
+              "options": [
+                "The weight applied to the glove.",
+                "The type of glove used.",
+                "The surface the glove is tested on.",
+                "The amount of force applied to pull the glove."
+              ],
+              "a": 1,
+              "lesson": "friction-do-and-review"
+            },
+            {
+              "q": "Which of these is not a way in which scientists present results?",
+              "options": [
+                "tables",
+                "diagrams",
+                "graphs",
+                "predictions"
+              ],
+              "a": 3,
+              "lesson": "friction-do-and-review"
+            },
+            {
+              "q": "In which direction does friction act on moving objects?",
+              "options": [
+                "At a different angle to the movement.",
+                "In the same direction as the movement.",
+                "In the opposite direction to the movement."
+              ],
+              "a": 2,
+              "lesson": "friction-do-and-review"
+            },
+            {
+              "q": "Which of these is not a type of graph?",
+              "options": [
+                "bar chart",
+                "table",
+                "line graph",
+                "scatter graph"
+              ],
+              "a": 1,
+              "lesson": "friction-do-and-review"
+            },
+            {
+              "q": "In which part of an investigation should you summarise the results?",
+              "options": [
+                "conclusion",
+                "method",
+                "prediction",
+                "introduction"
+              ],
+              "a": 0,
+              "lesson": "friction-do-and-review"
+            },
+            {
+              "q": "What is this graph missing?",
+              "options": [
+                "data",
+                "scale",
+                "title",
+                "axis labels"
+              ],
+              "a": 3,
+              "lesson": "friction-do-and-review"
+            },
+            {
+              "q": "Which of these types of data are best shown in a bar chart?",
+              "options": [
+                "data showing a change over time",
+                "data showing the relationship between two variables",
+                "data that can be grouped into categories"
+              ],
+              "a": 2,
+              "lesson": "friction-do-and-review"
+            }
+          ]
+        },
+        {
+          "lessonSlug": "water-resistance-do-and-review",
+          "lessonTitle": "Water resistance: do and review",
+          "items": [
+            {
+              "q": "On which part of moving objects does water resistance act?",
+              "options": [
+                "the inside",
+                "the top and bottom",
+                "the surface"
+              ],
+              "a": 2,
+              "lesson": "water-resistance-do-and-review"
+            },
+            {
+              "q": "Why do runners sometimes use parachutes in training?",
+              "options": [
+                "To increase air resistance so they have to work harder.",
+                "To decrease air resistance to help them run faster.",
+                "To decrease air resistance so they have to work harder.",
+                "To increase air resistance to stop them slipping."
+              ],
+              "a": 0,
+              "lesson": "water-resistance-do-and-review"
+            },
+            {
+              "q": "Which of this equipment would not help you measure time?",
+              "options": [
+                "[object Object]",
+                "[object Object]",
+                "[object Object]",
+                "[object Object]"
+              ],
+              "a": 0,
+              "lesson": "water-resistance-do-and-review"
+            },
+            {
+              "q": "If the results of an investigation are reliable, it means you can ...",
+              "options": [
+                "measure them",
+                "draw them",
+                "trust them"
+              ],
+              "a": 2,
+              "lesson": "water-resistance-do-and-review"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "unitSlug": "reproduction-and-life-cycles-plants",
+      "unitTitle": "Reproduction and life cycles: plants",
+      "lessons": [
+        {
+          "lessonSlug": "parts-of-a-flowering-plant-and-what-they-do",
+          "lessonTitle": "Parts of a flowering plant and what they do",
+          "items": [
+            {
+              "q": "What is the name of the part of the plant that the line is pointing to?",
+              "options": [
+                "roots",
+                "stem",
+                "leaves",
+                "flower"
+              ],
+              "a": 3,
+              "lesson": "parts-of-a-flowering-plant-and-what-they-do"
+            },
+            {
+              "q": "Which of these is not a flower?",
+              "options": [
+                "[object Object]",
+                "[object Object]",
+                "[object Object]",
+                "[object Object]"
+              ],
+              "a": 0,
+              "lesson": "parts-of-a-flowering-plant-and-what-they-do"
+            },
+            {
+              "q": "A parent plant is a plant that has …",
+              "options": [
+                "germinated and begun to grow.",
+                "reproduced and created offspring.",
+                "grown roots, a stem and leaves.",
+                "started its life cycle."
+              ],
+              "a": 1,
+              "lesson": "parts-of-a-flowering-plant-and-what-they-do"
+            },
+            {
+              "q": "Pollen is …",
+              "options": [
+                "used by plants to make food.",
+                "made inside the leaves of a plant.",
+                "made by the male parts of a flower."
+              ],
+              "a": 2,
+              "lesson": "parts-of-a-flowering-plant-and-what-they-do"
+            },
+            {
+              "q": "The function of flowers is to …",
+              "options": [
+                "provide food for bees and butterflies.",
+                "absorb water and nutrients from the soil.",
+                "allow the plant to reproduce.",
+                "store water and nutrients for the rest of the plant."
+              ],
+              "a": 2,
+              "lesson": "parts-of-a-flowering-plant-and-what-they-do"
+            },
+            {
+              "q": "Pollination happens when pollen …",
+              "options": [
+                "is made by an anther.",
+                "enters a flower’s ovary and helps to make seeds.",
+                "from the anther of a flower is transferred to the stigma of another flower.",
+                "from a stigma from a flower is carried to an anther of another flower."
+              ],
+              "a": 2,
+              "lesson": "parts-of-a-flowering-plant-and-what-they-do"
+            }
+          ]
+        },
+        {
+          "lessonSlug": "asexual-reproduction-in-plants",
+          "lessonTitle": "Asexual reproduction in plants",
+          "items": [
+            {
+              "q": "What does it mean to be identical to something?",
+              "options": [
+                "to be exactly the same",
+                "to be the complete opposite of it",
+                "to share some similarities",
+                "to be very different to it"
+              ],
+              "a": 0,
+              "lesson": "asexual-reproduction-in-plants"
+            },
+            {
+              "q": "All living things can reproduce. What does this mean?",
+              "options": [
+                "They make more living things of the same type.",
+                "They live in habitats that they are suited to.",
+                "They make their own food.",
+                "They have a life cycle."
+              ],
+              "a": 0,
+              "lesson": "asexual-reproduction-in-plants"
+            },
+            {
+              "q": "What is the offspring of a living thing?",
+              "options": [
+                "the group they live and hunt with",
+                "the young they create through reproduction",
+                "the food they gather from their habitat"
+              ],
+              "a": 1,
+              "lesson": "asexual-reproduction-in-plants"
+            },
+            {
+              "q": "Before flowers can make seeds, they must be pollinated. What is pollination?",
+              "options": [
+                "when pollen is made by the male anthers of a flower",
+                "when animals eat pollen from the female part of the flower and make honey",
+                "when pollen is transferred from a male part of a flower to a female part"
+              ],
+              "a": 2,
+              "lesson": "asexual-reproduction-in-plants"
+            },
+            {
+              "q": "Which statement is correct?",
+              "options": [
+                "Plants can reproduce in different ways.",
+                "Plants can only reproduce by pollination and fertilisation.",
+                "Plants cannot reproduce without help from animals."
+              ],
+              "a": 0,
+              "lesson": "asexual-reproduction-in-plants"
+            },
+            {
+              "q": "What is asexual reproduction in plants?",
+              "options": [
+                "Reproduction by a single plant.",
+                "Reproduction that involves two parent plants.",
+                "Reproduction that creates many offspring.",
+                "Reproduction that produces only one offspring."
+              ],
+              "a": 0,
+              "lesson": "asexual-reproduction-in-plants"
+            },
+            {
+              "q": "Which of these is not an example of asexual reproduction in plants?",
+              "options": [
+                "tubers",
+                "runners",
+                "bulbs",
+                "seeds"
+              ],
+              "a": 3,
+              "lesson": "asexual-reproduction-in-plants"
+            },
+            {
+              "q": "Some plants can reproduce asexually using tubers or bulbs. Whereabouts on plants are tubers and bulbs found?",
+              "options": [
+                "on edge of the leaves",
+                "under the ground beneath the plant",
+                "at the top of the stem",
+                "in the centre of flowers"
+              ],
+              "a": 1,
+              "lesson": "asexual-reproduction-in-plants"
+            },
+            {
+              "q": "Some plants can reproduce asexually using runners. What does this mean?",
+              "options": [
+                "Growing long, horizontal stems that can take root and grow new plants.",
+                "Forming seeds inside an ovary following fertilisation.",
+                "Growing special food stores under the ground that can grow their own new plants."
+              ],
+              "a": 0,
+              "lesson": "asexual-reproduction-in-plants"
+            }
+          ]
+        },
+        {
+          "lessonSlug": "plant-reproduction-from-cuttings",
+          "lessonTitle": "Plant reproduction from cuttings",
+          "items": [
+            {
+              "q": "Andeep has recorded some information below. What has he created?",
+              "options": [
+                "a graph",
+                "a flow chart",
+                "a table",
+                "a classification key"
+              ],
+              "a": 2,
+              "lesson": "plant-reproduction-from-cuttings"
+            },
+            {
+              "q": "Plants can create offspring in different ways. What are offspring?",
+              "options": [
+                "the young of a living thing that have been made through reproduction",
+                "the habitat that living things grow, reproduce and live in",
+                "the food plants need that has been made inside its leaves"
+              ],
+              "a": 0,
+              "lesson": "plant-reproduction-from-cuttings"
+            },
+            {
+              "q": "What do we call a plant that has reproduced and created offspring?",
+              "options": [
+                "parent plant",
+                "flowering plant",
+                "houseplant"
+              ],
+              "a": 0,
+              "lesson": "plant-reproduction-from-cuttings"
+            },
+            {
+              "q": "What do we do when we record information?",
+              "options": [
+                "read it so we can understand it",
+                "keep it so it can be passed on to others",
+                "research it online so we can learn more"
+              ],
+              "a": 1,
+              "lesson": "plant-reproduction-from-cuttings"
+            },
+            {
+              "q": "Aisha has taken a cutting from a basil plant and taken photos at the start and after three weeks. How has her cutting changed?",
+              "options": [
+                "It has died.",
+                "It has been pollinated.",
+                "It has formed seeds.",
+                "It has grown roots."
+              ],
+              "a": 3,
+              "lesson": "plant-reproduction-from-cuttings"
+            },
+            {
+              "q": "We can find out more about how plants grow from cuttings by …",
+              "options": [
+                "identifying and classifying seeds.",
+                "collecting photographs of flowers.",
+                "carrying out a survey.",
+                "observing them over time."
+              ],
+              "a": 3,
+              "lesson": "plant-reproduction-from-cuttings"
+            },
+            {
+              "q": "Which of these would not be a good way to record how a plant has grown over time from a cutting?",
+              "options": [
+                "a written explanation of how the plant changed each week",
+                "a table showing the number of leaves and roots at different times",
+                "a photograph of the parent plant before taking a cutting",
+                "a labelled diagram of the cutting at the start and after three weeks"
+              ],
+              "a": 2,
+              "lesson": "plant-reproduction-from-cuttings"
+            },
+            {
+              "q": "Sofia has taken a cutting from a mint plant and recorded her observations over time in a table. Which statement about her cutting is incorrect?",
+              "options": [
+                "The cutting has grown more leaves.",
+                "The cutting has grown taller.",
+                "The cutting has grown more roots."
+              ],
+              "a": 1,
+              "lesson": "plant-reproduction-from-cuttings"
+            },
+            {
+              "q": "Growing new plants using cuttings is an example of …",
+              "options": [
+                "asexual reproduction.",
+                "reproduction with pollination.",
+                "sexual reproduction.",
+                "reproduction with fertilisation."
+              ],
+              "a": 0,
+              "lesson": "plant-reproduction-from-cuttings"
+            }
+          ]
+        },
+        {
+          "lessonSlug": "conservation-of-plants-using-seed-banks-non-statutory",
+          "lessonTitle": "Conservation using seed banks (non-statutory Climate Change & Sustainability)",
+          "items": [
+            {
+              "q": "What does it mean to protect something?",
+              "options": [
+                "to keep it in a locked away place",
+                "to keep it safe from harm",
+                "to create many copies of it"
+              ],
+              "a": 1,
+              "lesson": "conservation-of-plants-using-seed-banks-non-statutory"
+            },
+            {
+              "q": "What does it mean to store something?",
+              "options": [
+                "to sell it",
+                "to lose it",
+                "to keep it",
+                "to hide it"
+              ],
+              "a": 2,
+              "lesson": "conservation-of-plants-using-seed-banks-non-statutory"
+            },
+            {
+              "q": "Which part of a plant makes seeds?",
+              "options": [
+                "stems",
+                "roots",
+                "leaves",
+                "flowers"
+              ],
+              "a": 3,
+              "lesson": "conservation-of-plants-using-seed-banks-non-statutory"
+            },
+            {
+              "q": "What does it mean when a species has become extinct?",
+              "options": [
+                "the species has lost its food source",
+                "it will be very hard for that species to reproduce",
+                "there are no individuals of that species alive.",
+                "the species has lost its habitat"
+              ],
+              "a": 2,
+              "lesson": "conservation-of-plants-using-seed-banks-non-statutory"
+            },
+            {
+              "q": "Crops are plants that have…",
+              "options": [
+                "been grown to be sold.",
+                "grown in the wild without help from humans.",
+                "been bought from a shop."
+              ],
+              "a": 0,
+              "lesson": "conservation-of-plants-using-seed-banks-non-statutory"
+            },
+            {
+              "q": "Plants have certain requirements to survive and grow. What are requirements?",
+              "options": [
+                "places they can grow",
+                "tests they have to pass",
+                "things that they need"
+              ],
+              "a": 2,
+              "lesson": "conservation-of-plants-using-seed-banks-non-statutory"
+            },
+            {
+              "q": "The act of protecting the natural world to keep it safe for present and future generations is called…",
+              "options": [
+                "conservation.",
+                "extinction.",
+                "climate change."
+              ],
+              "a": 0,
+              "lesson": "conservation-of-plants-using-seed-banks-non-statutory"
+            },
+            {
+              "q": "What is a seed bank?",
+              "options": [
+                "laboratories where rare seeds are grown",
+                "shops where people can buy seeds",
+                "places where seeds are conserved",
+                "farms where seeds are carefully harvested"
+              ],
+              "a": 2,
+              "lesson": "conservation-of-plants-using-seed-banks-non-statutory"
+            },
+            {
+              "q": "What sort of conditions are seeds stored in to keep them safe and prevent them from germinating in seed banks?",
+              "options": [
+                "very warm and humid",
+                "very cold and humid",
+                "very cold and dry",
+                "very warm and dry"
+              ],
+              "a": 2,
+              "lesson": "conservation-of-plants-using-seed-banks-non-statutory"
+            }
+          ]
+        },
+        {
+          "lessonSlug": "selective-breeding-of-plants-non-statutory",
+          "lessonTitle": "Selective breeding of plants (non-statutory Climate Change & Sustainability)",
+          "items": [
+            {
+              "q": "If something is desirable, it is …",
+              "options": [
+                "wanted.",
+                "unwanted.",
+                "common.",
+                "rare."
+              ],
+              "a": 0,
+              "lesson": "selective-breeding-of-plants-non-statutory"
+            },
+            {
+              "q": "What is a parent plant?",
+              "options": [
+                "a seed that is ready to grow",
+                "a seed that has just germinated",
+                "a plant whose life cycle has ended",
+                "a plant that has created offspring"
+              ],
+              "a": 3,
+              "lesson": "selective-breeding-of-plants-non-statutory"
+            },
+            {
+              "q": "What is the name for plants that have been grown to be sold?",
+              "options": [
+                "trees",
+                "crops",
+                "seeds",
+                "vegetables"
+              ],
+              "a": 1,
+              "lesson": "selective-breeding-of-plants-non-statutory"
+            },
+            {
+              "q": "What are the characteristics of a living thing?",
+              "options": [
+                "its features",
+                "its food source",
+                "its age",
+                "its habitat"
+              ],
+              "a": 0,
+              "lesson": "selective-breeding-of-plants-non-statutory"
+            },
+            {
+              "q": "Pollination is when pollen is transferred ...",
+              "options": [
+                "from the anthers of one flower to the stigma of another flower.",
+                "from the anthers of a flower to the petals of the same flower.",
+                "from one flower to the anthers of a different type of plant."
+              ],
+              "a": 0,
+              "lesson": "selective-breeding-of-plants-non-statutory"
+            },
+            {
+              "q": "Plants grown from seeds have …",
+              "options": [
+                "completely different characteristics to all parent plants.",
+                "a combination of characteristics from both parent plants.",
+                "exactly the same characteristics as the only parent plant."
+              ],
+              "a": 1,
+              "lesson": "selective-breeding-of-plants-non-statutory"
+            },
+            {
+              "q": "What is selective breeding?",
+              "options": [
+                "choosing only the largest seeds to plant and germinate",
+                "creating offspring using parents that have desirable characteristics",
+                "taking cuttings from the best plants to create more identical plants"
+              ],
+              "a": 1,
+              "lesson": "selective-breeding-of-plants-non-statutory"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "unitSlug": "properties-changes-and-separating-materials",
+      "unitTitle": "Properties, changes and separating materials",
+      "lessons": [
+        {
+          "lessonSlug": "everyday-uses-of-thermal-insulators",
+          "lessonTitle": "Everyday uses of thermal insulators",
+          "items": [
+            {
+              "q": "Which of these is not a material?",
+              "options": [
+                "chair",
+                "plastic",
+                "clay",
+                "wood"
+              ],
+              "a": 0,
+              "lesson": "everyday-uses-of-thermal-insulators"
+            },
+            {
+              "q": "Lucas adds warm pasta to three different packed lunch boxes. Which of these will help Lucas to decide which box is the best thermal insulator?",
+              "options": [
+                "The flavour of the pasta.",
+                "The shape of the pasta.",
+                "The design on the lid of the packed lunch box.",
+                "The temperature of the pasta."
+              ],
+              "a": 3,
+              "lesson": "everyday-uses-of-thermal-insulators"
+            },
+            {
+              "q": "Different __________ can be used as thermal insulators.",
+              "options": [
+                "materials",
+                "properties",
+                "investigations",
+                "scientists"
+              ],
+              "a": 0,
+              "lesson": "everyday-uses-of-thermal-insulators"
+            },
+            {
+              "q": "Which of these materials would be most suitable for making oven gloves to stop hot trays burning our hands when taking food out of an oven?",
+              "options": [
+                "thick fabric",
+                "metal",
+                "glass"
+              ],
+              "a": 0,
+              "lesson": "everyday-uses-of-thermal-insulators"
+            },
+            {
+              "q": "Materials that contain trapped pockets of air make __________ thermal insulators.",
+              "options": [
+                "unsuitable",
+                "good",
+                "bad"
+              ],
+              "a": 1,
+              "lesson": "everyday-uses-of-thermal-insulators"
+            },
+            {
+              "q": "Which type of investigation should we use to find out which cool box is most suitable for keeping a cold drink cold?",
+              "options": [
+                "research using secondary sources",
+                "comparative test",
+                "pattern seeking"
+              ],
+              "a": 1,
+              "lesson": "everyday-uses-of-thermal-insulators"
+            }
+          ]
+        },
+        {
+          "lessonSlug": "burning-an-irreversible-change",
+          "lessonTitle": "Burning: an irreversible change",
+          "items": [
+            {
+              "q": "What is the name of the process that causes water droplets to form from water vapour in the air?",
+              "options": [
+                "condensation",
+                "evaporation",
+                "melting",
+                "freezing"
+              ],
+              "a": 0,
+              "lesson": "burning-an-irreversible-change"
+            },
+            {
+              "q": "Which two processes causes ice to change state to become water and water vapour?",
+              "options": [
+                "melting and evaporation",
+                "freezing and melting",
+                "melting and condensation",
+                "evaporation and condensation"
+              ],
+              "a": 0,
+              "lesson": "burning-an-irreversible-change"
+            },
+            {
+              "q": "When a substance _________, it often produces a flame.",
+              "options": [
+                "evaporates",
+                "burns",
+                "melts",
+                "condenses"
+              ],
+              "a": 1,
+              "lesson": "burning-an-irreversible-change"
+            },
+            {
+              "q": "When things burn …",
+              "options": [
+                "new materials are usually formed.",
+                "the original materials are kept.",
+                "some new materials are formed but the original materials can be recovered."
+              ],
+              "a": 0,
+              "lesson": "burning-an-irreversible-change"
+            },
+            {
+              "q": "How could you learn about changes during burning?",
+              "options": [
+                "by drawing diagrams",
+                "by planning investigations",
+                "by making predictions",
+                "by making observations"
+              ],
+              "a": 3,
+              "lesson": "burning-an-irreversible-change"
+            }
+          ]
+        },
+        {
+          "lessonSlug": "soluble-and-insoluble",
+          "lessonTitle": "Soluble and insoluble",
+          "items": [
+            {
+              "q": "Which of these is a gas at room temperature?",
+              "options": [
+                "oxygen",
+                "water",
+                "brick"
+              ],
+              "a": 0,
+              "lesson": "soluble-and-insoluble"
+            },
+            {
+              "q": "In which state do materials take the shape of the container they are held in?",
+              "options": [
+                "liquid",
+                "solid",
+                "gas"
+              ],
+              "a": 0,
+              "lesson": "soluble-and-insoluble"
+            },
+            {
+              "q": "Which of these materials would be the best thermal conductor?",
+              "options": [
+                "metal",
+                "rubber",
+                "glass",
+                "plastic"
+              ],
+              "a": 0,
+              "lesson": "soluble-and-insoluble"
+            },
+            {
+              "q": "On a warm sunny day, if you put a scarf and hat on a snowman, how would it affect the speed the snowman melted?",
+              "options": [
+                "It would speed it up.",
+                "It would slow it down.",
+                "It would not affect it."
+              ],
+              "a": 1,
+              "lesson": "soluble-and-insoluble"
+            },
+            {
+              "q": "Some solids dissolve in liquids to form a...",
+              "options": [
+                "solute.",
+                "solvent.",
+                "solution."
+              ],
+              "a": 2,
+              "lesson": "soluble-and-insoluble"
+            },
+            {
+              "q": "Solutions are always…",
+              "options": [
+                "clear.",
+                "opaque.",
+                "solid."
+              ],
+              "a": 0,
+              "lesson": "soluble-and-insoluble"
+            },
+            {
+              "q": "Solutions…",
+              "options": [
+                "are always colourless.",
+                "always have colour.",
+                "may or may not have colour."
+              ],
+              "a": 2,
+              "lesson": "soluble-and-insoluble"
+            },
+            {
+              "q": "When a solid dissolves in a liquid, why can’t we see it anymore?",
+              "options": [
+                "Because it becomes invisible in liquid.",
+                "Because it melts, making it harder to see.",
+                "Because its pieces are too small and too spread out to be seen."
+              ],
+              "a": 2,
+              "lesson": "soluble-and-insoluble"
+            },
+            {
+              "q": "What do you call a substance that dissolves in a liquid?",
+              "options": [
+                "insoluble",
+                "solvent",
+                "dissolvable",
+                "soluble"
+              ],
+              "a": 3,
+              "lesson": "soluble-and-insoluble"
+            },
+            {
+              "q": "What do you call a substance that does not dissolve in a liquid?",
+              "options": [
+                "insoluble",
+                "unsoluble",
+                "asoluble",
+                "dissoluble"
+              ],
+              "a": 0,
+              "lesson": "soluble-and-insoluble"
+            }
+          ]
+        },
+        {
+          "lessonSlug": "uses-of-everyday-materials",
+          "lessonTitle": "Uses of everyday materials",
+          "items": [
+            {
+              "q": "Which materials are electrical conductors?",
+              "options": [
+                "paper",
+                "wood",
+                "metal",
+                "plastic"
+              ],
+              "a": 2,
+              "lesson": "uses-of-everyday-materials"
+            },
+            {
+              "q": "Which of these materials is a liquid at room temperature?",
+              "options": [
+                "stone",
+                "wood",
+                "plastic",
+                "water"
+              ],
+              "a": 3,
+              "lesson": "uses-of-everyday-materials"
+            },
+            {
+              "q": "What do you call a material which is attracted to magnets but not repelled by them?",
+              "options": [
+                "a magnet",
+                "non-magnetic",
+                "magnetic",
+                "repellent"
+              ],
+              "a": 2,
+              "lesson": "uses-of-everyday-materials"
+            },
+            {
+              "q": "What are the physical properties of a material?",
+              "options": [
+                "The features that can be observed or measured.",
+                "The things that are owned by the material.",
+                "The parts of the material which can be added or removed."
+              ],
+              "a": 0,
+              "lesson": "uses-of-everyday-materials"
+            },
+            {
+              "q": "Why do scientists investigate the physical properties of materials?",
+              "options": [
+                "To find out which materials are suited to particular uses.",
+                "To find out which properties a new design needs to have.",
+                "To collaborate with other scientists."
+              ],
+              "a": 0,
+              "lesson": "uses-of-everyday-materials"
+            },
+            {
+              "q": "Why do engineers need to know the physical properties of different materials?",
+              "options": [
+                "To help them make clear labels for materials.",
+                "To help them choose those which are best suited to different uses.",
+                "To help them tell scientists about the properties."
+              ],
+              "a": 1,
+              "lesson": "uses-of-everyday-materials"
+            }
+          ]
+        },
+        {
+          "lessonSlug": "thermal-insulators-plan",
+          "lessonTitle": "Thermal insulators: plan",
+          "items": [
+            {
+              "q": "What is the word or phrase used to describe what a material can do or how it behaves?",
+              "options": [
+                "physical size",
+                "physical mass",
+                "physical weight",
+                "physical properties"
+              ],
+              "a": 3,
+              "lesson": "thermal-insulators-plan"
+            },
+            {
+              "q": "Which materials are not magnetic?",
+              "options": [
+                "all metals",
+                "all non-metals and some metals",
+                "some non-metals and some metals"
+              ],
+              "a": 1,
+              "lesson": "thermal-insulators-plan"
+            },
+            {
+              "q": "What is the name for materials which do not allow electricity to pass through them easily?",
+              "options": [
+                "electrical materials",
+                "electrical wires",
+                "electrical conductors",
+                "electrial insulators"
+              ],
+              "a": 3,
+              "lesson": "thermal-insulators-plan"
+            },
+            {
+              "q": "What is the name for materials which do not allow sound to pass through them easily?",
+              "options": [
+                "sound insulators",
+                "sound blockers",
+                "sound keepers",
+                "sound conductors"
+              ],
+              "a": 0,
+              "lesson": "thermal-insulators-plan"
+            },
+            {
+              "q": "If you were choosing materials to build a bridge, which of these would be useful to base your choice on?",
+              "options": [
+                "the materials’ size",
+                "the materials’ physical properties",
+                "the materials' names",
+                "the materials’ colour"
+              ],
+              "a": 1,
+              "lesson": "thermal-insulators-plan"
+            },
+            {
+              "q": "A thermal insulator is a material that …",
+              "options": [
+                "does not allow heat to pass through easily.",
+                "allows heat to pass through easily.",
+                "does not allow any heat to pass through."
+              ],
+              "a": 0,
+              "lesson": "thermal-insulators-plan"
+            },
+            {
+              "q": "What type of enquiry is used when the variable that is being changed has names or labels, e.g. types of materials?",
+              "options": [
+                "comparative test",
+                "research using secondary sources",
+                "fair test",
+                "identifying and classifying"
+              ],
+              "a": 0,
+              "lesson": "thermal-insulators-plan"
+            },
+            {
+              "q": "What makes a material suitable or unsuitable for thermal insulation?",
+              "options": [
+                "its cost",
+                "its colour",
+                "its name",
+                "its properties"
+              ],
+              "a": 3,
+              "lesson": "thermal-insulators-plan"
+            },
+            {
+              "q": "What does it mean to control variables in an investigation?",
+              "options": [
+                "keep variables the same",
+                "change the variables",
+                "know how many variables there are"
+              ],
+              "a": 0,
+              "lesson": "thermal-insulators-plan"
+            }
+          ]
+        },
+        {
+          "lessonSlug": "burning-plants-as-fuel-non-statutory-climate-change-and-sustainability",
+          "lessonTitle": "Burning plants as fuel (non-statutory Climate Change & Sustainability)",
+          "items": [
+            {
+              "q": "When a substance burns it often produces a _____.",
+              "options": [
+                "flower",
+                "liquid",
+                "flame"
+              ],
+              "a": 2,
+              "lesson": "burning-plants-as-fuel-non-statutory-climate-change-and-sustainability"
+            },
+            {
+              "q": "How can you reverse the process of freezing a material?",
+              "options": [
+                "by cooling it down",
+                "by dissolving it",
+                "by burning it",
+                "by warming it up"
+              ],
+              "a": 3,
+              "lesson": "burning-plants-as-fuel-non-statutory-climate-change-and-sustainability"
+            },
+            {
+              "q": "Which of these is not in the fire triangle?",
+              "options": [
+                "high temperature",
+                "fuel",
+                "oxygen",
+                "carbon dioxide"
+              ],
+              "a": 3,
+              "lesson": "burning-plants-as-fuel-non-statutory-climate-change-and-sustainability"
+            },
+            {
+              "q": "What happens when something burns?",
+              "options": [
+                "some new products are formed but the original product still exists",
+                "new products are formed",
+                "the original products remain at the end"
+              ],
+              "a": 1,
+              "lesson": "burning-plants-as-fuel-non-statutory-climate-change-and-sustainability"
+            },
+            {
+              "q": "Where are fossil fuels found?",
+              "options": [
+                "on top of the ground",
+                "under the ground",
+                "in space",
+                "in the atmosphere"
+              ],
+              "a": 1,
+              "lesson": "burning-plants-as-fuel-non-statutory-climate-change-and-sustainability"
+            },
+            {
+              "q": "What do biofuels release on burning?",
+              "options": [
+                "nothing",
+                "carbon dioxide",
+                "oxygen"
+              ],
+              "a": 1,
+              "lesson": "burning-plants-as-fuel-non-statutory-climate-change-and-sustainability"
+            }
+          ]
+        },
+        {
+          "lessonSlug": "removing-salt-from-seawater-non-statutory",
+          "lessonTitle": "Removing salt from seawater (non-statutory)",
+          "items": [
+            {
+              "q": "What is water called in its gas state?",
+              "options": [
+                "smoke",
+                "water vapour",
+                "ice vapour",
+                "water gas"
+              ],
+              "a": 1,
+              "lesson": "removing-salt-from-seawater-non-statutory"
+            },
+            {
+              "q": "When a solution is heated using an oil burner, what process takes place?",
+              "options": [
+                "evaporation",
+                "melting",
+                "condensation"
+              ],
+              "a": 0,
+              "lesson": "removing-salt-from-seawater-non-statutory"
+            },
+            {
+              "q": "If you carried out evaporation on a salt solution, what would be left behind?",
+              "options": [
+                "salt",
+                "salty water",
+                "a salt solution",
+                "water"
+              ],
+              "a": 0,
+              "lesson": "removing-salt-from-seawater-non-statutory"
+            },
+            {
+              "q": "What process can we use to remove the water from a salt solution?",
+              "options": [
+                "freezing",
+                "evaporation",
+                "dissolving",
+                "melting"
+              ],
+              "a": 1,
+              "lesson": "removing-salt-from-seawater-non-statutory"
+            },
+            {
+              "q": "Condensation is when water in the gas state is _____ so that it changes to water in the liquid state.",
+              "options": [
+                "dissolved",
+                "cooled",
+                "heated",
+                "melted"
+              ],
+              "a": 1,
+              "lesson": "removing-salt-from-seawater-non-statutory"
+            },
+            {
+              "q": "Scientists and engineers investigate ways of making seawater safe to drink using...",
+              "options": [
+                "melting and freezing.",
+                "evaporation and condensation.",
+                "soluble and insoluble.",
+                "grouping and classifying."
+              ],
+              "a": 1,
+              "lesson": "removing-salt-from-seawater-non-statutory"
+            },
+            {
+              "q": "Which of these are tiny living things that must be removed from water to make it safe to drink?",
+              "options": [
+                "microorganisms",
+                "microwaves",
+                "microscopes"
+              ],
+              "a": 0,
+              "lesson": "removing-salt-from-seawater-non-statutory"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

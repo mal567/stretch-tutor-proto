@@ -11,6 +11,7 @@
 export const PACKS = [
   {
     id: 'romans',
+    grp: 'fun',
     emoji: '🏛️',
     subject: 'history',
     title: 'The Romans in Britain',
@@ -63,6 +64,102 @@ export const PACKS = [
       {
         text: 'The Roman baths in the town of Aquae Sulis (Bath) had a goddess called Sulis Minerva — a Roman goddess and a Celtic goddess rolled into one!',
         quiz: { q: 'Sulis Minerva was a mix of a Celtic goddess and…', options: ['A Greek hero', 'A Roman goddess', 'An Egyptian queen', 'A Celtic druid'], a: 1 },
+      },
+    ],
+  },
+  // --- Science packs: curated from Oak National Academy KS2 science units
+  // (OGL v3.0). Questions adapted from Oak lesson quizzes; facts rewritten
+  // for self-serve reading. One Oak quiz error corrected in curation:
+  // water freezes/melts at 0°C, not 100°C.
+  {
+    id: 'sound',
+    grp: 'science',
+    emoji: '🔊',
+    subject: 'science',
+    title: 'Sound',
+    blurb: 'Vibrations, decibels and noise pollution!',
+    facts: [
+      {
+        text: 'Sound is made when things vibrate — wobble quickly back and forth. The thing that vibrates is called a sound source.',
+        quiz: { q: 'What do we call an object that vibrates to make a sound?', options: ['A sound source', 'A sound insulator', 'A decibel', 'An echo'], a: 0 },
+      },
+      {
+        text: 'Volume means how loud or quiet a sound is. We measure volume in decibels, written dB.',
+        quiz: { q: 'What is the volume of a sound measured in?', options: ['Decibels (dB)', 'Degrees Celsius', 'Metres', 'Kilograms'], a: 0 },
+      },
+      {
+        text: 'A normal conversation is about 60 dB — not too loud, not too quiet.',
+        quiz: { q: 'About how loud is a normal conversation?', options: ['60 dB', '6 dB', '600 dB', '16 dB'], a: 0 },
+      },
+      {
+        text: 'The further away you are from a sound source, the quieter the sound sounds. Move closer and it gets louder!',
+        quiz: { q: 'What happens to a sound as you move further away from it?', options: ['It gets quieter', 'It gets louder', 'It stays exactly the same', 'It disappears instantly'], a: 0 },
+      },
+      {
+        text: 'Some materials block sound waves from travelling through. These are called sound insulators — and a cardboard box is a good one!',
+        quiz: { q: 'Which of these would make good sound insulation?', options: ['A cardboard box', 'A metal fork', 'A wire fence', 'A glass of water'], a: 0 },
+      },
+      {
+        text: 'Unwanted or harmful noise in a place is called noise pollution — like loud traffic outside your window at night.',
+        quiz: { q: 'What is unwanted or harmful noise called?', options: ['Noise pollution', 'Sound volume', 'Vibration', 'A decibel'], a: 0 },
+      },
+      {
+        text: 'Scientists use a sound sensor to measure how loud sounds are — a bit like a thermometer, but for sound!',
+        quiz: { q: 'What equipment can measure the volume of sounds?', options: ['A sound sensor', 'A thermometer', 'A ruler', 'A magnet'], a: 0 },
+      },
+    ],
+  },
+  {
+    id: 'states',
+    grp: 'science',
+    emoji: '🧊',
+    subject: 'science',
+    title: 'States of Matter',
+    blurb: 'Solids, liquids, gases — and melting snowmen!',
+    facts: [
+      {
+        text: 'Everything around you is made of matter. Matter comes in three states: solid, liquid and gas.',
+        quiz: { q: 'What are the three states of matter?', options: ['Solid, liquid and gas', 'Hot, cold and warm', 'Big, small and tiny', 'Hard, soft and rough'], a: 0 },
+      },
+      {
+        text: 'Solids keep their own shape and volume. A brick stays a brick wherever you put it!',
+        quiz: { q: 'Which state of matter has a fixed shape and a fixed volume?', options: ['Solid', 'Liquid', 'Gas', 'All three'], a: 0 },
+      },
+      {
+        text: 'Liquids keep the same volume but flow to take the shape of their container — like water in a glass.',
+        quiz: { q: 'Which state takes the shape of the bottom of its container?', options: ['Liquid', 'Solid', 'Gas', 'None of them'], a: 0 },
+      },
+      {
+        text: 'Gases spread out to fill the whole of their container. They have no fixed volume — and you often can\'t see them!',
+        quiz: { q: 'Which state spreads out to fill the whole of its container?', options: ['Gas', 'Solid', 'Liquid', 'All three'], a: 0 },
+      },
+      {
+        text: 'Heat a solid and it can melt into a liquid. That\'s called melting — it\'s what happens to a snowman in the sun!',
+        quiz: { q: 'What is it called when a solid changes into a liquid?', options: ['Melting', 'Freezing', 'Evaporation', 'Condensation'], a: 0 },
+      },
+      {
+        text: 'Ice melts into water at 0°C. Liquid water stays liquid between 0°C and 100°C.',
+        quiz: { q: 'At what temperature does ice melt into liquid water?', options: ['0°C', '100°C', '50°C', '10°C'], a: 0 },
+      },
+      {
+        text: 'Cool a liquid and it can freeze into a solid. That\'s how water becomes ice in the freezer.',
+        quiz: { q: 'What is it called when a liquid changes into a solid?', options: ['Freezing', 'Melting', 'Boiling', 'Evaporation'], a: 0 },
+      },
+      {
+        text: 'Evaporation is when a liquid changes into a gas. It\'s how wet washing dries on the line — and it can happen at any temperature!',
+        quiz: { q: 'What process causes wet washing to dry on a line?', options: ['Evaporation', 'Freezing', 'Melting', 'Condensation'], a: 0 },
+      },
+      {
+        text: 'Condensation is when a gas changes back into a liquid. It\'s why mirrors and windows steam up in a hot bathroom!',
+        quiz: { q: 'What process makes mirrors and windows steam up?', options: ['Condensation', 'Evaporation', 'Melting', 'Freezing'], a: 0 },
+      },
+      {
+        text: 'Butter, chocolate and candle wax are solids that melt when they get warm. Lava is a liquid that cools into solid rock.',
+        quiz: { q: 'Which of these is a solid that melts when warmed?', options: ['Chocolate', 'A rock', 'A glass window', 'A metal spoon'], a: 0 },
+      },
+      {
+        text: 'We measure temperature in degrees Celsius (°C) using a thermometer.',
+        quiz: { q: 'What do we use to measure temperature?', options: ['A thermometer', 'A ruler', 'A sound sensor', 'A set of scales'], a: 0 },
       },
     ],
   },

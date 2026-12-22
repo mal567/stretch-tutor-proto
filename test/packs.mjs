@@ -2,6 +2,7 @@ import { PACKS } from '../js/packs.js';
 let fails = 0;
 for (const p of PACKS) {
   if (!p.id || !p.title || !p.blurb || !p.facts.length) { console.error('FAIL meta', p.id); fails++; }
+  if (!p.grp) { console.error('FAIL missing grp', p.id); fails++; }
   p.facts.forEach((f, i) => {
     if (typeof f.text !== 'string' || f.text.length < 20) { console.error('FAIL fact text', p.id, i); fails++; }
     const q = f.quiz;
@@ -10,5 +11,5 @@ for (const p of PACKS) {
     if (new Set(q.options.map((o) => o.toLowerCase())).size !== q.options.length) { console.error('FAIL dup options', p.id, i); fails++; }
   });
 }
-console.log(fails === 0 ? `PACKS OK: ${PACKS.length} pack(s), ${PACKS[0].facts.length} fact+quiz pairs` : `${fails} FAILURES`);
+console.log(fails === 0 ? `PACKS OK: ${PACKS.length} pack(s) [${PACKS.map((p) => `${p.id}:${p.facts.length}`).join(', ')}]` : `${fails} FAILURES`);
 process.exit(fails === 0 ? 0 : 1);

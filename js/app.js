@@ -271,6 +271,8 @@ function viewHome() {
   const spellDone = sessionsToday(state, 'spelling') > 0;
   const bonusLeft = state.settings.bonus && mathsCount >= 1 && mathsCount < 3;
   const funDoneToday = state.funPacks && state.funPacks.lastDay === today;
+  const scienceDoneToday = state.sciencePacks && state.sciencePacks.lastDay === today;
+  const hasScience = PACKS.some((p) => p.grp === 'science');
   const placing = !state.placement.done;
   render(`
     <div class="view" style="justify-content:center;text-align:center;gap:12px">
@@ -286,6 +288,7 @@ function viewHome() {
           : `<div class="card"><div class="stars">⭐️⭐️⭐️</div><p>Today's maths is done — brilliant!</p></div>
              ${bonusLeft ? `<button class="big" id="bonus" style="width:100%;background:#16a34a;box-shadow:0 3px 0 #15803d">➕ Bonus round</button>` : ''}`}
       ${!placing && !spellDone ? `<button class="big" id="spell" style="width:100%">✏️ Spelling</button>` : ''}
+      ${!placing && hasScience && !scienceDoneToday ? `<button class="big" id="sci" style="width:100%">🔬 Science</button>` : ''}
       ${!funDoneToday ? `<button class="big" id="fun" style="width:100%">🎯 ${PACKS[0].emoji} Learn something fun</button>` : ''}
       <button class="ghost" id="prog" style="max-width:260px;margin:0 auto;font-size:1rem">🌟 My progress</button>
       <button class="ghost" id="par" style="max-width:260px;margin:0 auto;font-size:1rem">Parent area</button>
@@ -297,6 +300,7 @@ function viewHome() {
   if (el('strt')) el('strt').onclick = () => runMission(buildDailySession(state), { placement: false });
   if (el('bonus')) el('bonus').onclick = () => runMission(buildDailySession(state), { placement: false });
   if (el('spell')) el('spell').onclick = () => runMission(buildSpellingSession(state), { placement: false, subject: 'spelling' });
+  if (el('sci')) el('sci').onclick = viewSciencePicker;
   if (el('fun')) el('fun').onclick = () => viewFunPack(0);
   el('prog').onclick = viewKidProgress;
   el('par').onclick = viewParentGate;
@@ -322,10 +326,12 @@ function funRotate(arr, seen, n) {
   const start = seen % arr.length;
   return Array.from({ length: Math.min(n, arr.length) }, (_, k) => arr[(start + k) % arr.length]);
 }
-function funSeen(pi) { return (state.funPacks && state.funPacks[PACKS[pi].id]) || 0; }
+function packStore(pi) { return (PACKS[pi].grp || 'fun') + 'Packs'; }
+function funSeen(pi) { const s = state[packStore(pi)]; return (s && s[PACKS[pi].id]) || 0; }
 async function funBumpSeen(pi, k) {
-  state.funPacks = state.funPacks || {};
-  state.funPacks[PACKS[pi].id] = (state.funPacks[PACKS[pi].id] || 0) + k;
+  const store = packStore(pi);
+  state[store] = state[store] || {};
+  state[store][PACKS[pi].id] = (state[store][PACKS[pi].id] || 0) + k;
   await saveState(state);
 }
 
@@ -341,6 +347,21 @@ function viewFunPack(pi) {
       <button class="ghost" id="bk" style="max-width:200px;margin:0 auto">⬅️ Back</button>
     </div>`);
   el('go').onclick = () => viewFunFact(pi, 0, funRotate(p.facts, funSeen(pi), 4));
+  el('bk').onclick = p.grp === 'science' ? viewSciencePicker : viewHome;
+}
+
+// science topic picker (one tap → that unit's facts + questions)
+function viewSciencePicker() {
+  const entries = PACKS.map((p, i) => ({ p, i })).filter((x) => x.p.grp === 'science');
+  render(`
+    <div class="view" style="justify-content:center;text-align:center;gap:12px">
+      <div style="font-size:3rem">🔬</div>
+      <h1>Science</h1>
+      <p class="muted" style="margin-top:-6px">Pick a topic to explore</p>
+      ${entries.map(({ p, i }) => `<button class="big" data-i="${i}" style="width:100%">${p.emoji} ${esc(p.title)}<br><span style="font-size:.85rem;font-weight:400;opacity:.85">${esc(p.blurb)}</span></button>`).join('')}
+      <button class="ghost" id="bk" style="max-width:200px;margin:0 auto">⬅️ Back</button>
+    </div>`);
+  document.querySelectorAll('[data-i]').forEach((b) => { b.onclick = () => viewFunPack(Number(b.dataset.i)); });
   el('bk').onclick = viewHome;
 }
 
@@ -401,12 +422,15 @@ async function viewFunDone(pi, correct, total) {
   const p = PACKS[pi];
   const coins = correct * 2 + 2; // reward effort + correct answers
   addCoins(state, coins, 'fun', `${p.title} (${correct}/${total})`);
-  state.funPacks.lastDay = new Date().toISOString().slice(0, 10); // once per day
+  const store = packStore(pi);
+  state[store] = state[store] || {};
+  state[store].lastDay = new Date().toISOString().slice(0, 10); // once per day per subject group
   await saveState(state);
   render(`
     <div class="view" style="justify-content:center;text-align:center;gap:12px">
       <div style="font-size:3rem">🎉</div>
-      <h1>You know some Roman stuff now!</h1>
+      <h1>Brilliant exploring!</h1>
+      <p class="muted" style="margin-top:-6px">${p.emoji} ${esc(p.title)}</p>
       <p>${correct} of ${total} questions — <b>+🪙 ${coins} coins</b></p>
       <p class="muted" style="font-size:.9rem">McGroo is quietly impressed. And there are more facts waiting for next time…</p>
       <button class="big" id="h" style="width:100%">Home ➡️</button>
@@ -821,7 +845,7 @@ function viewParent() {
       <h3 style="margin:8px 0 4px">Recent sessions</h3>
       <table class="pw">${s.sessions.slice(-7).reverse().map((x) => `<tr><td>${new Date(x.t).toLocaleDateString('en-GB', { weekday: 'short', day: 'numeric', month: 'short' })}</td><td>${x.correct}/${x.total}</td><td>${Math.round(100 * x.correct / x.total)}%</td></tr>`).join('') || '<tr><td class="muted">none yet</td></tr>'}</table>
       <p class="muted" style="font-size:.85rem">Prototype note: this summary, plus coins and streaks, is the stub of the milestone-ledger rewards layer. The maths engine (what's mastered, what's due, what's next) is deliberate and fully local — no AI runs during practice.</p>
-      <p class="muted" style="font-size:.8rem;margin-top:-6px">Version: <b>v0.4.0</b> (if this doesn't say v0.4.0, fully close and reopen the app twice)</p>
+      <p class="muted" style="font-size:.8rem;margin-top:-6px">Version: <b>v0.5.0</b> (if this doesn't say v0.5.0, fully close and reopen the app twice)</p>
       <div class="row"><button id="exp" class="ghost">Export data (JSON)</button><button id="voicetest" class="ghost">🔊 Voice check</button><button id="introbtn" class="ghost">🎩 Replay intro</button><button id="bn" class="ghost">${state.settings.bonus ? 'Bonus: ON' : 'Bonus: OFF'}</button><button id="rst" class="ghost" style="color:#b91c1c">Reset</button></div>
       <button id="bk2" style="margin-top:14px">⬅️ Back</button>
     </div>`);
