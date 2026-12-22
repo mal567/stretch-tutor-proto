@@ -1,7 +1,7 @@
 // Service worker — network-first with offline cache fallback.
 // Online: always serves the latest files (updates propagate on next load).
 // Offline: falls back to the last cached shell, so the app still works.
-const VERSION = 'stretch-v0.7.1';
+const VERSION = 'stretch-v0.8.0';
 const SHELL = [
   './', './index.html', './styles.css', './manifest.webmanifest',
   './js/app.js', './js/graph.js', './js/gen.js', './js/engine.js', './js/db.js', './js/packs.js', './js/spelling.js',

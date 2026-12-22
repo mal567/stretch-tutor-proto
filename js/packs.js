@@ -255,4 +255,246 @@ export const PACKS = [
       },
     ],
   },
+  {
+    id: 'plants',
+    grp: 'science',
+    years: [3],
+    emoji: '🌱',
+    subject: 'science',
+    title: 'Plants',
+    blurb: 'Roots, flowers and how plants grow!',
+    facts: [
+      {
+        text: 'Roots usually grow below the surface of the soil, and they absorb (soak up) water and nutrients. Tiny root hairs help them absorb as much water as possible.',
+        quiz: { q: 'What do roots absorb from the soil?', options: ['Water and nutrients', 'Sunlight', 'Seeds', 'Oxygen only'], a: 0 },
+      },
+      {
+        text: 'Nutrients are substances that plants and animals need to grow and stay healthy.',
+        quiz: { q: 'What are nutrients?', options: ['Substances living things need to grow', 'Types of rock', 'Kinds of weather', 'Parts of a flower'], a: 0 },
+      },
+      {
+        text: 'Roots do NOT make food for the plant — that job belongs to the green leaves, using sunlight.',
+        quiz: { q: 'Which of these is NOT a job of roots?', options: ['Making food for the plant', 'Absorbing water', 'Holding the plant in the soil', 'Taking in nutrients'], a: 0 },
+      },
+      {
+        text: 'The function of flowers is to help the plant reproduce — flowers are where seeds are made.',
+        quiz: { q: 'In which part of a plant are seeds made?', options: ['The flower', 'The roots', 'The stem', 'The soil'], a: 0 },
+      },
+      {
+        text: 'Pollination happens when pollen is transferred from the male parts of a flower to the female part. Brightly coloured petals help animals find the flowers and pollinate them!',
+        quiz: { q: 'Why are flower petals often brightly coloured?', options: ['To help animals find and pollinate them', 'To scare animals away', 'To absorb more water', 'To make the plant taller'], a: 0 },
+      },
+      {
+        text: 'Plants need air, light, water, nutrients from the soil and room to grow. Different plants need different conditions — requirements vary from plant to plant.',
+        quiz: { q: 'Which of these do plants need to grow?', options: ['Air, light, water and nutrients', 'Only sunlight', 'Only soil', 'Only warmth'], a: 0 },
+      },
+      {
+        text: 'Different habitats suit different plants: a desert suits plants that need very little water and hot temperatures, while a pond suits plants that need lots of water.',
+        quiz: { q: 'Which habitat suits a plant that needs very little water and hot temperatures?', options: ['A desert', 'A pond', 'A rainforest', 'A glacier'], a: 0 },
+      },
+      {
+        text: 'A life cycle is the way a living thing changes as it grows older — plants have life cycles too!',
+        quiz: { q: 'What is a life cycle?', options: ['The way a living thing changes as it ages', 'A type of flower', 'A plant root', 'A weather pattern'], a: 0 },
+      },
+    ],
+  },
+  {
+    id: 'light',
+    grp: 'science',
+    years: [3],
+    emoji: '💡',
+    subject: 'science',
+    title: 'Light & Shadows',
+    blurb: 'Blocking light, bouncing light and making shadows!',
+    facts: [
+      {
+        text: 'A shadow is formed on a surface when an object blocks light from a light source.',
+        quiz: { q: 'How is a shadow formed?', options: ['When an object blocks light', 'When light bounces off a mirror', 'When water evaporates', 'When the Sun sets'], a: 0 },
+      },
+      {
+        text: 'Opaque materials do not let light pass through them — and they make the darkest shadows.',
+        quiz: { q: 'Which materials make the darkest shadows?', options: ['Opaque materials', 'Transparent materials', 'Translucent materials', 'All materials equally'], a: 0 },
+      },
+      {
+        text: 'Transparent materials let light through so we can see clearly through them — like window glass. Translucent materials let only some light through.',
+        quiz: { q: 'What is special about transparent materials?', options: ['We can see clearly through them', 'They block all light', 'They make their own light', 'They are always colourful'], a: 0 },
+      },
+      {
+        text: 'The shape of a shadow depends on the shape of the object that is blocking the light.',
+        quiz: { q: 'What does the shape of a shadow depend on?', options: ['The shape of the object blocking the light', 'The colour of the object', 'The temperature', 'The time of year'], a: 0 },
+      },
+      {
+        text: 'The closer an object is to a light source, the bigger its shadow. Move it further away and the shadow gets smaller.',
+        quiz: { q: 'What happens to a shadow when the object moves further from the light source?', options: ['It gets smaller', 'It gets bigger', 'It disappears', 'It changes colour'], a: 0 },
+      },
+      {
+        text: 'Reflection happens when light bounces off a surface — the surface is the top or outside layer of something.',
+        quiz: { q: 'What is reflection?', options: ['Light bouncing off a surface', 'Light being blocked', 'Light making heat', 'Light changing colour'], a: 0 },
+      },
+      {
+        text: 'The Sun is a natural light source. Fire is too — and some light sources, like torches and bulbs, are made by humans.',
+        quiz: { q: 'Which of these is a natural light source?', options: ['The Sun', 'A torch', 'A light bulb', 'A street lamp'], a: 0 },
+      },
+      {
+        text: 'Light from the Sun can be dangerous — never look directly at it, and protect your eyes with hats and sunglasses.',
+        quiz: { q: 'Why should we protect our eyes from the Sun?', options: ['Its light can be dangerous', 'It makes us sleepy', 'It changes our hair', 'It makes shadows'], a: 0 },
+      },
+    ],
+  },
+  {
+    id: 'forces',
+    grp: 'science',
+    years: [3],
+    emoji: '🧲',
+    subject: 'science',
+    title: 'Forces & Magnets',
+    blurb: 'Pushes, pulls, friction and magnet magic!',
+    facts: [
+      {
+        text: 'Forces are pushes and pulls. Rowing a boat uses both — you pull the oars and push the water!',
+        quiz: { q: 'Which activity uses both pushing and pulling?', options: ['Rowing a boat', 'Reading a book', 'Sleeping', 'Listening to music'], a: 0 },
+      },
+      {
+        text: 'Friction is a force that slows moving objects down — it acts between surfaces that touch.',
+        quiz: { q: 'What does friction do to moving objects?', options: ['Slows them down', 'Speeds them up', 'Makes them float', 'Changes their colour'], a: 0 },
+      },
+      {
+        text: 'Magnets attract some metals. Steel is magnetic because it contains iron.',
+        quiz: { q: 'Why is steel magnetic?', options: ['Because it contains iron', 'Because it is shiny', 'Because it is heavy', 'Because it is cold'], a: 0 },
+      },
+      {
+        text: 'A bar magnet has two ends: a north-seeking pole (N) and a south-seeking pole (S).',
+        quiz: { q: 'What does the S on the end of a bar magnet stand for?', options: ['South-seeking', 'North-seeking', 'Silver', 'Static'], a: 0 },
+      },
+      {
+        text: 'If two magnets repel each other, they move away from each other.',
+        quiz: { q: 'What do two magnets do when they repel each other?', options: ['Move away from each other', 'Stick together', 'Disappear', 'Make light'], a: 0 },
+      },
+      {
+        text: 'Magnets do not need to touch an object to cause a force — a force that acts without touching is called a non-contact force.',
+        quiz: { q: 'What is a non-contact force?', options: ['A force that works without touching', 'A force that needs a big push', 'A force made by water', 'A force that only works upstairs'], a: 0 },
+      },
+      {
+        text: 'Hang a bar magnet from a piece of string and it spins freely until one end faces north and the other faces south!',
+        quiz: { q: 'What happens when a bar magnet hangs freely from string?', options: ['It turns until one end faces north', 'It falls off the string', 'It melts', 'It stops being magnetic'], a: 0 },
+      },
+    ],
+  },
+  {
+    id: 'space',
+    grp: 'science',
+    years: [5],
+    emoji: '🪐',
+    subject: 'science',
+    title: 'Earth, Sun & Space',
+    blurb: 'Our planet, our star and why we have night!',
+    facts: [
+      {
+        text: 'Earth is approximately a sphere — ball-shaped — just like the Sun and the Moon.',
+        quiz: { q: 'What shape is Earth?', options: ['A sphere', 'A cube', 'A flat circle', 'A cylinder'], a: 0 },
+      },
+      {
+        text: 'Earth orbits (travels around) the Sun. The Sun is a star, and our primary source of heat and light.',
+        quiz: { q: 'What is the Sun?', options: ['A star', 'A planet', 'A moon', 'A comet'], a: 0 },
+      },
+      {
+        text: 'Day and night happen because Earth spins — rotates — on its axis, an imaginary line through its centre. One full spin takes 24 hours.',
+        quiz: { q: 'Why do we have day and night?', options: ['Because Earth spins on its axis', 'Because the Sun switches off', 'Because the Moon covers the Sun', 'Because clouds move'], a: 0 },
+      },
+      {
+        text: 'At night time, our part of Earth is facing away from the Sun.',
+        quiz: { q: 'Why is it night time where we live?', options: ['Our part of Earth faces away from the Sun', 'The Sun hides behind the Moon', 'The Sun goes to sleep', 'Earth stops spinning'], a: 0 },
+      },
+      {
+        text: 'The Sun only appears to move across the sky each day because Earth is rotating.',
+        quiz: { q: 'Why does the Sun seem to move across the sky?', options: ['Because Earth is rotating', 'Because the Sun orbits Earth', 'Because clouds push it', 'Because the Moon pulls it'], a: 0 },
+      },
+      {
+        text: 'The North Pole and South Pole are at the top and bottom of Earth.',
+        quiz: { q: 'Where are the North and South Poles?', options: ['At the top and bottom of Earth', 'In the middle of Earth', 'On the Moon', 'Only under the sea'], a: 0 },
+      },
+      {
+        text: 'Scientists who study space are called astronomers, and they use telescopes to find out more about objects in space.',
+        quiz: { q: 'What do you call a scientist who studies space?', options: ['An astronomer', 'A biologist', 'A chemist', 'A geologist'], a: 0 },
+      },
+      {
+        text: 'Evidence that Earth is round: when a ship sails towards you from over the horizon, you see the top of it first! Long ago some people thought Earth was at the centre of everything — scientific ideas change as evidence grows.',
+        quiz: { q: 'Which evidence helps show that Earth is round?', options: ['You see the top of a ship first as it approaches over the horizon', 'Shadows are dark', 'The Sun is bright', 'Mountains are tall'], a: 0 },
+      },
+    ],
+  },
+  {
+    id: 'classify',
+    grp: 'science',
+    years: [6],
+    emoji: '🔍',
+    subject: 'science',
+    title: 'Classifying Living Things',
+    blurb: 'Sorting life into groups — from Linnaeus to microbes!',
+    facts: [
+      {
+        text: 'To classify means to sort things into groups. Scientists classify living things using their observable characteristics — things we can see and observe.',
+        quiz: { q: 'What do scientists use to classify living things into groups?', options: ['Their observable characteristics', 'Their names only', 'Their size only', 'Where they live only'], a: 0 },
+      },
+      {
+        text: 'An organism is a living thing.',
+        quiz: { q: 'What is an organism?', options: ['A living thing', 'A type of rock', 'A scientific tool', 'A plant root'], a: 0 },
+      },
+      {
+        text: 'Vertebrates are animals with backbones. Invertebrates are animals without backbones.',
+        quiz: { q: 'What is a vertebrate?', options: ['An animal with a backbone', 'An animal without a backbone', 'A type of plant', 'A micro-organism'], a: 0 },
+      },
+      {
+        text: 'Carl Linnaeus developed the systems for classifying and naming organisms that we still use today — the binomial system gives each organism a two-part name.',
+        quiz: { q: 'What is Carl Linnaeus famous for?', options: ['Developing systems for classifying and naming organisms', 'Discovering penicillin', 'Inventing the telescope', 'Mapping the Moon'], a: 0 },
+      },
+      {
+        text: 'Micro-organisms are tiny living things — bacteria can be found almost everywhere. Some micro-organisms are helpful and some are harmful.',
+        quiz: { q: 'Which statement about micro-organisms is correct?', options: ['Some are helpful and some are harmful', 'They are all harmful', 'They are all plants', 'They are all visible to the naked eye'], a: 0 },
+      },
+      {
+        text: 'Decomposers are micro-organisms and small animals that break down dead plants and animals — they turn waste into compost!',
+        quiz: { q: 'What do decomposers do?', options: ['Break down dead plants and animals', 'Make sunlight', 'Hunt prey', 'Produce rain'], a: 0 },
+      },
+      {
+        text: 'Penicillin, an antibiotic that comes from fungi, was discovered by Dr Alexander Fleming in 1928 — one of the greatest scientific achievements of the 1900s.',
+        quiz: { q: 'Who first discovered penicillin in 1928?', options: ['Dr Alexander Fleming', 'Carl Linnaeus', 'Isaac Newton', 'Charles Darwin'], a: 0 },
+      },
+    ],
+  },
+  {
+    id: 'circulatory',
+    grp: 'science',
+    years: [6],
+    emoji: '❤️',
+    subject: 'science',
+    title: 'The Circulatory System',
+    blurb: 'Your heart, blood and the body\'s delivery service!',
+    facts: [
+      {
+        text: 'The circulatory system is the heart, blood vessels and blood working together.',
+        quiz: { q: 'Which parts work together in the circulatory system?', options: ['The heart, blood vessels and blood', 'The brain and nerves', 'The lungs and stomach', 'The bones and muscles'], a: 0 },
+      },
+      {
+        text: 'Blood vessels are the tubes that carry blood around the body.',
+        quiz: { q: 'What are blood vessels?', options: ['Tubes that carry blood around the body', 'Tubes that carry air', 'Muscles in the arm', 'Bones in the leg'], a: 0 },
+      },
+      {
+        text: 'Blood delivers oxygen and nutrients to all parts of the body.',
+        quiz: { q: 'What does blood deliver to all parts of the body?', options: ['Oxygen and nutrients', 'Sunlight and water', 'Sound and light', 'Only water'], a: 0 },
+      },
+      {
+        text: 'Blood also transports carbon dioxide to the lungs so it can be removed from the body.',
+        quiz: { q: 'What does blood transport to the lungs to be removed?', options: ['Carbon dioxide', 'Oxygen', 'Nutrients', 'Digested food'], a: 0 },
+      },
+      {
+        text: 'Veins are blood vessels that return blood low in oxygen back to the heart.',
+        quiz: { q: 'What do veins do?', options: ['Return blood low in oxygen to the heart', 'Carry food to the stomach', 'Make new blood', 'Pump air into the lungs'], a: 0 },
+      },
+      {
+        text: 'A model is a representation that helps us understand something — like using a sieve to model part of the digestive system.',
+        quiz: { q: 'What is a model in science?', options: ['A representation that helps us understand something', 'A fashion display', 'A small toy', 'A type of graph'], a: 0 },
+      },
+    ],
+  },
 ];

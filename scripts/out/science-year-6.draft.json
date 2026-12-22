@@ -1,0 +1,664 @@
+{
+  "subject": "science",
+  "year": "year-6",
+  "importedAt": "2026-12-22T15:14:12.033Z",
+  "licence": "OGL-3.0 (Oak National Academy)",
+  "units": [
+    {
+      "unitSlug": "why-we-group-and-classify-living-things",
+      "unitTitle": "Why we group and classify living things",
+      "lessons": [
+        {
+          "lessonSlug": "microorganisms-that-help-us-non-statutory",
+          "lessonTitle": "Microorganisms that help us (non-statutory)",
+          "items": [
+            {
+              "q": "Micro-organisms living in soil break down organic matter such as dead plants and animals. What are these types of micro-organisms called?",
+              "options": [
+                "bacteria",
+                "recyclers",
+                "composers",
+                "decomposers"
+              ],
+              "a": 3,
+              "lesson": "microorganisms-that-help-us-non-statutory"
+            },
+            {
+              "q": "Where can bacteria be found?",
+              "options": [
+                "only in air or water",
+                "only inside or on living things",
+                "almost everywhere",
+                "never inside or on living things"
+              ],
+              "a": 2,
+              "lesson": "microorganisms-that-help-us-non-statutory"
+            },
+            {
+              "q": "Which statement about micro-organisms is correct?",
+              "options": [
+                "All micro-organisms are helpful.",
+                "Some micro-organisms are helpful and some are harmful.",
+                "All micro-organisms are harmful."
+              ],
+              "a": 1,
+              "lesson": "microorganisms-that-help-us-non-statutory"
+            },
+            {
+              "q": "Penicillin was one of the greatest scientific achievements of the ...",
+              "options": [
+                "1800s.",
+                "1700s.",
+                "2000s.",
+                "1900s."
+              ],
+              "a": 3,
+              "lesson": "microorganisms-that-help-us-non-statutory"
+            },
+            {
+              "q": "Who first discovered penicillin in 1928?",
+              "options": [
+                "Dr Edward Jenner",
+                "Dr Ernst Chain",
+                "Dr Alexander Fleming",
+                "Dr Howard Florey"
+              ],
+              "a": 2,
+              "lesson": "microorganisms-that-help-us-non-statutory"
+            },
+            {
+              "q": "From which type of micro-organism do we get penicillin?",
+              "options": [
+                "fungi",
+                "bacteria",
+                "viruses"
+              ],
+              "a": 0,
+              "lesson": "microorganisms-that-help-us-non-statutory"
+            },
+            {
+              "q": "Which of these could be treated with antibiotics?",
+              "options": [
+                "a headache caused by lack of sleep",
+                "athletes foot caused by a fungus",
+                "measles caused by a virus",
+                "strep throat caused by bacteria"
+              ],
+              "a": 3,
+              "lesson": "microorganisms-that-help-us-non-statutory"
+            }
+          ]
+        },
+        {
+          "lessonSlug": "micro-organisms-living-on-food-review-non-statutory",
+          "lessonTitle": "Micro-organisms living on food: review (non-statutory)",
+          "items": [
+            {
+              "q": "What is a conclusion?",
+              "options": [
+                "an idea about what might happen during an investigation",
+                "a set of results gathered during an investigation",
+                "a list of steps to carry out an investigation",
+                "an explanation of the results from an investigation"
+              ],
+              "a": 3,
+              "lesson": "micro-organisms-living-on-food-review-non-statutory"
+            },
+            {
+              "q": "What do fungi, insects and arachnids all have in common?",
+              "options": [
+                "they are all animals",
+                "they are all invertebrates",
+                "they are all microscopic",
+                "they are all living things"
+              ],
+              "a": 3,
+              "lesson": "micro-organisms-living-on-food-review-non-statutory"
+            },
+            {
+              "q": "Which of these sentences about mould is not correct?",
+              "options": [
+                "Mould is a type of plant.",
+                "Mould grows on organic matter.",
+                "Mould is a living thing.",
+                "Mould can reproduce using spores."
+              ],
+              "a": 0,
+              "lesson": "micro-organisms-living-on-food-review-non-statutory"
+            },
+            {
+              "q": "What unit of measurement would we use to describe the area of something?",
+              "options": [
+                "grams (g)",
+                "millilitres (ml)",
+                "centimetres squared (cm²)",
+                "kilometres (km)"
+              ],
+              "a": 2,
+              "lesson": "micro-organisms-living-on-food-review-non-statutory"
+            },
+            {
+              "q": "Why might scientists use a bar or line graph to show their results?",
+              "options": [
+                "to make it easier to analyse and draw conclusions from their data",
+                "to make their data more confusing",
+                "to practise their maths skills",
+                "to make their data look more attractive to other people"
+              ],
+              "a": 0,
+              "lesson": "micro-organisms-living-on-food-review-non-statutory"
+            },
+            {
+              "q": "Which of these safety precautions should we take when carrying out observations of mouldy food in sealed bags?",
+              "options": [
+                "Never open the bags containing food.",
+                "Only open the bags of food to make observations.",
+                "Only open the bags of food when we are ready to throw them away.",
+                "Only open the bags of food if we are wearing gloves and goggles."
+              ],
+              "a": 0,
+              "lesson": "micro-organisms-living-on-food-review-non-statutory"
+            },
+            {
+              "q": "What are preservatives?",
+              "options": [
+                "substances that can be found inside fungi",
+                "substances that make it harder for mould to grow",
+                "substances that encourage mould growth",
+                "substances that kill micro-organisms"
+              ],
+              "a": 1,
+              "lesson": "micro-organisms-living-on-food-review-non-statutory"
+            },
+            {
+              "q": "Jun is investigating mould growth by leaving sealed bags of bread in different places. In which of these places would the mould grow the slowest?",
+              "options": [
+                "outside in frosty weather",
+                "on the teacher’s desk",
+                "on a shelf above a radiator",
+                "in a sunny spot on a windowsill"
+              ],
+              "a": 0,
+              "lesson": "micro-organisms-living-on-food-review-non-statutory"
+            }
+          ]
+        },
+        {
+          "lessonSlug": "how-and-why-we-group-plants",
+          "lessonTitle": "How and why we group plants",
+          "items": [
+            {
+              "q": "In which part of the plant are seeds made?",
+              "options": [
+                "flower",
+                "stem",
+                "leaves",
+                "roots"
+              ],
+              "a": 0,
+              "lesson": "how-and-why-we-group-plants"
+            },
+            {
+              "q": "What do scientists use to classify living things into groups?",
+              "options": [
+                "their names",
+                "their observable characteristics",
+                "the date they were discovered"
+              ],
+              "a": 1,
+              "lesson": "how-and-why-we-group-plants"
+            },
+            {
+              "q": "Which of these is not an observable characteristic of this plant?",
+              "options": [
+                "the shape of the leaves",
+                "the name of the plant",
+                "the colour of the flowers",
+                "the number of petals on the flowers"
+              ],
+              "a": 1,
+              "lesson": "how-and-why-we-group-plants"
+            },
+            {
+              "q": "Scientists group and classify plants to make it easier to _____ them.",
+              "options": [
+                "identify",
+                "investigate",
+                "count",
+                "observe"
+              ],
+              "a": 0,
+              "lesson": "how-and-why-we-group-plants"
+            },
+            {
+              "q": "Which of these are not groups we can classify plants into?",
+              "options": [
+                "reproduces with seeds or with spores",
+                "vertebrate or invertebrate",
+                "flowering or non-flowering"
+              ],
+              "a": 1,
+              "lesson": "how-and-why-we-group-plants"
+            }
+          ]
+        },
+        {
+          "lessonSlug": "comparing-characteristics-of-living-things",
+          "lessonTitle": "Comparing characteristics of living things",
+          "items": [
+            {
+              "q": "Why might Laura be the odd one out of these three children?",
+              "options": [
+                "she is a girl",
+                "she has black hair",
+                "she has long hair"
+              ],
+              "a": 2,
+              "lesson": "comparing-characteristics-of-living-things"
+            },
+            {
+              "q": "How do we observe something?",
+              "options": [
+                "we say where we think it came from",
+                "we sort it into a group with other similar things",
+                "we look at it closely, sometimes using more than one of our senses"
+              ],
+              "a": 2,
+              "lesson": "comparing-characteristics-of-living-things"
+            },
+            {
+              "q": "Anything can be compared to another thing. What do we do when we compare things to each other?",
+              "options": [
+                "we try to make them the same",
+                "we look at the similarities and differences",
+                "we move them from one place to another",
+                "we find out what their names are"
+              ],
+              "a": 1,
+              "lesson": "comparing-characteristics-of-living-things"
+            },
+            {
+              "q": "Jun compares these two animals. Which of these is a difference between them?",
+              "options": [
+                "their body covering",
+                "the shape of their ears",
+                "their colour",
+                "the number of legs they have"
+              ],
+              "a": 2,
+              "lesson": "comparing-characteristics-of-living-things"
+            },
+            {
+              "q": "Laura compares these two animals. Which of these is a similarity between them?",
+              "options": [
+                "their body covering",
+                "the number of legs they have",
+                "their size",
+                "their colour"
+              ],
+              "a": 1,
+              "lesson": "comparing-characteristics-of-living-things"
+            },
+            {
+              "q": "Why might scientists compare living things to each other?",
+              "options": [
+                "to help them identify a living thing",
+                "to help them measure a living thing",
+                "to help the living things to survive"
+              ],
+              "a": 0,
+              "lesson": "comparing-characteristics-of-living-things"
+            }
+          ]
+        },
+        {
+          "lessonSlug": "carl-linnaeus-and-classification",
+          "lessonTitle": "Carl Linnaeus and classification",
+          "items": [
+            {
+              "q": "What do we do when we classify things?",
+              "options": [
+                "move them from one habitat to another",
+                "put them into enclosures in zoos",
+                "provide them with a food source",
+                "sort them into groups"
+              ],
+              "a": 3,
+              "lesson": "carl-linnaeus-and-classification"
+            },
+            {
+              "q": "What is an organism?",
+              "options": [
+                "a body part within a living thing",
+                "a non-living thing",
+                "a group of living things",
+                "a living thing"
+              ],
+              "a": 3,
+              "lesson": "carl-linnaeus-and-classification"
+            },
+            {
+              "q": "What do these living things all have in common?",
+              "options": [
+                "they are all mammals",
+                "they are all herbivores",
+                "they all lay eggs",
+                "they are all vertebrates"
+              ],
+              "a": 3,
+              "lesson": "carl-linnaeus-and-classification"
+            },
+            {
+              "q": "Why didn’t scientists working centuries ago, like Aristotle, identify micro-organisms as living things?",
+              "options": [
+                "they didn’t think they had the characteristics of living things",
+                "they didn’t know they existed because there was no way to see them",
+                "they didn’t understand what a living thing was and what it did"
+              ],
+              "a": 1,
+              "lesson": "carl-linnaeus-and-classification"
+            },
+            {
+              "q": "What is Swedish scientist Carl Linnaeus famous for?",
+              "options": [
+                "discovering micro-organisms",
+                "inventing classification",
+                "developing systems for classifying and naming organisms",
+                "developing systems for looking after living things"
+              ],
+              "a": 2,
+              "lesson": "carl-linnaeus-and-classification"
+            },
+            {
+              "q": "Carl Linnaeus created the binomial system for living things that we still use today. What is the binomial system used for?",
+              "options": [
+                "discovering organisms",
+                "finding organisms",
+                "naming organisms",
+                "growing organisms"
+              ],
+              "a": 2,
+              "lesson": "carl-linnaeus-and-classification"
+            },
+            {
+              "q": "Which of these names for this organism uses the binomial system?",
+              "options": [
+                "daddy long legs",
+                "crane fly",
+                "Tipula lunata",
+                "Alis volatilia multa longa crura"
+              ],
+              "a": 2,
+              "lesson": "carl-linnaeus-and-classification"
+            }
+          ]
+        },
+        {
+          "lessonSlug": "the-5-rs-non-statutory-climate-change-and-sustainability",
+          "lessonTitle": "The 5 Rs (non-statutory Climate Change & Sustainability)",
+          "items": [
+            {
+              "q": "Humans create lots of waste everyday at home and school or work. What is waste?",
+              "options": [
+                "rubbish",
+                "dirt",
+                "a type of micro-organism",
+                "a body part around our middle"
+              ],
+              "a": 0,
+              "lesson": "the-5-rs-non-statutory-climate-change-and-sustainability"
+            },
+            {
+              "q": "What is moisture?",
+              "options": [
+                "wetness",
+                "dryness",
+                "thickness",
+                "creaminess"
+              ],
+              "a": 0,
+              "lesson": "the-5-rs-non-statutory-climate-change-and-sustainability"
+            },
+            {
+              "q": "What are nutrients?",
+              "options": [
+                "substances that living things use to grow and stay healthy",
+                "foods containing lots of vitamins and minerals",
+                "micro-organisms that keep living things healthy",
+                "energy drinks"
+              ],
+              "a": 0,
+              "lesson": "the-5-rs-non-statutory-climate-change-and-sustainability"
+            },
+            {
+              "q": "When we leave certain types of food waste and other materials to decompose over time, what is made?",
+              "options": [
+                "mud",
+                "dirt",
+                "compost",
+                "soil"
+              ],
+              "a": 2,
+              "lesson": "the-5-rs-non-statutory-climate-change-and-sustainability"
+            },
+            {
+              "q": "Which of these things does composting not need?",
+              "options": [
+                "air",
+                "moisture",
+                "the right mix and types of waste",
+                "light from the Sun"
+              ],
+              "a": 3,
+              "lesson": "the-5-rs-non-statutory-climate-change-and-sustainability"
+            },
+            {
+              "q": "What do we call the micro-organisms and small animals that break down the waste in a compost heap?",
+              "options": [
+                "producers",
+                "decomposers",
+                "pollinators",
+                "decayers"
+              ],
+              "a": 1,
+              "lesson": "the-5-rs-non-statutory-climate-change-and-sustainability"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "unitSlug": "the-human-circulatory-system",
+      "unitTitle": "The human circulatory system",
+      "lessons": [
+        {
+          "lessonSlug": "how-nutrients-and-water-are-transported-within-humans",
+          "lessonTitle": "How nutrients and water are transported within humans",
+          "items": [
+            {
+              "q": "The tubes carrying blood around the body are called blood ...",
+              "options": [
+                "caps.",
+                "valves.",
+                "vessels.",
+                "holes."
+              ],
+              "a": 2,
+              "lesson": "how-nutrients-and-water-are-transported-within-humans"
+            },
+            {
+              "q": "Veins are blood vessels that return blood low in _____ back to the heart.",
+              "options": [
+                "muscle",
+                "plasma",
+                "carbon dioxide",
+                "oxygen"
+              ],
+              "a": 3,
+              "lesson": "how-nutrients-and-water-are-transported-within-humans"
+            },
+            {
+              "q": "Alex used a sieve to represent part of the digestive system. Alex has made a ...",
+              "options": [
+                "chart.",
+                "diagram.",
+                "model.",
+                "table."
+              ],
+              "a": 2,
+              "lesson": "how-nutrients-and-water-are-transported-within-humans"
+            }
+          ]
+        },
+        {
+          "lessonSlug": "circulatory-system-do-and-review",
+          "lessonTitle": "Circulatory system: do and review",
+          "items": [
+            {
+              "q": "What type of plan gives you an opportunity to find ways of improving your work?",
+              "options": [
+                "conclusion",
+                "final",
+                "report",
+                "draft"
+              ],
+              "a": 3,
+              "lesson": "circulatory-system-do-and-review"
+            },
+            {
+              "q": "What system in the human body consists of the heart, blood vessels and blood working together?",
+              "options": [
+                "digestive system",
+                "skeletal system",
+                "circulatory system"
+              ],
+              "a": 2,
+              "lesson": "circulatory-system-do-and-review"
+            },
+            {
+              "q": "Which of these does blood deliver to all parts of the body?",
+              "options": [
+                "carbon dioxide and stomach acid",
+                "oxygen and nutrients",
+                "air and food"
+              ],
+              "a": 1,
+              "lesson": "circulatory-system-do-and-review"
+            },
+            {
+              "q": "Which of these does blood transport to the lungs to be removed from the body?",
+              "options": [
+                "nutrients",
+                "carbon dioxide",
+                "oxygen"
+              ],
+              "a": 1,
+              "lesson": "circulatory-system-do-and-review"
+            },
+            {
+              "q": "How should scientific information be presented?",
+              "options": [
+                "in an amusing and entertaining way",
+                "in a serious and complicated way",
+                "in an informative and interesting way"
+              ],
+              "a": 2,
+              "lesson": "circulatory-system-do-and-review"
+            },
+            {
+              "q": "Which statement do you agree with?",
+              "options": [
+                "Scientific information should always be presented as a report.",
+                "Scientific information should always be presented as graphs, tables and charts.",
+                "Scientific information could be presented in different ways."
+              ],
+              "a": 2,
+              "lesson": "circulatory-system-do-and-review"
+            },
+            {
+              "q": "Presenting information by talking about it is called a _____ presentation.",
+              "options": [
+                "verbal",
+                "pictorial",
+                "silent"
+              ],
+              "a": 0,
+              "lesson": "circulatory-system-do-and-review"
+            },
+            {
+              "q": "A pictorial presentation is when information is shared using ...",
+              "options": [
+                "sentences and paragraphs.",
+                "pictures and photographs.",
+                "speaking and listening."
+              ],
+              "a": 1,
+              "lesson": "circulatory-system-do-and-review"
+            }
+          ]
+        },
+        {
+          "lessonSlug": "the-use-of-animal-hearts-in-humans-non-statutory",
+          "lessonTitle": "The use of animal hearts in humans (non-statutory)",
+          "items": [
+            {
+              "q": "The heart of a human is the about the same size as their..",
+              "options": [
+                "lung",
+                "leg",
+                "clenched fist",
+                "head"
+              ],
+              "a": 2,
+              "lesson": "the-use-of-animal-hearts-in-humans-non-statutory"
+            },
+            {
+              "q": "The name of the system which pumps blood around the body is called...",
+              "options": [
+                "the digestive system",
+                "the circulatory system",
+                "the skeletal system",
+                "the nervous system"
+              ],
+              "a": 1,
+              "lesson": "the-use-of-animal-hearts-in-humans-non-statutory"
+            },
+            {
+              "q": "It is important to live a healthy __________ to help your heart to perform its many functions.",
+              "options": [
+                "heart",
+                "lifestyle",
+                "exercise",
+                "diet"
+              ],
+              "a": 1,
+              "lesson": "the-use-of-animal-hearts-in-humans-non-statutory"
+            },
+            {
+              "q": "Some people may develop problems with the heart, such as heart __________, later in life.",
+              "options": [
+                "surgery",
+                "disease",
+                "functions",
+                "transplant"
+              ],
+              "a": 1,
+              "lesson": "the-use-of-animal-hearts-in-humans-non-statutory"
+            },
+            {
+              "q": "Which of the following is an argument for transplanting animal hearts into humans?",
+              "options": [
+                "animals have no choice in organs being used",
+                "animal hearts are exactly the same as human hearts",
+                "animal transplants are not always successful",
+                "animal hearts are more readily available for transplants than human hearts"
+              ],
+              "a": 3,
+              "lesson": "the-use-of-animal-hearts-in-humans-non-statutory"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
