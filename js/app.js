@@ -263,17 +263,40 @@ function viewPlacementIntro() {
   el('pl').onclick = () => runMission(startPlacement(state), { placement: true });
 }
 
+// Combined daily session: maths-led 10 minutes with spelling and science
+// woven in (anti-overwhelm: one short mixed plan rather than separate slogs).
+// Each item carries its own subject so grading routes correctly.
+function buildMixedSession(state) {
+  const maths = buildDailySession(state).slice(0, 5).map((p) => ({ ...p, subject: 'maths' }));
+  const spell = buildSpellingSession(state).slice(0, 2).map((p) => ({ ...p, subject: 'spelling' }));
+  const sci = [];
+  PACKS.forEach((p, i) => {
+    if (p.grp !== 'science') return;
+    for (const f of funRotate(p.facts, funSeen(i), 1)) {
+      sci.push({ subject: 'science', item: { kind: 'mcq', conceptId: `sci:${p.id}`, rung: 1, stem: f.quiz.q, options: f.quiz.options, answer: f.quiz.options[f.quiz.a], hint: 'Think about what you know!', explain: `Remember: ${f.text}` } });
+    }
+    funBumpSeen(i, 1); // rotate science facts for next time
+  });
+  const pools = { maths, spelling: spell, science: sci.slice(0, 2) };
+  const order = ['maths', 'spelling', 'maths', 'science', 'maths', 'spelling', 'maths', 'science', 'maths'];
+  const plan = [];
+  for (const s of order) { if (pools[s] && pools[s].length) plan.push(pools[s].shift()); }
+  return plan;
+}
+
 // ---------- home ----------
 function viewHome() {
   const today = new Date().toISOString().slice(0, 10);
-  const mathsCount = sessionsToday(state, 'maths');
-  const doneToday = mathsCount > 0;
-  const spellDone = sessionsToday(state, 'spelling') > 0;
-  const bonusLeft = state.settings.bonus && mathsCount >= 1 && mathsCount < 3;
   const funDoneToday = state.funPacks && state.funPacks.lastDay === today;
-  const scienceDoneToday = state.sciencePacks && state.sciencePacks.lastDay === today;
   const hasScience = PACKS.some((p) => p.grp === 'science');
   const placing = !state.placement.done;
+  // daily slots: the mix is the default; individual subjects stay available
+  // until their slot is used (the mix consumes the slots it includes).
+  const anyDone = sessionsToday(state) > 0;
+  const mathsDone = sessionsToday(state, 'maths') > 0;
+  const spellDone = sessionsToday(state, 'spelling') > 0;
+  const sciDone = sessionsToday(state, 'science') > 0 || (state.sciencePacks && state.sciencePacks.lastDay === today);
+  const allDone = mathsDone && spellDone && (!hasScience || sciDone) && funDoneToday;
   render(`
     <div class="view" style="justify-content:center;text-align:center;gap:12px">
       <div class="chips">
@@ -283,12 +306,13 @@ function viewHome() {
       <h1>Hey ${esc(state.child.name)} 👋</h1>
       ${placing
         ? `<button class="big" id="chk" style="width:100%">🧭 Quick level check — 3 questions</button>`
-        : !doneToday
-          ? `<button class="big" id="strt" style="width:100%">➗ 10 mins Maths</button>`
-          : `<div class="card"><div class="stars">⭐️⭐️⭐️</div><p>Today's maths is done — brilliant!</p></div>
-             ${bonusLeft ? `<button class="big" id="bonus" style="width:100%;background:#16a34a;box-shadow:0 3px 0 #15803d">➕ Bonus round</button>` : ''}`}
+        : allDone
+          ? `<div class="card"><div class="stars">⭐️⭐️⭐️</div><p>All done for today — brilliant!</p></div>`
+          : ''}
+      ${!placing && !anyDone ? `<button class="big" id="mix" style="width:100%">🎲 Today's 10-min mix</button>` : ''}
+      ${!placing && !mathsDone ? `<button class="big" id="strt" style="width:100%">➗ 10 mins Maths</button>` : ''}
       ${!placing && !spellDone ? `<button class="big" id="spell" style="width:100%">✏️ Spelling</button>` : ''}
-      ${!placing && hasScience && !scienceDoneToday ? `<button class="big" id="sci" style="width:100%">🔬 Science</button>` : ''}
+      ${!placing && hasScience && !sciDone ? `<button class="big" id="sci" style="width:100%">🔬 Science</button>` : ''}
       ${!funDoneToday ? `<button class="big" id="fun" style="width:100%">🎯 ${PACKS[0].emoji} Learn something fun</button>` : ''}
       <button class="ghost" id="prog" style="max-width:260px;margin:0 auto;font-size:1rem">🌟 My progress</button>
       <button class="ghost" id="par" style="max-width:260px;margin:0 auto;font-size:1rem">Parent area</button>
@@ -298,7 +322,7 @@ function viewHome() {
     runMission(placementDayItems(state), { placement: true });
   };
   if (el('strt')) el('strt').onclick = () => runMission(buildDailySession(state), { placement: false });
-  if (el('bonus')) el('bonus').onclick = () => runMission(buildDailySession(state), { placement: false });
+  if (el('mix')) el('mix').onclick = () => runMission(buildMixedSession(state), { placement: false, subject: 'mixed' });
   if (el('spell')) el('spell').onclick = () => runMission(buildSpellingSession(state), { placement: false, subject: 'spelling' });
   if (el('sci')) el('sci').onclick = viewSciencePicker;
   if (el('fun')) el('fun').onclick = () => viewFunPack(0);
@@ -468,6 +492,7 @@ function runMission(plan, opts = {}) {
   const t0 = Date.now();
   const LIMIT = 10 * 60 * 1000;
   let i = 0, results = [], correctCount = 0;
+  const mixResults = { maths: [], spelling: [], science: [] };
   let pokeTimer = null;
 
   function over() {
@@ -481,6 +506,14 @@ function runMission(plan, opts = {}) {
         saveState(state);
         viewPlacementDone();
       }
+    } else if (opts.subject === 'mixed') {
+      const fin = finishSession(state, results, 'mixed');
+      // mark included subjects as done today (session records only — coins awarded once above)
+      for (const s of ['maths', 'spelling', 'science']) {
+        if (mixResults[s].length) state.sessions.push({ t: Date.now(), correct: mixResults[s].filter(Boolean).length, total: mixResults[s].length, subject: s });
+      }
+      saveState(state);
+      viewDone(fin, spent);
     } else {
       const fin = finishSession(state, results, opts.subject || 'maths');
       saveState(state);
@@ -559,6 +592,7 @@ function runMission(plan, opts = {}) {
         <div class="card">
           <div class="qnum">${opts.placement
             ? '🧭 Explorer'
+            : opts.subject === 'mixed' ? (p.subject === 'spelling' ? '✏️ Spelling' : p.subject === 'science' ? '🔬 Science' : '➗ Maths')
             : opts.subject === 'spelling' ? '✏️ Spelling'
             : mode === 'review' ? '🔁 Quick review'
             : mode === 'stretch' ? '🚀 Challenge'
@@ -758,12 +792,18 @@ function runMission(plan, opts = {}) {
     if (el('spk')) el('spk').disabled = true;
     if (el('skip')) el('skip').disabled = true;
 
-    if (opts.subject === 'spelling') {
-      results.push(ok); if (ok) correctCount++;
+    const subj = opts.subject === 'mixed' ? (p.subject || 'maths') : opts.subject;
+    if (opts.subject === 'mixed') { results.push(ok); mixResults[subj].push(ok); if (ok) correctCount++; }
+    if (subj === 'spelling') {
+      if (opts.subject !== 'mixed') { results.push(ok); if (ok) correctCount++; }
       recordSpellingResult(state, p, ok);
+    } else if (subj === 'science') {
+      // science items in the mix: nothing to record beyond the session result
     } else if (opts.placement) {
       // one probe per strand per day — level check spread over the first days
       if (p.mode === 'probe') probeOutcome(state, p.strand, ok);
+    } else if (opts.subject === 'mixed') {
+      updateAttempt(state, it, ok); // mixed maths: results already recorded above
     } else {
       results.push(ok); updateAttempt(state, it, ok); if (ok) correctCount++;
     }
@@ -855,7 +895,7 @@ function viewParent() {
       <h3 style="margin:8px 0 4px">Recent sessions</h3>
       <table class="pw">${s.sessions.slice(-7).reverse().map((x) => `<tr><td>${new Date(x.t).toLocaleDateString('en-GB', { weekday: 'short', day: 'numeric', month: 'short' })}</td><td>${x.correct}/${x.total}</td><td>${Math.round(100 * x.correct / x.total)}%</td></tr>`).join('') || '<tr><td class="muted">none yet</td></tr>'}</table>
       <p class="muted" style="font-size:.85rem">Prototype note: this summary, plus coins and streaks, is the stub of the milestone-ledger rewards layer. The maths engine (what's mastered, what's due, what's next) is deliberate and fully local — no AI runs during practice.</p>
-      <p class="muted" style="font-size:.8rem;margin-top:-6px">Version: <b>v0.6.0</b> (if this doesn't say v0.6.0, fully close and reopen the app twice)</p>
+      <p class="muted" style="font-size:.8rem;margin-top:-6px">Version: <b>v0.6.1</b> (if this doesn't say v0.6.1, fully close and reopen the app twice)</p>
       <div class="row"><button id="exp" class="ghost">Export data (JSON)</button><button id="voicetest" class="ghost">🔊 Voice check</button><button id="introbtn" class="ghost">🎩 Replay intro</button><button id="bn" class="ghost">${state.settings.bonus ? 'Bonus: ON' : 'Bonus: OFF'}</button><button id="rst" class="ghost" style="color:#b91c1c">Reset</button></div>
       <button id="bk2" style="margin-top:14px">⬅️ Back</button>
     </div>`);
