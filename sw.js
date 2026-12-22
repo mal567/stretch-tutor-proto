@@ -1,8 +1,8 @@
 // Service worker — cache the shell so the app works fully offline.
-const VERSION = 'stretch-v0.3.3';
+const VERSION = 'stretch-v0.4.0';
 const SHELL = [
   './', './index.html', './styles.css', './manifest.webmanifest',
-  './js/app.js', './js/graph.js', './js/gen.js', './js/engine.js', './js/db.js', './js/packs.js',
+  './js/app.js', './js/graph.js', './js/gen.js', './js/engine.js', './js/db.js', './js/packs.js', './js/spelling.js',
   './icons/icon-192.png', './icons/icon-512.png',
 ];
 

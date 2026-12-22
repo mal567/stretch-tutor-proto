@@ -7,6 +7,7 @@ import {
 } from './engine.js';
 import { loadState, saveState, clearAll } from './db.js';
 import { PACKS } from './packs.js';
+import { buildSpellingSession, recordSpellingResult } from './spelling.js';
 
 const $app = document.getElementById('app');
 let state = null;
@@ -265,9 +266,10 @@ function viewPlacementIntro() {
 // ---------- home ----------
 function viewHome() {
   const today = new Date().toISOString().slice(0, 10);
-  const todayCount = sessionsToday(state);
-  const doneToday = todayCount > 0;
-  const bonusLeft = state.settings.bonus && todayCount >= 1 && todayCount < 3;
+  const mathsCount = sessionsToday(state, 'maths');
+  const doneToday = mathsCount > 0;
+  const spellDone = sessionsToday(state, 'spelling') > 0;
+  const bonusLeft = state.settings.bonus && mathsCount >= 1 && mathsCount < 3;
   const funDoneToday = state.funPacks && state.funPacks.lastDay === today;
   const placing = !state.placement.done;
   render(`
@@ -281,9 +283,10 @@ function viewHome() {
         ? `<button class="big" id="chk" style="width:100%">🧭 Quick level check — 3 questions</button>`
         : !doneToday
           ? `<button class="big" id="strt" style="width:100%">➗ 10 mins Maths</button>`
-          : `<div class="card"><div class="stars">⭐️⭐️⭐️</div><p>Today's mission is done — brilliant!</p></div>
+          : `<div class="card"><div class="stars">⭐️⭐️⭐️</div><p>Today's maths is done — brilliant!</p></div>
              ${bonusLeft ? `<button class="big" id="bonus" style="width:100%;background:#16a34a;box-shadow:0 3px 0 #15803d">➕ Bonus round</button>` : ''}`}
-      ${!funDoneToday ? `<button class="big" id="fun" style="width:100%;${placing ? '' : 'margin-top:8px'}">🎯 ${PACKS[0].emoji} Learn something fun</button>` : ''}
+      ${!placing && !spellDone ? `<button class="big" id="spell" style="width:100%">✏️ Spelling</button>` : ''}
+      ${!funDoneToday ? `<button class="big" id="fun" style="width:100%">🎯 ${PACKS[0].emoji} Learn something fun</button>` : ''}
       <button class="ghost" id="prog" style="max-width:260px;margin:0 auto;font-size:1rem">🌟 My progress</button>
       <button class="ghost" id="par" style="max-width:260px;margin:0 auto;font-size:1rem">Parent area</button>
     </div>`);
@@ -293,6 +296,7 @@ function viewHome() {
   };
   if (el('strt')) el('strt').onclick = () => runMission(buildDailySession(state), { placement: false });
   if (el('bonus')) el('bonus').onclick = () => runMission(buildDailySession(state), { placement: false });
+  if (el('spell')) el('spell').onclick = () => runMission(buildSpellingSession(state), { placement: false, subject: 'spelling' });
   if (el('fun')) el('fun').onclick = () => viewFunPack(0);
   el('prog').onclick = viewKidProgress;
   el('par').onclick = viewParentGate;
@@ -454,7 +458,7 @@ function runMission(plan, opts = {}) {
         viewPlacementDone();
       }
     } else {
-      const fin = finishSession(state, results);
+      const fin = finishSession(state, results, opts.subject || 'maths');
       saveState(state);
       viewDone(fin, spent);
     }
@@ -467,11 +471,12 @@ function runMission(plan, opts = {}) {
   let stage = 0, hintShown = 0, hintLevels = [];
   function armNudge() {
     clearTimeout(pokeTimer);
-    const t = opts.placement ? 30_000 : [20_000, 20_000, 25_000][Math.min(stage, 2)];
+    const simple = opts.placement || opts.subject === 'spelling';
+    const t = simple ? 30_000 : [20_000, 20_000, 25_000][Math.min(stage, 2)];
     pokeTimer = setTimeout(fireStage, t);
   }
   function fireStage() {
-    if (opts.placement) { const n = document.getElementById('nudge'); if (n) n.style.display = 'block'; return; }
+    if (opts.placement || opts.subject === 'spelling') { const n = document.getElementById('nudge'); if (n) n.style.display = 'block'; return; }
     if (stage === 0) {
       stage = 1;
       const b = document.getElementById('padBtn');
@@ -530,6 +535,7 @@ function runMission(plan, opts = {}) {
         <div class="card">
           <div class="qnum">${opts.placement
             ? '🧭 Explorer'
+            : opts.subject === 'spelling' ? '✏️ Spelling'
             : mode === 'review' ? '🔁 Quick review'
             : mode === 'stretch' ? '🚀 Challenge'
             : `🆕 New stuff${maybe(GARNISH, 0.2) ? `<br><span style="color:#6d28d9">${esc(maybe(GARNISH, 1))}</span>` : ''}`}</div>
@@ -538,8 +544,8 @@ function runMission(plan, opts = {}) {
             ✏️ Try writing the first bit down — like the first part of the sum — so you don't have to hold it in your head
           </div>
           <div class="row" style="gap:8px;margin-top:10px;flex-wrap:wrap">
-            <button class="ghost" id="spk" style="font-size:.95rem;padding:8px 14px">🔊 Read it</button>
-            <button class="ghost" id="padBtn" style="font-size:.95rem;padding:8px 14px">✏️ Working out</button>
+            <button class="ghost" id="spk" style="font-size:.95rem;padding:8px 14px">🔊 ${opts.subject === 'spelling' ? 'Hear the word' : 'Read it'}</button>
+            ${opts.subject === 'spelling' ? '' : '<button class="ghost" id="padBtn" style="font-size:.95rem;padding:8px 14px">✏️ Working out</button>'}
             <button class="ghost" id="hintBtn" style="font-size:.95rem;padding:8px 14px">💡 Help</button>
             ${opts.placement ? '<button class="ghost" id="skip" style="font-size:.95rem;padding:8px 14px">🤔 Not sure yet</button>' : ''}
           </div>
@@ -553,16 +559,18 @@ function runMission(plan, opts = {}) {
           <div id="nudge" style="display:none;margin-top:12px;background:#fef3c7;border-radius:14px;padding:10px 14px;font-size:1rem">
             ${opts.placement
               ? 'Take your time 🙂 — try ✏️ <b>working out</b> or 💡 <b>help</b> — or tap <b>Not sure yet</b> to move on!'
-              : 'Stuck? Try ✏️ or 💡 — or take your best guess, wrong answers help too! 🙂'}
+              : opts.subject === 'spelling'
+                ? 'Take your time 🙂 — tap 🔊 to hear the word again, or 💡 for a hint!'
+                : 'Stuck? Try ✏️ or 💡 — or take your best guess, wrong answers help too! 🙂'}
           </div>
           <div id="ansarea"></div>
         </div>
       </div>`);
-    el('spk').onclick = () => { armNudge(); speak(speakable(it.stem)); };
+    el('spk').onclick = () => { armNudge(); speak(speakable(it.speak || it.stem)); };
     if (el('skip')) el('skip').onclick = () => { armNudge(); grade(false, null, true); };
     wireScratchpad(it);
     wireHints();
-    if (it.kind === 'mcq') drawMCQ(it); else drawPad(it);
+    if (it.kind === 'mcq') drawMCQ(it); else if (it.kind === 'text') drawText(it); else drawPad(it);
     // Very first explore question: open the working-out space so the kid
     // discovers it exists and what it's for (ghost demo shows how to use it).
     if (opts.placement && i === 0) {
@@ -592,6 +600,7 @@ function runMission(plan, opts = {}) {
     let drawing = false;
     const zone = document.getElementById('padzone');
     const btn = document.getElementById('padBtn');
+    if (!btn) return; // no workspace on this item type (e.g. spelling)
     const cv = document.getElementById('pad');
     const clr = document.getElementById('padClr');
     btn.onclick = () => {
@@ -685,6 +694,27 @@ function runMission(plan, opts = {}) {
     upd();
   }
 
+  // free-text answer (spelling): hear the word, type it
+  function drawText(it) {
+    el('ansarea').innerHTML = `
+      <input id="txtin" type="text" autocomplete="off" autocapitalize="off" spellcheck="false"
+        style="width:100%;font-size:1.5rem;padding:12px;border-radius:12px;border:2px solid #c7d2fe;text-align:center;margin-top:6px"
+        placeholder="type here…">
+      <button class="good" id="txtok" style="width:100%;margin-top:10px">Check ✔️</button>
+      <div id="fb"></div>`;
+    const inp = el('txtin');
+    const submit = () => {
+      const v = inp.value.trim();
+      if (!v) return;
+      inp.disabled = true;
+      armNudge();
+      grade(v.toLowerCase() === String(it.answer).toLowerCase(), v);
+    };
+    el('txtok').onclick = submit;
+    inp.addEventListener('keydown', (e) => { if (e.key === 'Enter') submit(); });
+    setTimeout(() => { try { inp.focus(); } catch {} }, 60);
+  }
+
   function grade(ok, shown, skipped = false) {
     clearTimeout(pokeTimer); // question is settled — no more nudges
     const p = plan[i];
@@ -694,7 +724,10 @@ function runMission(plan, opts = {}) {
     if (el('spk')) el('spk').disabled = true;
     if (el('skip')) el('skip').disabled = true;
 
-    if (opts.placement) {
+    if (opts.subject === 'spelling') {
+      results.push(ok); if (ok) correctCount++;
+      recordSpellingResult(state, p, ok);
+    } else if (opts.placement) {
       // one probe per strand per day — level check spread over the first days
       if (p.mode === 'probe') probeOutcome(state, p.strand, ok);
     } else {
@@ -788,7 +821,7 @@ function viewParent() {
       <h3 style="margin:8px 0 4px">Recent sessions</h3>
       <table class="pw">${s.sessions.slice(-7).reverse().map((x) => `<tr><td>${new Date(x.t).toLocaleDateString('en-GB', { weekday: 'short', day: 'numeric', month: 'short' })}</td><td>${x.correct}/${x.total}</td><td>${Math.round(100 * x.correct / x.total)}%</td></tr>`).join('') || '<tr><td class="muted">none yet</td></tr>'}</table>
       <p class="muted" style="font-size:.85rem">Prototype note: this summary, plus coins and streaks, is the stub of the milestone-ledger rewards layer. The maths engine (what's mastered, what's due, what's next) is deliberate and fully local — no AI runs during practice.</p>
-      <p class="muted" style="font-size:.8rem;margin-top:-6px">Version: <b>v0.3.3</b> (if this doesn't say v0.3.3, fully close and reopen the app twice)</p>
+      <p class="muted" style="font-size:.8rem;margin-top:-6px">Version: <b>v0.4.0</b> (if this doesn't say v0.4.0, fully close and reopen the app twice)</p>
       <div class="row"><button id="exp" class="ghost">Export data (JSON)</button><button id="voicetest" class="ghost">🔊 Voice check</button><button id="introbtn" class="ghost">🎩 Replay intro</button><button id="bn" class="ghost">${state.settings.bonus ? 'Bonus: ON' : 'Bonus: OFF'}</button><button id="rst" class="ghost" style="color:#b91c1c">Reset</button></div>
       <button id="bk2" style="margin-top:14px">⬅️ Back</button>
     </div>`);

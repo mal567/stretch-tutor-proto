@@ -220,13 +220,13 @@ function nextInStrand(state, strandId, conceptId) {
 }
 
 // ---------------- session finish ----------------
-export function finishSession(state, results) {
+export function finishSession(state, results, subject = 'maths') {
   const correct = results.filter(Boolean).length;
   const total = results.length;
   const pct = total ? correct / total : 0;
   let coins = correct; // 1 per correct
   if (pct >= 0.8) coins += 3;
-  addCoins(state, coins, 'session', `${correct}/${total} today`);
+  addCoins(state, coins, 'session', `${subject} ${correct}/${total} today`);
 
   const today = dayStamp(Date.now());
   const yest = dayStamp(Date.now() - DAY);
@@ -234,15 +234,15 @@ export function finishSession(state, results) {
   else if (state.lastDay !== today) state.streakDays = 1;
   state.lastDay = today;
 
-  state.sessions.push({ t: Date.now(), correct, total });
+  state.sessions.push({ t: Date.now(), correct, total, subject });
   if (state.sessions.length > 90) state.sessions.splice(0, state.sessions.length - 90);
   return { coins, pct };
 }
 
 // ---------------- parent dashboard helpers ----------------
-export function sessionsToday(state) {
+export function sessionsToday(state, subject = null) {
   const today = dayStamp(Date.now());
-  return state.sessions.filter((s) => dayStamp(s.t) === today).length;
+  return state.sessions.filter((s) => dayStamp(s.t) === today && (!subject || (s.subject || 'maths') === subject)).length;
 }
 
 export function parentSummary(state) {
