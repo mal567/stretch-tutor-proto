@@ -8,7 +8,7 @@
 // two misses in a row drops a rung; rung 5 + streak = mastered.
 // Reviews: mastered/seen concepts come back on a widening ladder [1,3,7,14,30] days.
 
-import { GRAPH, ANCHORS, STRANDS } from './graph.js';
+import { GRAPH, ANCHORS, STRANDS, anchorsFor } from './graph.js';
 import { makeItem } from './gen.js';
 
 const DAY = 86_400_000;
@@ -25,8 +25,9 @@ export function defaultState(name, year) {
     coins: 0, streakDays: 0, lastDay: null, sessions: [],
     settings: { bonus: true },  // allow extra missions beyond the daily one (max 3/day total)
   };
+  const A = anchorsFor(year);
   for (const s of STRANDS) {
-    const a = ANCHORS[s.id];
+    const a = A[s.id];
     state.strands[s.id] = { frontier: a.anchor };
     state.frontierRung[s.id] = 2;
   }
@@ -61,15 +62,16 @@ export function startPlacement(state) {
 
 export function placementDayItems(state) {
   const q = state.placement.queue || [];
+  const A = anchorsFor(state.child && state.child.year);
   return q.slice(0, 3).map((id) => ({
-    mode: 'probe', strand: id, item: makeItem(GRAPH.byId.get(ANCHORS[id].anchor), 2),
+    mode: 'probe', strand: id, item: makeItem(GRAPH.byId.get(A[id].anchor), 2),
   }));
 }
 
 // probe outcome: correct → start one concept up at its easiest rung;
 // wrong/skip → rebuild the anchor concept, gently, at rung 1.
 export function probeOutcome(state, strandId, probeCorrect) {
-  const a = ANCHORS[strandId];
+  const a = anchorsFor(state.child && state.child.year)[strandId];
   applyPlacementResult(state, strandId, probeCorrect ? a.up : a.anchor, 1);
   state.placement.queue = (state.placement.queue || []).filter((x) => x !== strandId);
 }

@@ -38,7 +38,7 @@ const H = {}; // handlers by kind; each returns { stem, answer(number|string), k
 export const HANDLERS = H;
 
 H.bonds = (p, r) => {
-  const max = r <= 1 ? 10 : r === 2 ? 20 : r === 3 ? 100 : 1000;
+  const max = p.max || (r <= 1 ? 10 : r === 2 ? 20 : r === 3 ? 100 : 1000);
   const b = rnd(1, max - 1); const a = rnd(1, max - b);
   const t = a + b;
   const missingB = r >= 2;
@@ -59,7 +59,7 @@ H.mental = (p, r) => {
 };
 
 H.placevalue = (p, r) => {
-  const places = ['ones', 'tens', 'hundreds', 'thousands'];
+  const places = ['ones', 'tens', 'hundreds', 'thousands', 'ten thousands', 'hundred thousands', 'millions'];
   const n = rnd(10 ** (p.digits - 1), 10 ** p.digits - 1);
   const s = fmt(n);
   const ri = rnd(0, p.digits - 1); // index from right: 0=ones,1=tens...
@@ -182,7 +182,7 @@ H.colsub = (p, r) => {
 };
 
 H.word = (p, r) => {
-  const name = pick(NAMES); const max = 10 ** (r <= 1 ? 2 : r === 2 ? 3 : 4) - 1;
+  const name = pick(NAMES); const max = 10 ** (p.digits || (r <= 1 ? 2 : r === 2 ? 3 : 4)) - 1;
   const have = rnd(20, max); const gave = rnd(10, Math.min(have - 2, 1500)); const bought = rnd(10, 1800);
   if (r <= 3) {
     const ans = have - gave + bought;
@@ -231,7 +231,7 @@ H.lm = (p, r) => {
 };
 
 H.div = (p, r) => {
-  const d = r <= 2 ? 2 : 3;
+  const d = p.digits || (r <= 2 ? 2 : 3);
   const divisor = pick(r === 1 ? [2] : r === 2 ? [3, 4, 5] : [6, 7, 8, 9]);
   let q = rnd(2, 10 ** (d - 1) + 20);
   const dividend = divisor * q;
@@ -255,7 +255,7 @@ H.pfa = (p, r) => {
 };
 
 H.fracof = (p, r) => {
-  if (p.unit) { const den = pick([2, 3, 4, 5, 10]); const whole = den * rnd(2, r <= 2 ? 4 : 9); const ans = whole / den;
+  if (p.unit) { const den = pick(p.denoms || [2, 3, 4, 5, 10]); const whole = den * rnd(2, r <= 2 ? 4 : 9); const ans = whole / den;
     return { stem: `What is 1/${den} of ${whole}?`, answer: ans, hint: `Share ${whole} into ${den} equal groups.`, explain: `${whole} ÷ ${den} = ${ans}.` }; }
   const num = pick(r <= 2 ? [1, 2, 3] : [3, 4, 5]); const den = pick([4, 5, 6, 8, 10].filter((x) => x > num));
   const k = rnd(2, r <= 2 ? 4 : 10); const whole = den * k; const ans = (whole / den) * num;
@@ -410,9 +410,150 @@ H.duration = (p, r) => {
     answer: d1 + add - 1, hint: 'Counting the first day, the end day is start + length − 1.', explain: `${d1} + ${add} − 1 = ${d1 + add - 1}.` };
 };
 
+// ---- Early years (Y1–Y2) ---------------------------------------------------
+H.onemore = (p, r) => {
+  const max = r <= 1 ? 10 : r === 2 ? 20 : 100;
+  const n = rnd(1, max - 1);
+  const more = Math.random() < 0.5;
+  const ans = more ? n + 1 : n - 1;
+  return { stem: `What is ${more ? 'one more' : 'one less'} than ${n}?`, answer: ans,
+    hint: more ? 'Count up one.' : 'Count back one.',
+    explain: `${more ? `${n} + 1` : `${n} − 1`} = ${ans}.` };
+};
+
+H.double = (p, r) => {
+  const max = r <= 1 ? 10 : r === 2 ? 20 : r === 3 ? 50 : 100;
+  const n = rnd(1, Math.floor(max / 2));
+  const dbl = Math.random() < 0.5;
+  const ans = dbl ? n * 2 : n;
+  return { stem: dbl ? `What is double ${n}?` : `What is half of ${n * 2}?`, answer: ans,
+    hint: dbl ? 'Double = add the number to itself.' : 'Half = share into 2 equal groups.',
+    explain: dbl ? `${n} + ${n} = ${ans}.` : `${n * 2} ÷ 2 = ${ans}.` };
+};
+
+H.steps = (p, r) => {
+  const step = r <= 1 ? 2 : r === 2 ? 5 : 10;
+  const start = step * rnd(1, 3);
+  const seq = [start, start + step, start + 2 * step, start + 3 * step];
+  const ans = start + 4 * step;
+  return { stem: `Continue the pattern: ${seq.join(', ')}, ?`, answer: ans,
+    hint: `Counting in ${step}s.`, explain: `Each number goes up by ${step}: next is ${ans}.` };
+};
+
+H.addsubSmall = (p, r) => {
+  const max = r <= 1 ? 10 : r === 2 ? 20 : 100;
+  const add = Math.random() < 0.5;
+  let a = rnd(1, max - 1), b = rnd(1, max - 1);
+  if (add) { if (a + b > max) b = max - a; } else if (a < b) [a, b] = [b, a];
+  const ans = add ? a + b : a - b;
+  return { stem: `${a} ${add ? '+' : '−'} ${b} = ?`, answer: ans,
+    hint: add ? 'Count on from the big number.' : 'Count back from the big number.',
+    explain: `${a} ${add ? '+' : '−'} ${b} = ${ans}.` };
+};
+
+H.oclock = (p, r) => {
+  const hr = rnd(1, 12);
+  const mins = r <= 1 ? 0 : r === 2 ? pick([0, 30]) : pick([0, 15, 30, 45]);
+  const label = (h, m) => m === 0 ? `${h} o'clock` : m === 30 ? `half past ${h}` : m === 15 ? `quarter past ${h}` : `quarter to ${(h % 12) + 1}`;
+  const ans = label(hr, mins);
+  const bigHand = mins === 0 ? '12' : mins === 30 ? '6' : mins === 15 ? '3' : '9';
+  const little = mins === 45 ? (hr % 12) + 1 : hr;
+  const stem = `The big hand points to ${bigHand} and the little hand points to ${mins === 45 ? `close to ${little}` : little}. What time is it?`;
+  const opts = [ans];
+  for (const c of [label(hr, (mins + 30) % 60), label((hr % 12) + 1, mins), label(hr === 1 ? 12 : hr - 1, mins), label(hr, mins === 0 ? 30 : 0)]) {
+    if (opts.length >= 4) break;
+    if (!opts.includes(c)) opts.push(c);
+  }
+  return { stem, kind: 'mcq', options: shuffle(opts), answer: ans,
+    hint: 'Big hand = minutes, little hand = hours.', explain: `Big hand on ${bigHand}, little hand near ${little} → ${ans}.` };
+};
+
+H.shapes = (p, r) => {
+  const S = [['triangle', 3], ['square', 4], ['rectangle', 4], ['pentagon', 5], ['hexagon', 6], ['circle', 0]];
+  if (r <= 2) {
+    const [name, sides] = pick(S.filter((s) => s[1] > 0));
+    const distract = shuffle(S.filter((s) => s[0] !== name && s[1] !== sides).map((s) => s[0])).slice(0, 3);
+    return { stem: `Which shape has ${sides} sides?`, kind: 'mcq', options: shuffle([name, ...distract]), answer: name,
+      hint: 'Count the straight edges.', explain: `A ${name} has ${sides} sides.` };
+  }
+  if (r === 3) {
+    const [name, sides] = pick(S.filter((s) => s[1] > 0));
+    const nums = shuffle([sides + 1, sides - 1, sides + 2, Math.max(0, sides - 2)].map(String).filter((x) => x !== String(sides)));
+    const opts = [String(sides)];
+    for (const x of nums) { if (opts.length >= 4) break; if (!opts.includes(x)) opts.push(x); }
+    return { stem: `How many sides does a ${name} have?`, kind: 'mcq', options: shuffle(opts), answer: String(sides),
+      hint: 'Count the edges.', explain: `A ${name} has ${sides} sides.` };
+  }
+  if (r === 4) {
+    const solid = pick(['cube', 'sphere', 'cylinder', 'cone', 'pyramid']);
+    const flat = shuffle(['square', 'circle', 'triangle', 'rectangle', 'pentagon']).slice(0, 3);
+    return { stem: 'Which of these is a 3D shape?', kind: 'mcq', options: shuffle([solid, ...flat]), answer: solid,
+      hint: '3D shapes are solid — you could hold them.', explain: `A ${solid} is 3D; the others are flat 2D shapes.` };
+  }
+  return { stem: 'Which 3D shape has 6 square faces?', kind: 'mcq', options: shuffle(['cube', 'cuboid', 'sphere', 'cylinder']), answer: 'cube',
+    hint: 'All 6 faces are squares.', explain: 'A cube has 6 square faces.' };
+};
+
+H.coins = (p, r) => {
+  const coins = [1, 2, 5, 10, 20, 50];
+  if (r <= 2) {
+    const v = pick(r === 1 ? [1, 2, 5, 10] : coins);
+    const distract = shuffle(coins.filter((c) => c !== v)).slice(0, 3);
+    return { stem: `Which coin is worth ${v}p?`, kind: 'mcq', options: shuffle([`${v}p`, ...distract.map((c) => `${c}p`)]), answer: `${v}p`,
+      hint: 'Coins have their value written on them.', explain: `The ${v}p coin is worth ${v} pence.` };
+  }
+  const v = pick(r === 3 ? [2, 5, 10] : coins);
+  const n = rnd(2, r === 3 ? 5 : 8);
+  const total = v * n;
+  return { stem: `How many ${v}p coins make ${total}p?`, answer: n,
+    hint: `Count in ${v}s.`, explain: `${n} × ${v}p = ${total}p.` };
+};
+
+// ---- Year 6 ------------------------------------------------------------------
+H.areaTri = (p, r) => {
+  const b = rnd(1, 6) * 2; // even base → whole-number areas
+  const h = rnd(2, 12);
+  const area = (b * h) / 2;
+  if (r <= 3) {
+    return { stem: `A triangle has a base of ${b} cm and a height of ${h} cm. What is its area (cm²)?`, answer: area,
+      hint: 'Area = base × height ÷ 2.', explain: `${b} × ${h} ÷ 2 = ${area} cm².` };
+  }
+  return { stem: `A triangle has area ${area} cm² and a base of ${b} cm. What is its height (cm)?`, answer: h,
+    hint: 'Double the area, then divide by the base.', explain: `${area} × 2 ÷ ${b} = ${h} cm.` };
+};
+
+H.volume = (p, r) => {
+  const l = rnd(2, 10), w = rnd(2, 10), h = rnd(2, 10);
+  const ans = l * w * h;
+  if (r <= 3) {
+    return { stem: `A box is ${l} cm long, ${w} cm wide and ${h} cm tall. What is its volume (cm³)?`, answer: ans,
+      hint: 'Volume = length × width × height.', explain: `${l} × ${w} × ${h} = ${ans} cm³.` };
+  }
+  return { stem: `A cuboid has volume ${ans} cm³. Its length is ${l} cm and its width is ${w} cm. What is its height (cm)?`, answer: h,
+    hint: 'Volume ÷ (length × width).', explain: `${ans} ÷ (${l} × ${w}) = ${h} cm.` };
+};
+
+H.fdp = (p, r) => {
+  const pairs = [[0.5, '50%', '1/2'], [0.25, '25%', '1/4'], [0.75, '75%', '3/4'], [0.1, '10%', '1/10'], [0.2, '20%', '1/5']];
+  const [dec, pc, fr] = pick(pairs);
+  if (r <= 2) {
+    return { stem: `What is ${dec} as a percentage?`, kind: 'mcq',
+      options: shuffle([pc, ...shuffle(pairs.filter((x) => x[1] !== pc).map((x) => x[1])).slice(0, 3)]), answer: pc,
+      hint: 'Multiply the decimal by 100.', explain: `${dec} × 100 = ${pc}.` };
+  }
+  if (r === 3) {
+    return { stem: `What is ${fr} as a decimal?`, kind: 'mcq',
+      options: shuffle([String(dec), ...shuffle(pairs.filter((x) => x[0] !== dec).map((x) => String(x[0]))).slice(0, 3)]), answer: String(dec),
+      hint: 'Divide the top by the bottom.', explain: `${fr} = ${dec}.` };
+  }
+  return { stem: `What is ${pc} as a fraction?`, kind: 'mcq',
+    options: shuffle([fr, ...shuffle(pairs.filter((x) => x[2] !== fr).map((x) => x[2])).slice(0, 3)]), answer: fr,
+    hint: 'Percent means out of 100 — then simplify.', explain: `${pc} = ${fr}.` };
+};
+
 // ---------------------------------------------------------------------------
 export function makeItem(concept, rung) {
-  const r = Math.max(1, Math.min(5, rung));
+  const r = Math.max(1, Math.min(concept.gen.maxRung || 5, rung));
   const h = HANDLERS[concept.gen.kind];
   if (!h) throw new Error(`no generator for kind ${concept.gen.kind}`);
   const out = h(concept.gen.params || {}, r);

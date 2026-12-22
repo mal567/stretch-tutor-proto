@@ -53,7 +53,7 @@ ok(day1.every((p) => p.mode === 'probe' && p.item), 'probes well-formed');
 for (const p of day1) probeOutcome(st, p.strand, true);
 ok(st.placement.queue.length === STRANDS.length - 3, `queue drained to ${st.placement.queue.length}`);
 const day2 = placementDayItems(st);
-ok(day2.length === 2, `day 2 probes ${day2.length}`);
+ok(day2.length === STRANDS.length - 3, `day 2 probes ${day2.length}`);
 for (const p of day2) probeOutcome(st, p.strand, true);
 ok(placementDayItems(st).length === 0, 'queue fully drained after all strands');
 finishPlacement(st);
@@ -67,6 +67,21 @@ for (let d = 0; placementDayItems(st2).length; d++) {
   ok(d < 4, 'level check spans only a few days');
 }
 ok(STRANDS.every((s) => st2.strands[s.id].frontier === ANCHORS[s.id].anchor && st2.frontierRung[s.id] === 1), 'wrong probes land at anchor, rung 1');
+
+// year-aware anchors: a Y1 child probes early concepts, a Y6 child probes Y6 concepts
+const stY1 = defaultState('Little', 1);
+startPlacement(stY1);
+const y1items = placementDayItems(stY1);
+ok(y1items.every((p) => ['count1', 'as1', 'dbl1'].includes(p.item.conceptId)), `Y1 probes early concepts (${y1items.map((p) => p.item.conceptId)})`);
+const stY6 = defaultState('Big', 6);
+startPlacement(stY6);
+const y6items = placementDayItems(stY6);
+ok(y6items.every((p) => ['neg4', 'word5', 'lm2'].includes(p.item.conceptId)), `Y6 probes Y6 concepts (${y6items.map((p) => p.item.conceptId)})`);
+// early-years concepts exist and generate at every rung
+for (const id of ['count1', 'nb10', 'pv2', 'as1', 'dbl1', 'steps1', 'frac12', 'coins1', 'time1', 'shape1', 'pv6', 'coladd6', 'colsub6', 'word6', 'lm6', 'div6', 'fdp6', 'tri6', 'vol6']) {
+  ok(GRAPH.byId.has(id), `concept ${id} exists`);
+  for (let r = 1; r <= 5; r++) { const it = makeItem(GRAPH.byId.get(id), r); ok(it && it.stem && it.answer !== undefined, `${id} r${r} generates`); }
+}
 
 let sess = buildDailySession(st);
 ok(sess.length >= 5 && sess.length <= 14, `session size ${sess.length}`);
