@@ -165,4 +165,94 @@ export const PACKS = [
       },
     ],
   },
+  {
+    id: 'foodchains',
+    grp: 'science',
+    years: [4],
+    emoji: '🐛',
+    subject: 'science',
+    title: 'Food Chains',
+    blurb: 'Who eats whom — producers, predators and prey!',
+    facts: [
+      {
+        text: 'A food chain shows how living things depend on each other for food. The arrows mean "is food for" — they point from the food to the eater.',
+        quiz: { q: 'What do the arrows in a food chain mean?', options: ['Is food for', 'Is bigger than', 'Lives near', 'Is faster than'], a: 0 },
+      },
+      {
+        text: 'Food chains start with a producer — a plant that makes its own food using sunlight. This is called photosynthesis.',
+        quiz: { q: 'What do we call the living thing at the start of a food chain?', options: ['The producer', 'The predator', 'The prey', 'The habitat'], a: 0 },
+      },
+      {
+        text: 'Consumers are animals that eat other living things. Herbivores eat only plants, carnivores eat only other animals, and omnivores eat both!',
+        quiz: { q: 'What is an animal that eats only plants called?', options: ['A herbivore', 'A carnivore', 'An omnivore', 'A producer'], a: 0 },
+      },
+      {
+        text: 'In the chain cabbage leaf → caterpillar → bird, the caterpillar eats the cabbage and the bird eats the caterpillar. The bird is the predator.',
+        quiz: { q: 'In cabbage → caterpillar → bird, which living thing is the predator?', options: ['The bird', 'The cabbage', 'The caterpillar', 'All of them'], a: 0 },
+      },
+      {
+        text: 'Some animals are both predator and prey — a frog hunts insects, but bigger animals hunt the frog!',
+        quiz: { q: 'What does it mean when an animal is both predator and prey?', options: ['It hunts others and is hunted too', 'It only eats plants', 'It makes its own food', 'It lives in water'], a: 0 },
+      },
+      {
+        text: 'Prey is the animal that gets hunted and eaten. A robin eating a worm is a predator eating its prey.',
+        quiz: { q: 'What is prey?', options: ['An animal that is hunted and eaten', 'An animal that does the hunting', 'A plant that makes food', 'A type of habitat'], a: 0 },
+      },
+      {
+        text: 'Changing one thing in a food chain affects all the other living things in it — everything is connected.',
+        quiz: { q: 'What happens if one living thing in a food chain disappears?', options: ['All the others are affected', 'Nothing changes', 'The chain gets longer', 'Plants stop growing'], a: 0 },
+      },
+      {
+        text: 'If a plant or animal dies out completely, it is extinct — there are no more of them left alive on Earth.',
+        quiz: { q: 'What does extinct mean?', options: ['No more are alive anywhere', 'It is very old', 'It is asleep', 'It has moved house'], a: 0 },
+      },
+      {
+        text: 'A habitat is the place where plants and animals live. When habitats change, the numbers of living things there can change too.',
+        quiz: { q: 'What is a habitat?', options: ['The place where plants and animals live', 'A type of food', 'A kind of weather', 'A food chain'], a: 0 },
+      },
+    ],
+  },
+  {
+    id: 'circuits',
+    grp: 'science',
+    years: [4],
+    emoji: '🔌',
+    subject: 'science',
+    title: 'Electrical Circuits',
+    blurb: 'Cells, wires, switches — make the loop complete!',
+    facts: [
+      {
+        text: 'A circuit is a loop that electricity flows around. The parts of a circuit — cells, bulbs, buzzers, motors, wires and switches — are called components.',
+        quiz: { q: 'What are the parts of a circuit called?', options: ['Components', 'Ingredients', 'Instruments', 'Segments'], a: 0 },
+      },
+      {
+        text: 'A cell provides the power, like a battery. Wires let electricity flow between components — one wire connects to each end of the cell.',
+        quiz: { q: 'What does a cell do in a circuit?', options: ['Provides power', 'Makes light', 'Breaks the loop', 'Measures electricity'], a: 0 },
+      },
+      {
+        text: 'A complete circuit has no gaps, so electricity can flow all the way round. When everything is connected in one loop, it is called a series circuit.',
+        quiz: { q: 'What is a complete circuit?', options: ['A loop with no gaps', 'A loop with a gap', 'A circle drawn on paper', 'A circuit with no wires'], a: 0 },
+      },
+      {
+        text: 'A switch breaks the loop by making a gap, so the electricity cannot flow. That is how switches turn things off!',
+        quiz: { q: 'How does a switch turn something off?', options: ['It makes a gap so electricity cannot flow', 'It uses up the electricity', 'It makes the wires longer', 'It cools the cell'], a: 0 },
+      },
+      {
+        text: 'Conductors let electricity flow through them — metals are good conductors, like a metal spoon. Insulators block electricity.',
+        quiz: { q: 'Which of these is the best conductor of electricity?', options: ['A metal spoon', 'A wooden ruler', 'A plastic bag', 'A rubber band'], a: 0 },
+      },
+      {
+        text: 'If you put an insulator into a circuit with a motor, the motor will not turn — the electricity cannot get through.',
+        quiz: { q: 'What happens if an insulator is put in a circuit with a motor?', options: ['The motor will not turn', 'The motor spins faster', 'The motor makes light', 'The motor turns backwards'], a: 0 },
+      },
+      {
+        text: 'Different components do different jobs: bulbs make light, buzzers make sound, and motors make things move.',
+        quiz: { q: 'Which component makes a sound?', options: ['A buzzer', 'A bulb', 'A cell', 'A wire'], a: 0 },
+      },
+      {
+        text: 'Electricians are the people who investigate and fix problems with electricity and appliances — electricity can be dangerous, so leave it to them!',
+        quiz: { q: 'Who should investigate problems with electrical appliances?', options: ['An electrician', 'A builder', 'A chef', 'A pilot'], a: 0 },
+      },
+    ],
+  },
 ];

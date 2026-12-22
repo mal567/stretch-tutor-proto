@@ -76,6 +76,8 @@ for (const u of wanted) {
       const correct = (q.answers || []).filter((a) => !a.distractor).map((a) => clean(a.content));
       const wrong = (q.answers || []).filter((a) => a.distractor).map((a) => clean(a.content));
       if (correct.length !== 1 || wrong.length < 2) { skippedQ++; continue; } // multi-answer or thin → review later
+      // image-based questions convert as "[object Object]" — skip them
+      if ([...correct, ...wrong].some((c) => !c || c.includes('[object'))) { skippedQ++; continue; }
       items.push({
         q: clean(q.question),
         options: shuffle([correct[0], ...wrong.slice(0, 3)]),
