@@ -6,10 +6,11 @@
   "description": "Prototype local-first PWA: adaptive UK primary Magic Mix with optional subject packs",
   "scripts": {
     "serve": "python3 -m http.server 8799",
-    "test": "node test/smoke.mjs && node test/spelling.mjs && node test/packs.mjs && node test/daily.mjs && node test/intro.mjs",
+    "test": "node test/smoke.mjs && node test/spelling.mjs && node test/packs.mjs && node test/daily.mjs && node test/intro.mjs && node test/answer-flow.mjs",
     "test:fuzz": "node test/fuzz.mjs",
     "test:daily": "node test/daily.mjs",
     "test:intro": "node test/intro.mjs",
+    "test:answers": "node test/answer-flow.mjs",
     "icons": "node scripts/make-icons.mjs"
   }
 }

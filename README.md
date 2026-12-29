@@ -21,6 +21,9 @@ device: no account, server, cloud database or runtime AI.
   fallback, so a Y2 child is not shown Romans or a Y6 science pack.
 - Science questions in the mix show their paired fact immediately before the
   question. Standalone topic packs retain the read-facts-then-quiz flow.
+- Numeric and text answers use one persistent **Check → Next/Finish** action;
+  MCQ reveals the same action after an option is chosen. Mission spacing is
+  compact and the action is sticky, with scrolling retained for small screens.
 - Speech is deliberately minimal: automatic **“Hi”** and the post-Hmmmm
   **“Ok, you can call me Stretch McGroo.”** only. Manual read-aloud remains
   available at normal rate/pitch; there is no automatic workspace or praise
@@ -52,10 +55,11 @@ profiles. Use those carefully on a child's device.
 ## Tests
 
 ```bash
-npm test          # smoke, spelling, packs, daily-flow and intro regression suites
+npm test          # smoke, spelling, packs, daily-flow, intro and answer-flow suites
 npm run test:fuzz # 120,000 generator draws
 npm run test:daily
 npm run test:intro
+npm run test:answers
 ```
 
 The tests run in Node without a browser. A real tablet/browser click-through

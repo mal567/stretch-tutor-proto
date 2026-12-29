@@ -602,7 +602,7 @@ function runMission(plan, opts = {}) {
     hintLevels = [...new Set([it.hint, ...(it.hints || [])].filter(Boolean))];
     const n = i + 1, total = plan.length;
     render(`
-      <div class="view">
+      <div class="view mission-view">
         <div class="row spread"><div class="muted">Question ${n} of ${total}</div><div class="muted">⏱ ${Math.max(0, Math.ceil((LIMIT - (Date.now() - t0)) / 60000))} min</div></div>
         <div class="progress"><div style="width:${(i / total) * 100}%"></div></div>
         <div class="card">
@@ -641,6 +641,8 @@ function runMission(plan, opts = {}) {
                 : 'Stuck? Try ✏️ or 💡 — or take your best guess, wrong answers help too! 🙂'}
           </div>
           <div id="ansarea"></div>
+          <div id="fb"></div>
+          <button class="big good mission-action" id="action" style="display:none">Check ✔️</button>
         </div>
       </div>`);
     el('spk').onclick = () => {
@@ -741,7 +743,7 @@ function runMission(plan, opts = {}) {
 
   function drawMCQ(it) {
     const cols = it.options.some((o) => o.length > 14) ? 'cols1' : '';
-    el('ansarea').innerHTML = `<div class="opts ${cols}">${it.options.map((o) => `<button data-o="${esc(o)}">${fmt(o)}</button>`).join('')}</div><div id="fb"></div>`;
+    el('ansarea').innerHTML = `<div class="opts ${cols}">${it.options.map((o) => `<button data-o="${esc(o)}">${fmt(o)}</button>`).join('')}</div>`;
     el('ansarea').querySelectorAll('.opts button').forEach((b) => {
       b.onclick = () => {
         armNudge(); // any tap resets the stillness clock
@@ -755,21 +757,25 @@ function runMission(plan, opts = {}) {
     let buf = '';
     el('ansarea').innerHTML = `
       <div class="ansbox" id="ab"><span style="color:#6366f1">${it.unit || ''}</span>&nbsp;</div>
-      <div class="pad">
-        ${[1,2,3,4,5,6,7,8,9,'.',0,'⌫'].map((k) => `<button data-k="${k}">${k}</button>`).join('')}
-        <button class="good" data-k="ok" style="grid-column: 2 / 4;">Check ✔️</button>
-      </div><div id="fb"></div>`;
+      <div class="pad">${[1,2,3,4,5,6,7,8,9,'.',0,'⌫'].map((k) => `<button data-k="${k}">${k}</button>`).join('')}</div>`;
+    const action = el('action');
+    action.style.display = 'block';
+    action.textContent = 'Check ✔️';
     const upd = () => el('ab').innerHTML = `<span style="color:#6366f1">${it.unit || ''}</span> ${buf || '\u00a0'}`;
     el('ansarea').querySelectorAll('.pad button').forEach((b) => {
       b.onclick = () => {
         armNudge(); // any tap resets the stillness clock
         const k = b.dataset.k;
         if (k === '⌫') buf = buf.slice(0, -1);
-        else if (k === 'ok') { if (buf) grade(Number(buf) === it.answer, buf); return; }
         else if (buf.length < 10) buf += (k === '.' && buf.includes('.')) ? '' : k;
         upd();
       };
     });
+    action.onclick = () => {
+      if (!buf) return;
+      armNudge();
+      grade(Number(buf) === it.answer, buf);
+    };
     upd();
   }
 
@@ -779,13 +785,11 @@ function runMission(plan, opts = {}) {
     let buf = '';
     const letters = 'abcdefghijklmnopqrstuvwxyz'.split('');
     el('ansarea').innerHTML = `
-      <div class="ansbox" id="ab" style="min-height:2.4rem;font-size:1.6rem;letter-spacing:.15em"></div>
-      <div style="display:grid;grid-template-columns:repeat(7,1fr);gap:6px;margin-top:10px">
-        ${letters.map((k) => `<button data-k="${k}" style="font-size:1.25rem;padding:12px 0;text-transform:uppercase">${k}</button>`).join('')}
-        <button data-k="⌫" style="font-size:1.25rem;padding:12px 0">⌫</button>
-      </div>
-      <button class="good" id="txtok" style="width:100%;margin-top:10px">Check ✔️</button>
-      <div id="fb"></div>`;
+      <div class="ansbox text-answer" id="ab"></div>
+      <div class="text-pad">${letters.map((k) => `<button data-k="${k}">${k}</button>`).join('')}<button data-k="⌫">⌫</button></div>`;
+    const action = el('action');
+    action.style.display = 'block';
+    action.textContent = 'Check ✔️';
     const upd = () => { el('ab').textContent = buf ? buf.toUpperCase() : ' '; };
     el('ansarea').querySelectorAll('button[data-k]').forEach((b) => {
       b.onclick = () => {
@@ -796,7 +800,7 @@ function runMission(plan, opts = {}) {
         upd();
       };
     });
-    el('txtok').onclick = () => {
+    action.onclick = () => {
       if (!buf) return;
       armNudge();
       grade(buf === String(it.answer).toLowerCase(), buf);
@@ -808,6 +812,8 @@ function runMission(plan, opts = {}) {
     clearTimeout(pokeTimer); // question is settled — no more nudges
     const p = plan[i];
     const it = p.item || plan[i];
+    const isLast = i + 1 >= plan.length;
+    const action = el('action');
     // lock buttons
     el('ansarea').querySelectorAll('button').forEach((b) => (b.disabled = true));
     if (el('spk')) el('spk').disabled = true;
@@ -832,20 +838,19 @@ function runMission(plan, opts = {}) {
     const fb = el('fb');
     const praise = ok ? maybe(PRAISE, 0.5) : null;
     const missLine = (!ok && !skipped) ? maybe(MISS, 0.3) : null;
-    fb.innerHTML = `${skipped
-        ? `<div class="feed no">Skipping is what good explorers do! 🧭</div>`
-        : `<div class="feed ${ok ? 'ok' : 'no'}">${ok ? '✅ Yes! ' : '❌ Not quite. '}${fmt(it.explain)}
-           ${praise ? `<br><b>${esc(praise)}</b>` : ''}${missLine ? `<br><i>${esc(missLine)}</i>` : ''}
-           <button class="ghost" id="hear" style="font-size:.85rem;padding:5px 10px;margin-left:6px">🔊 hear it</button></div>`}
-      <button class="big" id="nx" style="width:100%;margin-top:12px">${i + 1 >= plan.length ? 'Finish 🎉' : 'Next ➡️'}</button>`;
+    fb.innerHTML = skipped
+      ? `<div class="feed no">Skipping is what good explorers do! 🧭</div>`
+      : `<div class="feed ${ok ? 'ok' : 'no'}">${ok ? '✅ Yes! ' : '❌ Not quite. '}${fmt(it.explain)}
+         ${praise ? `<br><b>${esc(praise)}</b>` : ''}${missLine ? `<br><i>${esc(missLine)}</i>` : ''}
+         <button class="ghost" id="hear" style="font-size:.85rem;padding:5px 10px;margin-left:6px">🔊 hear it</button></div>`;
+    action.style.display = 'block';
+    action.textContent = isLast ? 'Finish 🎉' : 'Next ➡️';
     // voice is ALWAYS opt-in: nothing is ever spoken automatically on a wrong
     // answer (child feedback: spoken corrections felt like public shaming)
     if (el('hear')) el('hear').onclick = () => speak(speakable(it.explain));
     if (ok) { try { navigator.vibrate?.(40); } catch {} }
     i = i + 1;
-    el('nx').onclick = step;
-    // the Next button must be visible without hunting for it (tablets, phones)
-    requestAnimationFrame(() => el('nx').scrollIntoView({ behavior: 'smooth', block: 'center' }));
+    action.onclick = step;
   }
 
   step();
@@ -918,7 +923,7 @@ function viewParent() {
       <table class="pw">${s.sessions.slice(-7).reverse().map((x) => `<tr><td>${new Date(x.t).toLocaleDateString('en-GB', { weekday: 'short', day: 'numeric', month: 'short' })}</td><td>${x.correct}/${x.total}</td><td>${Math.round(100 * x.correct / x.total)}%</td></tr>`).join('') || '<tr><td class="muted">none yet</td></tr>'}</table>
       <p class="muted" style="font-size:.85rem">Prototype note: this summary, plus coins and streaks, is the stub of the milestone-ledger rewards layer. The maths engine (what's mastered, what's due, what's next) is deliberate and fully local — no AI runs during practice.</p>
       <p class="muted" style="font-size:.85rem">Daily base: <b>Magic Mix</b>. After it, your child can choose optional subjects. Extras allowed today: <b>${state.settings.extrasPerDay}</b> (tap to change; 0–3).</p>
-      <p class="muted" style="font-size:.8rem;margin-top:-6px">Version: <b>v0.9.1</b> (if this doesn't say v0.9.1, fully close and reopen the app twice)</p>
+      <p class="muted" style="font-size:.8rem;margin-top:-6px">Version: <b>v0.9.2</b> (if this doesn't say v0.9.2, fully close and reopen the app twice)</p>
       <div class="row"><button id="exp" class="ghost">Export data (JSON)</button><button id="voicetest" class="ghost">🔊 Voice check</button><button id="introbtn" class="ghost">🎩 Replay intro</button><button id="addkid" class="ghost">➕ Add a child</button><button id="extras" class="ghost">Extras/day: ${state.settings.extrasPerDay}</button><button id="rst" class="ghost" style="color:#b91c1c">Reset</button></div>
       <button id="bk2" style="margin-top:14px">⬅️ Back</button>
     </div>`);

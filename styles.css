@@ -146,3 +146,30 @@ table.pw th { color: #475569; font-size: .8rem; text-transform: uppercase; lette
 .frac { display: inline-flex; flex-direction: column; vertical-align: middle; text-align: center; line-height: 1.05; margin: 0 2px; }
 .frac > span:first-child { border-bottom: 2px solid currentColor; padding: 0 4px; }
 .frac > span:last-child { padding: 0 4px; }
+
+/* ---------- compact, single-action mission layout ---------- */
+.mission-view { padding-top: 10px; padding-bottom: 18px; }
+.mission-view .card { padding: 16px 14px; margin-bottom: 8px; }
+.mission-view .progress { margin-bottom: 10px; }
+.mission-view .qtext { font-size: clamp(1.35rem, 5.5vw, 2rem); line-height: 1.25; }
+.mission-view .ansbox { min-height: 52px; padding: 8px 10px; margin-top: 10px; }
+.mission-view .pad { gap: 7px; margin-top: 10px; }
+.mission-view .pad button { padding: 11px 8px; font-size: 1.35rem; }
+.mission-view .opts { gap: 8px; margin-top: 12px; }
+.mission-view .opts button { padding: 13px 8px; }
+.mission-view .feed { padding: 10px 12px; margin-top: 10px; font-size: 1rem; line-height: 1.3; }
+.mission-action {
+  position: sticky; bottom: 8px; z-index: 5;
+  width: 100%; margin-top: 10px; padding: 14px 20px;
+}
+.text-answer { min-height: 2.4rem; font-size: 1.6rem; letter-spacing: .15em; }
+.text-pad { display: grid; grid-template-columns: repeat(7, 1fr); gap: 6px; margin-top: 10px; }
+.text-pad button { font-size: 1.15rem; padding: 9px 0; text-transform: uppercase; }
+@media (max-height: 700px) {
+  .mission-view .card { padding: 12px; }
+  .mission-view .qtext { font-size: 1.3rem; }
+  .mission-view .ansbox { min-height: 44px; }
+  .mission-view .pad button { padding: 8px 6px; }
+  .mission-view .opts button { padding: 10px 6px; }
+  .mission-action { padding: 11px 16px; }
+}

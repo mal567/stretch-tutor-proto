@@ -1,4 +1,14 @@
-# Status — v0.9.1
+# Status — v0.9.2
+
+## v0.9.2 — one answer action, less scrolling
+
+- Numeric and text answers use one persistent **Check → Next/Finish** button;
+  MCQ reveals the same action after an option is chosen. The old separate Next
+  button and automatic scroll-to-Next are removed.
+- Mission cards, keypads and feedback are more compact, with a sticky action
+  and extra short-screen rules. Scrolling remains available on small devices.
+- Added 18 answer-flow checks covering numeric, text and MCQ grading/advance
+  behaviour. Real-device visual inspection is still required.
 
 ## v0.9.1 — simpler voice, bigger animated intro
 
@@ -30,7 +40,7 @@
 - **Mixed-item routing:** spelling items no longer get maths workspace
   controls; science mix items show their paired fact before the quiz.
 - **Offline shell:** `js/daily.js` is included in `sw.js`; the current release
-  version is `stretch-v0.9.1`.
+  version is `stretch-v0.9.2`.
 
 ## KS1 source intake
 
@@ -46,7 +56,7 @@ curation is required before those packs are added to `js/packs.js`.
 ## Verification
 
 - `npm test`: 3,255 smoke + 277 spelling + pack validation + 958 daily/KS1 +
-  19 intro/speech assertions, all passing. Short KS1 words use dictation rather than unfair
+  19 intro/speech + 18 answer-flow assertions, all passing. Short KS1 words use dictation rather than unfair
   one-option MCQs; ancient profiles without placement data migrate safely.
 - `npm run test:fuzz`: 120,000 draws, zero violations.
 - 600 repeated Magic Mix generations across Y1–Y6: all ten items and valid.
