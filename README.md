@@ -21,6 +21,11 @@ device: no account, server, cloud database or runtime AI.
   fallback, so a Y2 child is not shown Romans or a Y6 science pack.
 - Science questions in the mix show their paired fact immediately before the
   question. Standalone topic packs retain the read-facts-then-quiz flow.
+- Speech is deliberately minimal: automatic **“Hi”** and the post-Hmmmm
+  **“Ok, you can call me Stretch McGroo.”** only. Manual read-aloud remains
+  available at normal rate/pitch; there is no automatic workspace or praise
+  narration. The grand intro title animates visually and respects reduced
+  motion.
 
 ## Current content
 
@@ -47,9 +52,10 @@ profiles. Use those carefully on a child's device.
 ## Tests
 
 ```bash
-npm test          # smoke, spelling, packs and daily-flow regression suites
+npm test          # smoke, spelling, packs, daily-flow and intro regression suites
 npm run test:fuzz # 120,000 generator draws
 npm run test:daily
+npm run test:intro
 ```
 
 The tests run in Node without a browser. A real tablet/browser click-through

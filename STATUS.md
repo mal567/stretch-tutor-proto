@@ -1,6 +1,20 @@
-# Status — v0.9.0
+# Status — v0.9.1
 
-## Shipped in this change
+## v0.9.1 — simpler voice, bigger animated intro
+
+- Automatic speech is limited to **“Hi”** at the start and **“Ok, you can call
+  me Stretch McGroo.”** after Hmmmm. There are no automatic praise, challenge
+  or workspace narration lines.
+- The multi-utterance sequencer and character pitch/rate effects are removed.
+  Manual read-aloud and the parent voice check use one normal-rate/pitch
+  utterance.
+- The grand title is larger, extra-bold and colour-coded, with a CSS word-pop
+  animation and a reduced-motion fallback.
+- Added 19 intro/speech checks, including a DOM-mock render/event smoke test.
+  Real-device listening and visual checks remain necessary because speech
+  engines vary.
+
+## Shipped in v0.9.0
 
 - **Magic Mix-first home:** one base daily mission instead of separate equal
   subject buttons. New profiles get three calibration questions and then go
@@ -15,8 +29,8 @@
   programmatic grapheme MCQs, with answer-uniqueness tests.
 - **Mixed-item routing:** spelling items no longer get maths workspace
   controls; science mix items show their paired fact before the quiz.
-- **Offline shell:** `js/daily.js` is included in `sw.js`; release version is
-  `stretch-v0.9.0`.
+- **Offline shell:** `js/daily.js` is included in `sw.js`; the current release
+  version is `stretch-v0.9.1`.
 
 ## KS1 source intake
 
@@ -31,8 +45,8 @@ curation is required before those packs are added to `js/packs.js`.
 
 ## Verification
 
-- `npm test`: 3,255 smoke + 277 spelling + pack validation + 958 daily/KS1
-  assertions, all passing. Short KS1 words use dictation rather than unfair
+- `npm test`: 3,255 smoke + 277 spelling + pack validation + 958 daily/KS1 +
+  19 intro/speech assertions, all passing. Short KS1 words use dictation rather than unfair
   one-option MCQs; ancient profiles without placement data migrate safely.
 - `npm run test:fuzz`: 120,000 draws, zero violations.
 - 600 repeated Magic Mix generations across Y1–Y6: all ten items and valid.

@@ -59,14 +59,14 @@ const esc = (s) => String(s).replace(/[&<>"']/g, (m) => ({ '&': '&amp;', '<': '&
 const fmt = (s) => esc(s).replace(/(\d+)\s*\/\s*(\d+)/g, '<span class="frac"><span>$1</span><span>$2</span></span>');
 function render(html) { $app.innerHTML = html; }
 function el(id) { return document.getElementById(id); }
-// ---- speech: prefer an English-accent voice; McGroo gets a touch of gravitas.
+// ---- speech: one plain utterance at normal rate/pitch. Automatic speech is
+// limited to the two intro lines; every other utterance is explicitly tapped.
 // Android-hardened: cancel-then-speak in the same tick can leave the engine
-// silent, so the speak is deferred ~60ms; property handler over addEventListener.
+// silent, so only the single speak call is deferred ~60ms.
 let gbVoices = [];
 function loadVoices() {
   try {
-    gbVoices = speechSynthesis.getVoices().filter((v) =>
-      /^en(-|_)?GB/i.test(v.lang) || /Google UK English|Daniel|Serena|Kate|United Kingdom/i.test(v.name));
+    gbVoices = speechSynthesis.getVoices().filter((v) => /^en(-|_)?GB/i.test(v.lang));
   } catch {}
 }
 try {
@@ -75,47 +75,21 @@ try {
     if (typeof speechSynthesis.onvoiceschanged !== 'undefined') speechSynthesis.onvoiceschanged = loadVoices;
   }
 } catch {}
-const makeU = (text, opts = {}) => {
+const makeU = (text) => {
   const u = new SpeechSynthesisUtterance(text);
-  const pick = gbVoices.find((v) => /Female|Serena|Kate/i.test(v.name))
-    || gbVoices.find((v) => /Male|Daniel/i.test(v.name))
-    || gbVoices[0];
+  const pick = gbVoices[0];
   if (pick) { u.voice = pick; u.lang = pick.lang || 'en-GB'; } else { u.lang = 'en-GB'; }
-  u.rate = opts.mcGroo ? 1.05 : 1.08;
-  u.pitch = opts.mcGroo ? 0.95 : 1.1;
+  u.rate = 1;
+  u.pitch = 1;
   return u;
 };
-const speak = (text, opts = {}) => {
+const speak = (text) => {
   try {
     if (!('speechSynthesis' in window)) return;
     if (!gbVoices.length) loadVoices();
     speechSynthesis.cancel();
-    setTimeout(() => { try { speechSynthesis.speak(makeU(text, opts)); } catch {} }, 60);
-  } catch {}
-};
-// speak lines in sequence with a pause between them (the engine queues, so no
-// stall if onend never fires — a generous fallback timer advances anyway).
-// A line is a string or { t, o, gap }: o = utterance overrides (pitch/rate), gap = ms pause after.
-const speakSeq = (lines, opts = {}, gapMs = 450) => {
-  try {
-    if (!('speechSynthesis' in window)) return;
-    if (!gbVoices.length) loadVoices();
-    speechSynthesis.cancel();
-    const play = (k) => {
-      if (k >= lines.length) return;
-      const l = lines[k];
-      const text = typeof l === 'string' ? l : l.t;
-      const u = makeU(text, { ...opts, ...(typeof l === 'object' && l.o ? l.o : {}) });
-      let done = false;
-      const next = () => {
-        if (done) return; done = true;
-        setTimeout(() => play(k + 1), (typeof l === 'object' && l.gap) || gapMs);
-      };
-      u.onend = next;
-      setTimeout(next, 380 * text.split(' ').length + 2500);
-      try { speechSynthesis.speak(u); } catch {}
-    };
-    setTimeout(() => play(0), 60);
+    const u = makeU(text);
+    setTimeout(() => { try { speechSynthesis.speak(u); } catch {} }, 60);
   } catch {}
 };
 // Speech engines mangle maths symbols — say the question in words.
@@ -192,43 +166,48 @@ const MCGROO_SVG = `
 </svg>`;
 
 function viewIntro() {
+  // The title is a visual joke, not a speech sequence. Each word pops in via
+  // CSS; reduced-motion users see the whole title immediately.
+  const word = (text, i, cls = '') => `<span class="title-word ${cls}" style="--i:${i}" aria-hidden="true">${esc(text)}</span>`;
+  const grandTitle = `
+    <span class="title-line title-top">${word('His', 0)} ${word('Royal', 1)} ${word('Highness,', 2)}</span>
+    <span class="title-line title-middle">${word('the', 3)} ${word('Eminent', 4)} ${word('and', 5)} ${word('Magnanimous', 6)}</span>
+    <span class="title-line title-excellency">${word('Excellency,', 7)}</span>
+    <span class="title-line title-name">${word('Sir', 8, 'title-sir')} ${word('Stretch', 9)} ${word('McGroo', 10)}</span>`;
   render(`
-    <div class="view" style="justify-content:center;text-align:center;gap:18px">
+    <div class="view intro-view" style="justify-content:center;text-align:center;gap:16px">
       <div style="display:flex;justify-content:center">${MCGROO_SVG}</div>
-      <h1 id="it1" style="opacity:1;transition:opacity .9s">Hi, I'm Stretch McGroo.<br>
-        <button class="ghost" id="say1" style="font-size:.9rem;padding:6px 12px">🔊 hear McGroo</button></h1>
-      <div id="it2" style="display:none;transition:opacity .9s">
-        <h2 style="font-size:.95rem;font-weight:600;color:#64748b;margin:0">But you can call me</h2>
-        <p style="font-size:1.3rem;line-height:1.5;margin:8px 0 14px"><b>His Royal Highness, the
-        Eminent and Magnanimous Excellency, Sir Stretch McGroo</b></p>
-        <button class="big" id="hmm" style="width:100%;max-width:300px;margin:0 auto">Hmmmm</button>
+      <div id="it1" class="intro-step" style="opacity:1;transition:opacity .22s">
+        <h1 class="intro-hi">Hi!</h1>
+        <p class="intro-subtitle">I'm Stretch McGroo</p>
       </div>
-      <div id="it3" style="display:none;transition:opacity .9s">
-        <h2>…okay, since it's you — you can just call me Stretch.</h2>
-        <button class="big" id="go" style="width:100%;max-width:300px;margin:0 auto">Let's go ➡️</button>
+      <div id="it2" class="intro-step" style="display:none;opacity:1;transition:opacity .22s">
+        <p class="intro-callme">But you can call me</p>
+        <div class="grand-title" role="img" aria-label="His Royal Highness, the Eminent and Magnanimous Excellency, Sir Stretch McGroo">${grandTitle}</div>
+        <button class="big" id="hmm" style="width:100%;max-width:300px;margin:14px auto 0">Hmmmm</button>
+      </div>
+      <div id="it3" class="intro-step" style="display:none;opacity:1;transition:opacity .22s">
+        <h2 class="intro-ok">Ok, you can call me<br><span>Stretch McGroo!</span></h2>
+        <button class="big" id="go" style="width:100%;max-width:300px;margin:14px auto 0">Let's go ➡️</button>
       </div>
     </div>`);
-  const fadeOut = (id) => { const e = el(id); e.style.opacity = 0; return new Promise((r) => setTimeout(r, 900)); };
-  speak("Hi, I'm Stretch McGroo.", { mcGroo: true });
-  if (el('say1')) el('say1').onclick = () => speak("Hi, I'm Stretch McGroo.", { mcGroo: true });
+  const fadeOut = (id) => { const e = el(id); e.style.opacity = 0; return new Promise((r) => setTimeout(r, 220)); };
+  speak('Hi');
   setTimeout(async () => {
     await fadeOut('it1');
     el('it1').style.display = 'none';
-    el('it2').style.display = 'block';
-    speakSeq([
-      'But you can call me: His Royal Highness, the Eminent and Magnanimous Excellency…',
-      { t: 'Sir!', o: { pitch: 1.2, rate: 0.9 }, gap: 800 },
-      'Stretch McGroo.',
-    ], { mcGroo: true });
+    const second = el('it2');
+    second.style.display = 'block';
+    requestAnimationFrame(() => second.classList.add('play'));
     el('hmm').onclick = async () => {
       speechSynthesis?.cancel?.();
       await fadeOut('it2');
       el('it2').style.display = 'none';
       el('it3').style.display = 'block';
-      speak("Okay, since it's you, you can just call me Stretch.", { mcGroo: true });
+      speak('Ok, you can call me Stretch McGroo.');
       el('go').onclick = () => { localStorage.setItem('stretchIntroSeen', '1'); if (!state) viewWelcome(); else if (!state.placement.done) viewPlacementIntro(); else viewHome(); };
     };
-  }, 2400);
+  }, 1200);
 }
 
 // ---------- welcome ----------
@@ -436,7 +415,7 @@ function viewFunFact(pi, fi, facts) {
         <button class="big" id="nxt" style="min-width:170px">${isLast ? 'Quick quiz! 🧠' : 'Next fact ➡️'}</button>
       </div>
     </div>`);
-  el('spk').onclick = () => speak(f.text, { mcGroo: true });
+  el('spk').onclick = () => speak(f.text);
   el('nxt').onclick = async () => {
     if (!isLast) viewFunFact(pi, fi + 1, facts);
     else { await funBumpSeen(pi, facts.length); viewFunQuiz(pi, 0, 0, facts); }
@@ -680,7 +659,6 @@ function runMission(plan, opts = {}) {
       const cap = el('padcap');
       cap.style.display = 'block';
       cap.innerHTML = '✏️ The space below is your <b>working-out space</b> — jot down part-sums or numbers here, just like paper. You don\'t have to use it, but it\'s always there when a question feels too big for your head!';
-      speak('The space below is your working out space. Jot down part sums or numbers there, just like paper. You don\'t have to use it, but it\'s always there when a question feels too big for your head!', { mcGroo: true });
     }
     // Explore Q2: the space is closed by default — teach that it comes back on demand.
     if (opts.placement && i === 1) {
@@ -689,7 +667,6 @@ function runMission(plan, opts = {}) {
         h.style.display = 'block';
         const b = el('padBtn');
         if (b) { b.classList.add('pulse'); setTimeout(() => b.classList.remove('pulse'), 4000); }
-        speak('And remember — tap Working out on any question, and this space appears!', { mcGroo: true });
       }
     }
     armNudge();
@@ -941,7 +918,7 @@ function viewParent() {
       <table class="pw">${s.sessions.slice(-7).reverse().map((x) => `<tr><td>${new Date(x.t).toLocaleDateString('en-GB', { weekday: 'short', day: 'numeric', month: 'short' })}</td><td>${x.correct}/${x.total}</td><td>${Math.round(100 * x.correct / x.total)}%</td></tr>`).join('') || '<tr><td class="muted">none yet</td></tr>'}</table>
       <p class="muted" style="font-size:.85rem">Prototype note: this summary, plus coins and streaks, is the stub of the milestone-ledger rewards layer. The maths engine (what's mastered, what's due, what's next) is deliberate and fully local — no AI runs during practice.</p>
       <p class="muted" style="font-size:.85rem">Daily base: <b>Magic Mix</b>. After it, your child can choose optional subjects. Extras allowed today: <b>${state.settings.extrasPerDay}</b> (tap to change; 0–3).</p>
-      <p class="muted" style="font-size:.8rem;margin-top:-6px">Version: <b>v0.9.0</b> (if this doesn't say v0.9.0, fully close and reopen the app twice)</p>
+      <p class="muted" style="font-size:.8rem;margin-top:-6px">Version: <b>v0.9.1</b> (if this doesn't say v0.9.1, fully close and reopen the app twice)</p>
       <div class="row"><button id="exp" class="ghost">Export data (JSON)</button><button id="voicetest" class="ghost">🔊 Voice check</button><button id="introbtn" class="ghost">🎩 Replay intro</button><button id="addkid" class="ghost">➕ Add a child</button><button id="extras" class="ghost">Extras/day: ${state.settings.extrasPerDay}</button><button id="rst" class="ghost" style="color:#b91c1c">Reset</button></div>
       <button id="bk2" style="margin-top:14px">⬅️ Back</button>
     </div>`);
@@ -954,7 +931,7 @@ function viewParent() {
   el('voicetest').onclick = () => {
     let supported = false, total = 0, sample = [];
     try { supported = 'speechSynthesis' in window; total = speechSynthesis.getVoices().length; sample = speechSynthesis.getVoices().slice(0, 4).map((v) => v.name); } catch {}
-    speak('Hello. I am the Supreme Architect of Grandiosity.', { mcGroo: true });
+    speak('Hello. This is the voice check.');
     setTimeout(() => {
       alert(`Voice check\n\nSupported: ${supported ? 'yes' : 'NO'}\nVoices on device: ${total}\nen-GB voices found: ${gbVoices.length}\nSample: ${sample.join(', ') || 'none'}\n\nIf nothing was spoken, close the app fully and reopen.`);
     }, 400);
