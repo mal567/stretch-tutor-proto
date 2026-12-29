@@ -3,8 +3,10 @@
 //
 // Usage:  OAK_API_KEY=... node scripts/oak-import.mjs <subject> <year> [unitSlugContains]
 // Example: OAK_API_KEY=... node scripts/oak-import.mjs science 4 living
+// Years 1–2 automatically use KS1; other years use KS2. Set OAK_KEY_STAGE=ks1
+// or ks2 to override the inference.
 //
-// Pulls a KS2 unit's lessons + quizzes from the Oak Curriculum API, keeps only
+// Pulls a key-stage unit's lessons + quizzes from the Oak Curriculum API, keeps only
 // OGL-compatible assets (the API flags these per lesson), converts multiple-choice
 // questions into our pack item format, and writes a DRAFT pack JSON for human
 // review. Nothing here ships to the app until reviewed and moved into js/packs/.
@@ -20,6 +22,11 @@ if (!KEY) { console.error('Set OAK_API_KEY (build-time only, never commit it).')
 const [subject, yearArg, filter] = process.argv.slice(2);
 if (!subject || !yearArg) { console.error('Usage: node scripts/oak-import.mjs <subject> <year> [unitFilter]'); process.exit(1); }
 const year = `year-${yearArg}`;
+const keyStage = process.env.OAK_KEY_STAGE || (Number(yearArg) <= 2 ? 'ks1' : 'ks2');
+if (!['ks1', 'ks2'].includes(keyStage)) {
+  console.error('OAK_KEY_STAGE must be ks1 or ks2.');
+  process.exit(1);
+}
 
 const get = async (path) => {
   const res = await fetch(API + path, { headers: { Authorization: `Bearer ${KEY}` } });
@@ -36,26 +43,26 @@ const clean = (s) => String(s)
 const shuffle = (arr) => { const a = [...arr]; for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
 
 // 1. units for the subject, grouped by year
-const units = await get(`/key-stages/ks2/subject/${subject}/units`);
+const units = await get(`/key-stages/${keyStage}/subject/${subject}/units`);
 const yearGroup = units.find((y) => y.yearSlug === year);
 if (!yearGroup) { console.error(`No ${year} group. Available: ${units.map((y) => y.yearSlug).join(', ')}`); process.exit(1); }
 let wanted = yearGroup.units;
 if (filter) wanted = wanted.filter((u) => u.unitSlug.includes(filter));
-console.log(`Units in ${year}: ${wanted.length}${filter ? ` (filtered by "${filter}")` : ''}`);
+console.log(`Units in ${keyStage.toUpperCase()} ${year}: ${wanted.length}${filter ? ` (filtered by "${filter}")` : ''}`);
 wanted.forEach((u) => console.log('  -', u.unitSlug));
 
 // 2. lessons grouped by unit — paginate by ACTUAL page size (server caps limit)
 let lessonsByUnit = [];
 for (let offset = 0, guard = 0; guard++ < 30; ) {
-  const page = await get(`/key-stages/ks2/subject/${subject}/lessons?limit=100&offset=${offset}`);
+  const page = await get(`/key-stages/${keyStage}/subject/${subject}/lessons?limit=100&offset=${offset}`);
   if (!Array.isArray(page) || page.length === 0) break;
   lessonsByUnit = lessonsByUnit.concat(page);
   offset += page.length;
 }
 // 3. restriction flags (per lesson, per asset)
-const restricted = await get(`/key-stages/ks2/subject/${subject}/check-restricted?detailed=true`);
+const restricted = await get(`/key-stages/${keyStage}/subject/${subject}/check-restricted?detailed=true`);
 
-const out = { subject, year, importedAt: new Date().toISOString(), licence: 'OGL-3.0 (Oak National Academy)', units: [] };
+const out = { subject, year, keyStage, importedAt: new Date().toISOString(), licence: 'OGL-3.0 (Oak National Academy)', units: [] };
 let totalQ = 0, skippedQ = 0, restrictedLessons = 0;
 
 for (const u of wanted) {
@@ -96,7 +103,7 @@ for (const u of wanted) {
 const fs = await import('fs');
 const dir = 'scripts/out'; // relative to cwd (run from proto/)
 fs.mkdirSync(dir, { recursive: true });
-const name = `${subject}-${year}${filter ? '-' + filter : ''}.draft.json`;
+const name = `${subject}-${keyStage === 'ks1' ? 'ks1-' : ''}${year}${filter ? '-' + filter : ''}.draft.json`;
 fs.writeFileSync(`${dir}/${name}`, JSON.stringify(out, null, 2));
 console.log(`\nDRAFT written: scripts/out/${name}`);
 console.log(`Questions converted: ${totalQ} | skipped (non-MCQ/thin): ${skippedQ} | restricted lessons skipped: ${restrictedLessons}`);

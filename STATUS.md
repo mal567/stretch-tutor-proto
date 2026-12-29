@@ -1,30 +1,48 @@
-# Status — autonomous work session (while you were away)
+# Status — v0.9.0
 
-## Shipped: v0.4.0 — Spelling subject (live on GitHub Pages)
+## Shipped in this change
 
-- **New subject button on home**: ✏️ Spelling (equal size to ➗ 10 mins Maths and 🎯 Learn something fun)
-- **Statutory word lists**: Y3/4 (~100 words) and Y5/6 (~100 words), National Curriculum English Appendix 1 (OGL v3.0). Children on Y4 and below get the Y3/4 list; older get Y5/6.
-- **Two item types**: listen-and-type (🔊 hears the word, types it — new free-text input in the runner) and choose-the-correct-spelling (MCQ with programmatically generated common misspellings: dropped double letters, ie/ei swaps, silent-e drops…).
-- **6 items per session**, alternating listen/choose; words advance through the list each session so it never repeats the same words.
-- **Per-subject daily tracking**: maths, spelling and fun each get their own once-a-day slot — doing spelling no longer blocks maths (and vice versa). Streak/coins unchanged.
-- Spelling items skip the maths workspace (no ✏️ canvas) and get a spelling-appropriate nudge ("tap 🔊 to hear the word again").
-- Tests: new `test/spelling.mjs` (273 assertions) + existing 1897 smoke + pack checks all pass.
+- **Magic Mix-first home:** one base daily mission instead of separate equal
+  subject buttons. New profiles get three calibration questions and then go
+  straight into the mix; the old multi-day placement gate is removed.
+- **Parent-controlled extras:** after the mix, the child can choose available
+  subjects only while the parent-set 0–3 daily extra allowance remains. New
+  profiles default to zero; legacy `bonus: true` migrates to one extra.
+- **Strict content gating:** packs require exact `years` tags. Romans is Y4;
+  no untagged or +/-1-year fallback is used. Y1/Y2 currently receive maths +
+  KS1 spelling in the base mix while other packs are reviewed.
+- **KS1 spelling/phonics:** DfE Y1/Y2 example/common-exception words and
+  programmatic grapheme MCQs, with answer-uniqueness tests.
+- **Mixed-item routing:** spelling items no longer get maths workspace
+  controls; science mix items show their paired fact before the quiz.
+- **Offline shell:** `js/daily.js` is included in `sw.js`; release version is
+  `stretch-v0.9.0`.
 
-## Ready but needs YOUR click: Oak import script
+## KS1 source intake
 
-`scripts/oak-import.mjs` — build-time tool that pulls Oak units/lessons/quizzes via the Curriculum API, filters to `ogl-compatible` assets only, converts multiple-choice questions into pack JSON, and writes a **draft for your review** to `scripts/out/`.
+`scripts/oak-import.mjs` now infers KS1 for Years 1–2 and KS2 thereafter.
+Targeted Oak drafts and unit catalogs are in `scripts/out/`; the official DfE
+English PDF/text extraction is in `../research/ks1/` (outside the git repo).
+See `KS1-CONTENT.md` for counts, licence notes and review flags.
 
-Run it yourself when back (key stays out of the repo):
+Oak drafts are **not child-facing yet**. Review found image-dependent items,
+misaligned history lessons/questions, and a bad handwashing answer. Human
+curation is required before those packs are added to `js/packs.js`.
 
-```
-cd proto
-OAK_API_KEY=your-key node scripts/oak-import.mjs science 4
-```
+## Verification
 
-Smart-approve prompted for the API calls while you were away and timed out, so no science data has been pulled yet. One approval from you and it runs.
+- `npm test`: 3,255 smoke + 277 spelling + pack validation + 958 daily/KS1
+  assertions, all passing. Short KS1 words use dictation rather than unfair
+  one-option MCQs; ancient profiles without placement data migrate safely.
+- `npm run test:fuzz`: 120,000 draws, zero violations.
+- 600 repeated Magic Mix generations across Y1–Y6: all ten items and valid.
+- Static server returns HTTP 200 and serves the new module; service-worker
+  module check passes.
+- Browser panel/headless browser was unavailable in the build session, so a
+  real tablet click-through remains a required release check.
 
-## Suggested next steps when you're back
+## Next content step
 
-1. Try the spelling button with your child (tablet: close/reopen twice → v0.4.0).
-2. Approve/run the Oak import for Y4 science; review the draft questions.
-3. Tell me which subject to curate first (science Y4 unit of your choice).
+Human-review the flagged KS1 Oak drafts, turn approved facts into paired
+fact/quiz packs with exact year tags, then add Y1/Y2 science and history
+extras. Do not import the drafts wholesale.

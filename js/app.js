@@ -3,11 +3,15 @@ import { STRANDS, GRAPH } from './graph.js';
 import { makeItem } from './gen.js';
 import {
   defaultState, startPlacement, placementDayItems, probeOutcome, finishPlacement,
-  buildDailySession, updateAttempt, finishSession, parentSummary, sessionsToday, addCoins,
+  updateAttempt, finishSession, parentSummary, addCoins, unblockLegacyPlacement,
 } from './engine.js';
 import { loadState, saveState, clearAll, loadRoster, saveRoster, migrateLegacy } from './db.js';
 import { PACKS } from './packs.js';
 import { buildSpellingSession, recordSpellingResult, finalizeSpellingPlacement } from './spelling.js';
+import {
+  normalizeDailyState, availableSubjects, packsForYear, mixDoneToday, extrasRemaining,
+  recordExtra, buildMagicMix, buildExtraMaths, recordMix,
+} from './daily.js';
 
 const $app = document.getElementById('app');
 let state = null;
@@ -151,6 +155,11 @@ async function boot() {
     state = await loadState(roster[0].id);
     if (state) localStorage.setItem('stretchCurrentChild', roster[0].id);
   }
+  if (state) {
+    normalizeDailyState(state);
+    unblockLegacyPlacement(state);
+    await saveState(state);
+  }
   // no service worker on localhost — local dev must always serve fresh files
   const isLocal = /^(localhost|127\.0\.0\.1|\[::1\])$/.test(location.hostname);
   if ('serviceWorker' in navigator && !isLocal) navigator.serviceWorker.register('./sw.js').catch(() => {});
@@ -227,8 +236,8 @@ function viewWelcome() {
   render(`
     <div class="view" style="justify-content:center; text-align:center; gap:14px;">
       <div style="font-size:4rem">🚀</div>
-      <h1>Maths Stretch</h1>
-      <p class="muted">10 minutes a day. It finds your level, then gently pushes.</p>
+      <h1>Stretch McGroo</h1>
+      <p class="muted">A 10-minute Magic Mix each day. It finds your level, then gently pushes.</p>
       <div class="card" style="text-align:left">
         <label style="font-weight:700">What's your name?</label>
         <input id="nm" style="width:100%;font-size:1.4rem;padding:12px;border-radius:12px;border:2px solid #c7d2fe;margin-top:6px" maxlength="14" placeholder="first name">
@@ -278,6 +287,9 @@ function viewProfiles() {
         const s = await loadState(b.dataset.id);
         if (!s) { viewWelcome(); return; }
         state = s;
+        normalizeDailyState(state);
+        unblockLegacyPlacement(state);
+        await saveState(state);
         localStorage.setItem('stretchCurrentChild', b.dataset.id);
         localStorage.setItem('stretchIntroSeen', '1');
         viewHome();
@@ -294,45 +306,25 @@ function viewPlacementIntro() {
     <div class="view" style="justify-content:center;text-align:center;gap:12px">
       <div style="font-size:3.5rem">🧭</div>
       <h1>Hi ${esc(name)} — first, a quick explore!</h1>
-      <p class="muted" style="max-width:480px;margin:0 auto">Just 3 quick questions so we can find what's easy, what's just right, and what's next — and a few more over the next days. Don't worry about wrong answers — they help us!</p>
+      <p class="muted" style="max-width:480px;margin:0 auto">Just 3 quick questions, then your Magic Mix. We’ll keep finding what's easy, what's just right, and what's next as you play. Wrong answers help too!</p>
       <button class="big" id="pl" style="width:100%;max-width:420px;margin:0 auto">Start exploring</button>
     </div>`);
   el('pl').onclick = () => runMission(startPlacement(state), { placement: true });
 }
 
-// Combined daily session: maths-led 10 minutes with spelling and science
-// woven in (anti-overwhelm: one short mixed plan rather than separate slogs).
-// Each item carries its own subject so grading routes correctly.
+// The base daily mission is deliberately built outside the DOM so its year
+// gates and ten-item composition can be tested in Node.
 function buildMixedSession(state) {
-  const maths = buildDailySession(state).slice(0, 5).map((p) => ({ ...p, subject: 'maths' }));
-  const spell = buildSpellingSession(state).slice(0, 2).map((p) => ({ ...p, subject: 'spelling' }));
-  const sci = [];
-  for (const { p, i } of sciencePacksFor()) {
-    for (const f of funRotate(p.facts, funSeen(i), 1)) {
-      sci.push({ subject: 'science', item: { kind: 'mcq', conceptId: `sci:${p.id}`, rung: 1, stem: f.quiz.q, options: f.quiz.options, answer: f.quiz.options[f.quiz.a], hint: 'Think about what you know!', explain: `Remember: ${f.text}` } });
-    }
-    funBumpSeen(i, 1); // rotate science facts for next time
-  }
-  const pools = { maths, spelling: spell, science: sci.slice(0, 2) };
-  const order = ['maths', 'spelling', 'maths', 'science', 'maths', 'spelling', 'maths', 'science', 'maths'];
-  const plan = [];
-  for (const s of order) { if (pools[s] && pools[s].length) plan.push(pools[s].shift()); }
-  return plan;
+  return buildMagicMix(state);
 }
 
 // ---------- home ----------
 function viewHome() {
-  const today = new Date().toISOString().slice(0, 10);
-  const funDoneToday = state.funPacks && state.funPacks.lastDay === today;
-  const hasScience = PACKS.some((p) => p.grp === 'science');
+  normalizeDailyState(state);
   const placing = !state.placement.done;
-  // daily slots: the mix is the default; individual subjects stay available
-  // until their slot is used (the mix consumes the slots it includes).
-  const anyDone = sessionsToday(state) > 0;
-  const mathsDone = sessionsToday(state, 'maths') > 0;
-  const spellDone = sessionsToday(state, 'spelling') > 0;
-  const sciDone = sessionsToday(state, 'science') > 0 || (state.sciencePacks && state.sciencePacks.lastDay === today);
-  const allDone = mathsDone && spellDone && (!hasScience || sciDone) && funDoneToday;
+  const mixDone = mixDoneToday(state);
+  const remaining = extrasRemaining(state);
+  const subjects = availableSubjects(state);
   render(`
     <div class="view" style="justify-content:center;text-align:center;gap:12px">
       <div class="chips">
@@ -341,15 +333,13 @@ function viewHome() {
       </div>
       <h1>Hey ${esc(state.child.name)} 👋</h1>
       ${placing
-        ? `<button class="big" id="chk" style="width:100%">🧭 Quick level check — 3 questions</button>`
-        : allDone
-          ? `<div class="card"><div class="stars">⭐️⭐️⭐️</div><p>All done for today — brilliant!</p></div>`
-          : ''}
-      ${!placing && !anyDone ? `<button class="big" id="mix" style="width:100%">🎲 Today's 10-min mix</button>` : ''}
-      ${!placing && !mathsDone ? `<button class="big" id="strt" style="width:100%">➗ 10 mins Maths</button>` : ''}
-      ${!placing && !spellDone ? `<button class="big" id="spell" style="width:100%">✏️ Spelling</button>` : ''}
-      ${!placing && hasScience && !sciDone ? `<button class="big" id="sci" style="width:100%">🔬 Science</button>` : ''}
-      ${!funDoneToday ? `<button class="big" id="fun" style="width:100%">🎯 ${PACKS[0].emoji} Learn something fun</button>` : ''}
+        ? `<button class="big" id="chk" style="width:100%">🧭 Quick start — 3 questions</button>`
+        : !mixDone
+          ? `<button class="big" id="mix" style="width:100%">🎲 Magic Mix — 10 minutes</button><p class="muted">A short mix of questions, picked for you.</p>`
+          : remaining > 0
+            ? `<p class="muted">Magic Mix done! Choose ${remaining} extra${remaining === 1 ? '' : 's'} — or stop here.</p>
+               ${subjects.map((s) => `<button class="big" data-extra="${s.id}" style="width:100%">${s.emoji} ${esc(s.title)}</button>`).join('')}`
+            : `<div class="card"><div class="stars">⭐️⭐️⭐️</div><p>All done for today — brilliant!</p></div>`}
       <button class="ghost" id="prog" style="max-width:260px;margin:0 auto;font-size:1rem">🌟 My progress</button>
       <button class="ghost" id="switch" style="max-width:260px;margin:0 auto;font-size:.9rem">👧 Switch child</button>
       <button class="ghost" id="par" style="max-width:260px;margin:0 auto;font-size:1rem">Parent area</button>
@@ -358,26 +348,22 @@ function viewHome() {
     if (!state.placement.queue || !state.placement.queue.length) startPlacement(state);
     runMission(placementDayItems(state), { placement: true });
   };
-  if (el('strt')) el('strt').onclick = () => runMission(buildDailySession(state), { placement: false });
-  if (el('mix')) el('mix').onclick = () => runMission(buildMixedSession(state), { placement: false, subject: 'mixed' });
-  if (el('spell')) el('spell').onclick = () => runMission(buildSpellingSession(state), { placement: false, subject: 'spelling' });
-  if (el('sci')) el('sci').onclick = viewSciencePicker;
-  if (el('fun')) el('fun').onclick = () => viewFunPack(0);
+  if (el('mix')) el('mix').onclick = () => runMission(buildMixedSession(state), { subject: 'mixed' });
+  document.querySelectorAll('[data-extra]').forEach((b) => { b.onclick = () => startExtra(b.dataset.extra); });
   el('prog').onclick = viewKidProgress;
   el('switch').onclick = viewProfiles;
   el('par').onclick = viewParentGate;
 }
 
-// level check continues over the first few days — this is the "see you tomorrow" screen
-function viewExploreMore() {
-  render(`
-    <div class="view" style="justify-content:center;text-align:center;gap:12px">
-      <div style="font-size:3.5rem">🧭</div>
-      <h1>Nice exploring!</h1>
-      <p class="muted">A few more quick questions over the next days, then proper missions begin.</p>
-      <button class="big" id="home" style="width:100%">Home ➡️</button>
-    </div>`);
-  el('home').onclick = viewHome;
+// Extras only open after the base mix and only while the parent allowance
+// remains. The child chooses the subject; the parent chooses how many.
+function startExtra(subject) {
+  if (!mixDoneToday(state) || extrasRemaining(state) <= 0) { viewHome(); return; }
+  if (subject === 'maths') return runMission(buildExtraMaths(state), { subject: 'maths', extra: true });
+  if (subject === 'spelling') return runMission(buildSpellingSession(state), { subject: 'spelling', extra: true });
+  if (subject === 'science') return viewSciencePicker();
+  if (subject === 'history') return viewHistoryPicker();
+  viewHome();
 }
 
 // ---------- 🎯 Learn something fun: read facts, then retrieval questions ----------
@@ -399,6 +385,8 @@ async function funBumpSeen(pi, k) {
 
 function viewFunPack(pi) {
   const p = PACKS[pi];
+  const allowed = p && packsForYear((state.child && state.child.year) || 4, p.subject).some((x) => x.i === pi);
+  if (!allowed || !mixDoneToday(state) || extrasRemaining(state) <= 0) { viewHome(); return; }
   render(`
     <div class="view" style="justify-content:center;text-align:center;gap:12px">
       <div style="font-size:3rem">${p.emoji}</div>
@@ -409,31 +397,28 @@ function viewFunPack(pi) {
       <button class="ghost" id="bk" style="max-width:200px;margin:0 auto">⬅️ Back</button>
     </div>`);
   el('go').onclick = () => viewFunFact(pi, 0, funRotate(p.facts, funSeen(pi), 4));
-  el('bk').onclick = p.grp === 'science' ? viewSciencePicker : viewHome;
+  el('bk').onclick = p.subject === 'science' ? viewSciencePicker : p.subject === 'history' ? viewHistoryPicker : viewHome;
 }
 
-// science topics appropriate to the child's year (±1 year so there's always content)
-function sciencePacksFor() {
-  const yr = (state.child && state.child.year) || 4;
-  const all = PACKS.map((p, i) => ({ p, i })).filter((x) => x.p.grp === 'science');
-  const near = all.filter(({ p }) => !p.years || p.years.some((y) => Math.abs(y - yr) <= 1));
-  return near.length ? near : all;
-}
-
-// science topic picker (one tap → that unit's facts + questions)
-function viewSciencePicker() {
-  const entries = sciencePacksFor();
+// Exact-year topic picker. No +/-1 fallback and no untagged pack leakage.
+function viewPackPicker(subject) {
+  if (!mixDoneToday(state) || extrasRemaining(state) <= 0) { viewHome(); return; }
+  const entries = packsForYear((state.child && state.child.year) || 4, subject);
+  const meta = subject === 'science' ? { emoji: '🔬', title: 'Science' } : { emoji: '🏛️', title: 'History' };
   render(`
     <div class="view" style="justify-content:center;text-align:center;gap:12px">
-      <div style="font-size:3rem">🔬</div>
-      <h1>Science</h1>
+      <div style="font-size:3rem">${meta.emoji}</div>
+      <h1>${meta.title}</h1>
       <p class="muted" style="margin-top:-6px">Pick a topic to explore</p>
-      ${entries.map(({ p, i }) => `<button class="big" data-i="${i}" style="width:100%">${p.emoji} ${esc(p.title)}<br><span style="font-size:.85rem;font-weight:400;opacity:.85">${esc(p.blurb)}</span></button>`).join('')}
+      ${entries.length ? entries.map(({ p, i }) => `<button class="big" data-i="${i}" style="width:100%">${p.emoji} ${esc(p.title)}<br><span style="font-size:.85rem;font-weight:400;opacity:.85">${esc(p.blurb)}</span></button>`).join('') : '<p class="muted">No topics for this year yet.</p>'}
       <button class="ghost" id="bk" style="max-width:200px;margin:0 auto">⬅️ Back</button>
     </div>`);
   document.querySelectorAll('[data-i]').forEach((b) => { b.onclick = () => viewFunPack(Number(b.dataset.i)); });
   el('bk').onclick = viewHome;
 }
+
+function viewSciencePicker() { viewPackPicker('science'); }
+function viewHistoryPicker() { viewPackPicker('history'); }
 
 function viewFunFact(pi, fi, facts) {
   const p = PACKS[pi];
@@ -494,7 +479,8 @@ async function viewFunDone(pi, correct, total) {
   addCoins(state, coins, 'fun', `${p.title} (${correct}/${total})`);
   const store = packStore(pi);
   state[store] = state[store] || {};
-  state[store].lastDay = new Date().toISOString().slice(0, 10); // once per day per subject group
+  state[store].lastDay = new Date().toISOString().slice(0, 10); // legacy progress marker
+  recordExtra(state, p.subject);
   await saveState(state);
   render(`
     <div class="view" style="justify-content:center;text-align:center;gap:12px">
@@ -536,33 +522,37 @@ function viewKidProgress() {
 function runMission(plan, opts = {}) {
   if (!plan.length) { viewHome(); return; }
   const t0 = Date.now();
-  const LIMIT = 10 * 60 * 1000;
+  const LIMIT = (opts.extra ? 5 : 10) * 60 * 1000;
   let i = 0, results = [], correctCount = 0;
-  const mixResults = { maths: [], spelling: [], science: [] };
+  const mixResults = { maths: [], spelling: [], science: [], history: [] };
+  // Item-level routing matters inside a mixed session: spelling must not get
+  // maths workspace controls merely because the session is labelled "mixed".
+  const currentSubject = () => opts.subject === 'mixed'
+    ? ((plan[i] && plan[i].subject) || 'maths')
+    : (opts.subject || 'maths');
   let pokeTimer = null;
 
   function over() {
     const spent = Date.now() - t0;
     if (opts.placement) {
-      if ((state.placement.queue || []).length) {
-        saveState(state);
-        viewExploreMore();
-      } else {
-        finishPlacement(state);
-        saveState(state);
-        viewPlacementDone();
-      }
+      // Three questions are enough for the first pass. Never hold the daily
+      // mix hostage while the remaining strands wait for another day.
+      finishPlacement(state);
+      saveState(state);
+      viewPlacementDone();
     } else if (opts.subject === 'mixed') {
       const fin = finishSession(state, results, 'mixed');
-      // mark included subjects as done today (session records only — coins awarded once above)
-      for (const s of ['maths', 'spelling', 'science']) {
+      // Subject rows are for the parent dashboard; coins are awarded once above.
+      for (const s of ['maths', 'spelling', 'science', 'history']) {
         if (mixResults[s].length) state.sessions.push({ t: Date.now(), correct: mixResults[s].filter(Boolean).length, total: mixResults[s].length, subject: s });
       }
+      recordMix(state, plan);
       saveState(state);
       viewDone(fin, spent);
     } else {
       if (opts.subject === 'spelling') finalizeSpellingPlacement(state, results);
       const fin = finishSession(state, results, opts.subject || 'maths');
+      if (opts.extra) recordExtra(state, opts.subject || 'maths');
       saveState(state);
       viewDone(fin, spent);
     }
@@ -575,12 +565,12 @@ function runMission(plan, opts = {}) {
   let stage = 0, hintShown = 0, hintLevels = [];
   function armNudge() {
     clearTimeout(pokeTimer);
-    const simple = opts.placement || opts.subject === 'spelling';
+    const simple = opts.placement || currentSubject() === 'spelling';
     const t = simple ? 30_000 : [20_000, 20_000, 25_000][Math.min(stage, 2)];
     pokeTimer = setTimeout(fireStage, t);
   }
   function fireStage() {
-    if (opts.placement || opts.subject === 'spelling') { const n = document.getElementById('nudge'); if (n) n.style.display = 'block'; return; }
+    if (opts.placement || currentSubject() === 'spelling') { const n = document.getElementById('nudge'); if (n) n.style.display = 'block'; return; }
     if (stage === 0) {
       stage = 1;
       const b = document.getElementById('padBtn');
@@ -639,18 +629,21 @@ function runMission(plan, opts = {}) {
         <div class="card">
           <div class="qnum">${opts.placement
             ? '🧭 Explorer'
-            : opts.subject === 'mixed' ? (p.subject === 'spelling' ? '✏️ Spelling' : p.subject === 'science' ? '🔬 Science' : '➗ Maths')
-            : opts.subject === 'spelling' ? '✏️ Spelling'
+            : currentSubject() === 'spelling' ? '✏️ Spelling'
+            : currentSubject() === 'science' ? '🔬 Science'
+            : currentSubject() === 'history' ? '🏛️ History'
+            : opts.subject === 'mixed' ? '➗ Maths'
             : mode === 'review' ? '🔁 Quick review'
             : mode === 'stretch' ? '🚀 Challenge'
             : `🆕 New stuff${maybe(GARNISH, 0.2) ? `<br><span style="color:#6d28d9">${esc(maybe(GARNISH, 1))}</span>` : ''}`}</div>
+          ${it.context ? `<div style="background:#eef2ff;border-radius:14px;padding:12px 14px;margin-bottom:12px;text-align:left"><b>Read this first</b><p style="margin:6px 0 0;line-height:1.45">${esc(it.context)}</p></div>` : ''}
           <div class="qtext" id="qt">${fmt(it.stem)}</div>
           <div id="wscap" style="display:none;margin-top:10px;background:#fef3c7;border-radius:12px;padding:8px 12px;font-size:.95rem;color:#4338ca">
             ✏️ Try writing the first bit down — like the first part of the sum — so you don't have to hold it in your head
           </div>
           <div class="row" style="gap:8px;margin-top:10px;flex-wrap:wrap">
-            <button class="ghost" id="spk" style="font-size:.95rem;padding:8px 14px">🔊 ${opts.subject === 'spelling' ? 'Hear the word' : 'Read it'}</button>
-            ${opts.subject === 'spelling' ? '' : '<button class="ghost" id="padBtn" style="font-size:.95rem;padding:8px 14px">✏️ Working out</button>'}
+            <button class="ghost" id="spk" style="font-size:.95rem;padding:8px 14px">🔊 ${currentSubject() === 'spelling' ? 'Hear the word' : 'Read it'}</button>
+            ${currentSubject() === 'spelling' ? '' : '<button class="ghost" id="padBtn" style="font-size:.95rem;padding:8px 14px">✏️ Working out</button>'}
             <button class="ghost" id="hintBtn" style="font-size:.95rem;padding:8px 14px">💡 Help</button>
             ${opts.placement ? '<button class="ghost" id="skip" style="font-size:.95rem;padding:8px 14px">🤔 Not sure yet</button>' : ''}
           </div>
@@ -664,14 +657,18 @@ function runMission(plan, opts = {}) {
           <div id="nudge" style="display:none;margin-top:12px;background:#fef3c7;border-radius:14px;padding:10px 14px;font-size:1rem">
             ${opts.placement
               ? 'Take your time 🙂 — try ✏️ <b>working out</b> or 💡 <b>help</b> — or tap <b>Not sure yet</b> to move on!'
-              : opts.subject === 'spelling'
+              : currentSubject() === 'spelling'
                 ? 'Take your time 🙂 — tap 🔊 to hear the word again, or 💡 for a hint!'
                 : 'Stuck? Try ✏️ or 💡 — or take your best guess, wrong answers help too! 🙂'}
           </div>
           <div id="ansarea"></div>
         </div>
       </div>`);
-    el('spk').onclick = () => { armNudge(); speak(speakable(it.speak || it.stem)); };
+    el('spk').onclick = () => {
+      armNudge();
+      const read = it.speak || `${it.context ? `${it.context} ` : ''}${it.stem}`;
+      speak(speakable(read));
+    };
     if (el('skip')) el('skip').onclick = () => { armNudge(); grade(false, null, true); };
     wireScratchpad(it);
     wireHints();
@@ -844,8 +841,8 @@ function runMission(plan, opts = {}) {
     if (subj === 'spelling') {
       if (opts.subject !== 'mixed') { results.push(ok); if (ok) correctCount++; }
       recordSpellingResult(state, p, ok);
-    } else if (subj === 'science') {
-      // science items in the mix: nothing to record beyond the session result
+    } else if (subj === 'science' || subj === 'history') {
+      // Pack items in the mix: nothing to record beyond the session result
     } else if (opts.placement) {
       // one probe per strand per day — level check spread over the first days
       if (p.mode === 'probe') probeOutcome(state, p.strand, ok);
@@ -882,12 +879,12 @@ function viewPlacementDone() {
   render(`
     <div class="view" style="justify-content:center;text-align:center;gap:12px">
       <div style="font-size:3.5rem">🎯</div>
-      <h1>Found your level, ${esc(state.child.name)}!</h1>
-      <p class="muted">We'll start here and go at your pace. You earned 🪙 ${state.coins} coins for the explore!</p>
+      <h1>Nice exploring, ${esc(state.child.name)}!</h1>
+      <p class="muted">Your Magic Mix is ready. We’ll keep finding your level as you play. You earned 🪙 ${state.coins} coins for the explore!</p>
       <div class="card">${sum.rows.map((r) => `<div class="row spread" style="padding:6px 0"><span>${r.emoji} ${esc(r.frontier)}</span></div>`).join('')}</div>
-      <button class="big" id="home" style="width:100%">Let's play!</button>
+      <button class="big" id="home" style="width:100%">🎲 Start my Magic Mix</button>
     </div>`);
-  el('home').onclick = viewHome;
+  el('home').onclick = () => runMission(buildMixedSession(state), { subject: 'mixed' });
 }
 
 function viewDone(fin, spent) {
@@ -922,6 +919,7 @@ function viewParentGate(after) {
 }
 
 function viewParent() {
+  normalizeDailyState(state);
   const s = parentSummary(state);
   render(`
     <div class="view">
@@ -942,8 +940,9 @@ function viewParent() {
       <h3 style="margin:8px 0 4px">Recent sessions</h3>
       <table class="pw">${s.sessions.slice(-7).reverse().map((x) => `<tr><td>${new Date(x.t).toLocaleDateString('en-GB', { weekday: 'short', day: 'numeric', month: 'short' })}</td><td>${x.correct}/${x.total}</td><td>${Math.round(100 * x.correct / x.total)}%</td></tr>`).join('') || '<tr><td class="muted">none yet</td></tr>'}</table>
       <p class="muted" style="font-size:.85rem">Prototype note: this summary, plus coins and streaks, is the stub of the milestone-ledger rewards layer. The maths engine (what's mastered, what's due, what's next) is deliberate and fully local — no AI runs during practice.</p>
-      <p class="muted" style="font-size:.8rem;margin-top:-6px">Version: <b>v0.8.0</b> (if this doesn't say v0.8.0, fully close and reopen the app twice)</p>
-      <div class="row"><button id="exp" class="ghost">Export data (JSON)</button><button id="voicetest" class="ghost">🔊 Voice check</button><button id="introbtn" class="ghost">🎩 Replay intro</button><button id="addkid" class="ghost">➕ Add a child</button><button id="bn" class="ghost">${state.settings.bonus ? 'Bonus: ON' : 'Bonus: OFF'}</button><button id="rst" class="ghost" style="color:#b91c1c">Reset</button></div>
+      <p class="muted" style="font-size:.85rem">Daily base: <b>Magic Mix</b>. After it, your child can choose optional subjects. Extras allowed today: <b>${state.settings.extrasPerDay}</b> (tap to change; 0–3).</p>
+      <p class="muted" style="font-size:.8rem;margin-top:-6px">Version: <b>v0.9.0</b> (if this doesn't say v0.9.0, fully close and reopen the app twice)</p>
+      <div class="row"><button id="exp" class="ghost">Export data (JSON)</button><button id="voicetest" class="ghost">🔊 Voice check</button><button id="introbtn" class="ghost">🎩 Replay intro</button><button id="addkid" class="ghost">➕ Add a child</button><button id="extras" class="ghost">Extras/day: ${state.settings.extrasPerDay}</button><button id="rst" class="ghost" style="color:#b91c1c">Reset</button></div>
       <button id="bk2" style="margin-top:14px">⬅️ Back</button>
     </div>`);
   el('bk2').onclick = viewHome;
@@ -961,7 +960,12 @@ function viewParent() {
     }, 400);
   };
   el('introbtn').onclick = () => viewIntro();
-  el('bn').onclick = async () => { state.settings.bonus = !state.settings.bonus; await saveState(state); viewParent(); };
+  el('extras').onclick = async () => {
+    state.settings.extrasPerDay = (state.settings.extrasPerDay + 1) % 4;
+    state.settings.bonus = state.settings.extrasPerDay > 0; // legacy export compatibility
+    await saveState(state);
+    viewParent();
+  };
   el('addkid').onclick = () => viewWelcome();
   el('rst').onclick = async () => {
     if (confirm(`Delete all progress for ${state.child.name} on this device? This cannot be undone.`)) {

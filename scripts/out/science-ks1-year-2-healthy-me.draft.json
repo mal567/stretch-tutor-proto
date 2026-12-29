@@ -1,0 +1,379 @@
+{
+  "subject": "science",
+  "year": "year-2",
+  "keyStage": "ks1",
+  "importedAt": "2026-12-29T15:23:14.246Z",
+  "licence": "OGL-3.0 (Oak National Academy)",
+  "units": [
+    {
+      "unitSlug": "healthy-me",
+      "unitTitle": "Healthy me",
+      "lessons": [
+        {
+          "lessonSlug": "different-amounts-of-food",
+          "lessonTitle": "Different amounts of food",
+          "items": [
+            {
+              "q": "How can foods like meat, fish and soya help our bodies?",
+              "options": [
+                "they help our teeth to stay healthy",
+                "they help our bones stay healthy",
+                "they help our bodies to grow"
+              ],
+              "a": 2,
+              "lesson": "different-amounts-of-food"
+            },
+            {
+              "q": "How does drinking milk help a human's body?",
+              "options": [
+                "Drinking milk is a way of exercising.",
+                "Drinking milk can help to keep a human's bones and teeth healthy.",
+                "Drinking milk is good personal hygiene."
+              ],
+              "a": 1,
+              "lesson": "different-amounts-of-food"
+            },
+            {
+              "q": "Which of these will help a human to be more healthy?",
+              "options": [
+                "making the right choices about the food they eat",
+                "eating the same foods every day",
+                "eating more foods that contain lots of sugar"
+              ],
+              "a": 0,
+              "lesson": "different-amounts-of-food"
+            },
+            {
+              "q": "Which of these foods should a human eat often?",
+              "options": [
+                "cake, chips and pizza",
+                "sweets, chocolate and biscuits",
+                "tomatoes, soya and carrots"
+              ],
+              "a": 2,
+              "lesson": "different-amounts-of-food"
+            },
+            {
+              "q": "Why is it important for humans to eat different types of food?",
+              "options": [
+                "Different types of food can help a human's body in different ways.",
+                "Humans like eating different types of food.",
+                "Humans eat different foods at different times of the day."
+              ],
+              "a": 0,
+              "lesson": "different-amounts-of-food"
+            },
+            {
+              "q": "Humans should eat different types of food because ...",
+              "options": [
+                "different types of food help our bodies in different ways.",
+                "humans like different types of food.",
+                "different types of food taste nice."
+              ],
+              "a": 0,
+              "lesson": "different-amounts-of-food"
+            },
+            {
+              "q": "What is a portion?",
+              "options": [
+                "A portion is the amount of food a human eats.",
+                "A portion is a healthy food.",
+                "A portion is a type of food."
+              ],
+              "a": 0,
+              "lesson": "different-amounts-of-food"
+            },
+            {
+              "q": "Which of these can help a human to plan how much of each type of food to eat?",
+              "options": [
+                "sorting hoops",
+                "a triangle",
+                "a ruler"
+              ],
+              "a": 1,
+              "lesson": "different-amounts-of-food"
+            },
+            {
+              "q": "What should make up the largest portion of a human's meal?",
+              "options": [
+                "milk and dairy",
+                "fruit and vegetables",
+                "foods that have a lot of fats and sugars"
+              ],
+              "a": 1,
+              "lesson": "different-amounts-of-food"
+            },
+            {
+              "q": "What type of food is missing from this food triangle?",
+              "options": [
+                "fruit and vegetables",
+                "foods with a lot of fat or sugar",
+                "meat, fish, eggs and beans"
+              ],
+              "a": 0,
+              "lesson": "different-amounts-of-food"
+            }
+          ]
+        },
+        {
+          "lessonSlug": "washing-hands",
+          "lessonTitle": "Washing hands",
+          "items": [
+            {
+              "q": "Which group of animals do humans belong to?",
+              "options": [
+                "fish",
+                "mammal",
+                "insect"
+              ],
+              "a": 1,
+              "lesson": "washing-hands"
+            },
+            {
+              "q": "Which part of the body helps to digest the food that we eat?",
+              "options": [
+                "stomach",
+                "heart",
+                "brain"
+              ],
+              "a": 0,
+              "lesson": "washing-hands"
+            },
+            {
+              "q": "Why do humans have senses?",
+              "options": [
+                "To explore the world around them and warn them of dangers.",
+                "To be able to to breathe.",
+                "To help them to grow."
+              ],
+              "a": 0,
+              "lesson": "washing-hands"
+            },
+            {
+              "q": "Why is it important for humans to live a healthy life?",
+              "options": [
+                "To be happy and well.",
+                "To grow taller.",
+                "To be very fit."
+              ],
+              "a": 0,
+              "lesson": "washing-hands"
+            },
+            {
+              "q": "Which of these is a way to have good personal hygiene?",
+              "options": [
+                "playing football",
+                "reading a book",
+                "having a bath"
+              ],
+              "a": 2,
+              "lesson": "washing-hands"
+            },
+            {
+              "q": "What do we use to wash our hands?",
+              "options": [
+                "toothpaste and toothbrush",
+                "shampoo and conditioner",
+                "soap and water"
+              ],
+              "a": 1,
+              "lesson": "washing-hands"
+            },
+            {
+              "q": "Why are germs spread so easily by humans?",
+              "options": [
+                "Humans want to eat well.",
+                "Humans like to keep fit.",
+                "Humans touch lots of different things."
+              ],
+              "a": 2,
+              "lesson": "washing-hands"
+            },
+            {
+              "q": "Why do scientists want to prevent germs from spreading?",
+              "options": [
+                "Some germs can make people unwell.",
+                "There are already too many germs.",
+                "Germs are too small."
+              ],
+              "a": 0,
+              "lesson": "washing-hands"
+            },
+            {
+              "q": "Which action do you recommend to prevent the spread of germs?",
+              "options": [
+                "hand washing",
+                "hand drying",
+                "hand shaking"
+              ],
+              "a": 0,
+              "lesson": "washing-hands"
+            }
+          ]
+        },
+        {
+          "lessonSlug": "food-scientists",
+          "lessonTitle": "Food scientists",
+          "items": [
+            {
+              "q": "Why is food important for humans?",
+              "options": [
+                "Food makes people happy.",
+                "Food gives humans energy and helps them to stay alive.",
+                "Food makes us thirsty so we drink more water."
+              ],
+              "a": 1,
+              "lesson": "food-scientists"
+            },
+            {
+              "q": "What is an amount?",
+              "options": [
+                "An amount is a type of fruit.",
+                "An amount is a big hill.",
+                "An amount is how much of something there is."
+              ],
+              "a": 2,
+              "lesson": "food-scientists"
+            },
+            {
+              "q": "This food triangle shows that the largest portion of food that humans should eat is ...",
+              "options": [
+                "milk and dairy.",
+                "foods with a lot of fats or sugar.",
+                "fruit and vegetables."
+              ],
+              "a": 2,
+              "lesson": "food-scientists"
+            },
+            {
+              "q": "This food triangle shows that the smallest portion of food that humans should eat is ...",
+              "options": [
+                "meat, fish, eggs and beans.",
+                "foods with a lot of fats or sugar.",
+                "milk and dairy."
+              ],
+              "a": 1,
+              "lesson": "food-scientists"
+            },
+            {
+              "q": "Why is it important for humans to eat the right amounts of different foods?",
+              "options": [
+                "To eat a healthy diet.",
+                "To eat the foods that they like.",
+                "To eat the same amount of different foods."
+              ],
+              "a": 0,
+              "lesson": "food-scientists"
+            },
+            {
+              "q": "What skill do nutritionists use when they look closely at foods?",
+              "options": [
+                "observation",
+                "comparing",
+                "sorting"
+              ],
+              "a": 0,
+              "lesson": "food-scientists"
+            },
+            {
+              "q": "How do nutritionists find out more about food?",
+              "options": [
+                "They test it.",
+                "They write about it.",
+                "They draw it."
+              ],
+              "a": 0,
+              "lesson": "food-scientists"
+            },
+            {
+              "q": "What do we call the information that we learn from a test?",
+              "options": [
+                "observing",
+                "results",
+                "equipment"
+              ],
+              "a": 1,
+              "lesson": "food-scientists"
+            },
+            {
+              "q": "What do nutritionists do with the results of their tests?",
+              "options": [
+                "They write them down and keep them secret.",
+                "They share them with their friends.",
+                "They share them with food companies and schools."
+              ],
+              "a": 2,
+              "lesson": "food-scientists"
+            }
+          ]
+        },
+        {
+          "lessonSlug": "different-types-of-food",
+          "lessonTitle": "Different types of food",
+          "items": [
+            {
+              "q": "What does exercise do to your muscles?",
+              "options": [
+                "It makes them stay clean.",
+                "It makes them stronger.",
+                "It makes them smell."
+              ],
+              "a": 1,
+              "lesson": "different-types-of-food"
+            },
+            {
+              "q": "Exercise is important because ...",
+              "options": [
+                "it helps a human to stay healthy.",
+                "it helps a human to grow.",
+                "it helps a human to have muscles."
+              ],
+              "a": 0,
+              "lesson": "different-types-of-food"
+            },
+            {
+              "q": "How do foods such as meat, fish and soya help our bodies?",
+              "options": [
+                "They are vegetables that keep our bodies healthy.",
+                "They help to keep our bones and teeth healthy.",
+                "They help our bodies to grow and repair."
+              ],
+              "a": 2,
+              "lesson": "different-types-of-food"
+            },
+            {
+              "q": "Sweets contain a lot of ...",
+              "options": [
+                "protein.",
+                "dairy.",
+                "sugar."
+              ],
+              "a": 2,
+              "lesson": "different-types-of-food"
+            },
+            {
+              "q": "Making the right choices about the food we eat can help humans to be more ...",
+              "options": [
+                "healthy.",
+                "fit.",
+                "clean."
+              ],
+              "a": 0,
+              "lesson": "different-types-of-food"
+            },
+            {
+              "q": "When scientists put foods into different groups, which science skill are they using?",
+              "options": [
+                "sorting",
+                "predicting",
+                "testing"
+              ],
+              "a": 0,
+              "lesson": "different-types-of-food"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

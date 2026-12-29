@@ -1,0 +1,584 @@
+{
+  "subject": "science",
+  "year": "year-1",
+  "keyStage": "ks1",
+  "importedAt": "2026-12-29T15:22:47.942Z",
+  "licence": "OGL-3.0 (Oak National Academy)",
+  "units": [
+    {
+      "unitSlug": "human-body-parts",
+      "unitTitle": "Human body parts",
+      "lessons": [
+        {
+          "lessonSlug": "body-parts-on-the-inside",
+          "lessonTitle": "Body parts on the inside",
+          "items": [
+            {
+              "q": "Which of these is a human body part?",
+              "options": [
+                "human",
+                "mammal",
+                "dress",
+                "leg"
+              ],
+              "a": 3,
+              "lesson": "body-parts-on-the-inside"
+            },
+            {
+              "q": "Which of these is a human body part?",
+              "options": [
+                "tail",
+                "claw",
+                "elbow"
+              ],
+              "a": 2,
+              "lesson": "body-parts-on-the-inside"
+            },
+            {
+              "q": "What job do the ears do?",
+              "options": [
+                "Ears help humans see.",
+                "Ears help humans hear.",
+                "Ears help humans draw."
+              ],
+              "a": 1,
+              "lesson": "body-parts-on-the-inside"
+            },
+            {
+              "q": "Izzy wants to record different body parts. How could she do this?",
+              "options": [
+                "She could count them.",
+                "She could read a book about body parts.",
+                "She could draw and label them."
+              ],
+              "a": 2,
+              "lesson": "body-parts-on-the-inside"
+            },
+            {
+              "q": "The human body is made up of lots of different parts. Which of these is a body part?",
+              "options": [
+                "an elbow",
+                "a child",
+                "a mammal"
+              ],
+              "a": 0,
+              "lesson": "body-parts-on-the-inside"
+            },
+            {
+              "q": "Which of these is true?",
+              "options": [
+                "Humans only have body parts on the inside of their bodies.",
+                "Humans have body parts on the outside and the inside of their bodies.",
+                "Humans only have body parts on the outside of their bodies."
+              ],
+              "a": 1,
+              "lesson": "body-parts-on-the-inside"
+            },
+            {
+              "q": "Which of these is a body part that is inside a human's body?",
+              "options": [
+                "lungs",
+                "ears",
+                "hands",
+                "feet"
+              ],
+              "a": 0,
+              "lesson": "body-parts-on-the-inside"
+            },
+            {
+              "q": "How can scientists record different body parts?",
+              "options": [
+                "By testing them.",
+                "By reading about them.",
+                "By drawing and labelling them."
+              ],
+              "a": 2,
+              "lesson": "body-parts-on-the-inside"
+            },
+            {
+              "q": "Which body part helps humans to think?",
+              "options": [
+                "a brain",
+                "lungs",
+                "a heart"
+              ],
+              "a": 0,
+              "lesson": "body-parts-on-the-inside"
+            },
+            {
+              "q": "What is the job of a human's lungs?",
+              "options": [
+                "To help a human breathe.",
+                "To help a human walk.",
+                "To help a human think."
+              ],
+              "a": 0,
+              "lesson": "body-parts-on-the-inside"
+            }
+          ]
+        },
+        {
+          "lessonSlug": "body-parts-on-the-outside",
+          "lessonTitle": "Body parts on the outside",
+          "items": [
+            {
+              "q": "Which of these is an animal?",
+              "options": [
+                "a dandelion",
+                "a human",
+                "a beech tree"
+              ],
+              "a": 1,
+              "lesson": "body-parts-on-the-outside"
+            },
+            {
+              "q": "Which of these is the name of an animal group?",
+              "options": [
+                "mammals",
+                "humans",
+                "camels"
+              ],
+              "a": 0,
+              "lesson": "body-parts-on-the-outside"
+            },
+            {
+              "q": "Which of these are features of fish?",
+              "options": [
+                "feathers and a beak",
+                "scales and a tail",
+                "fur and a tail"
+              ],
+              "a": 1,
+              "lesson": "body-parts-on-the-outside"
+            },
+            {
+              "q": "Which group of animals is a duck from?",
+              "options": [
+                "bird",
+                "reptile",
+                "mammal"
+              ],
+              "a": 0,
+              "lesson": "body-parts-on-the-outside"
+            },
+            {
+              "q": "Which of these statements is true?",
+              "options": [
+                "The human body is one body part.",
+                "The human body has two body parts which are a head and a body.",
+                "The human body is made up of lots of different body parts."
+              ],
+              "a": 2,
+              "lesson": "body-parts-on-the-outside"
+            },
+            {
+              "q": "Which of these is a human body part?",
+              "options": [
+                "an arm",
+                "a fin",
+                "a wing"
+              ],
+              "a": 0,
+              "lesson": "body-parts-on-the-outside"
+            },
+            {
+              "q": "Which of these is a human body part?",
+              "options": [
+                "a reptile",
+                "an ankle",
+                "a mammal"
+              ],
+              "a": 1,
+              "lesson": "body-parts-on-the-outside"
+            },
+            {
+              "q": "Which body part helps humans to draw?",
+              "options": [
+                "ear",
+                "back",
+                "hand"
+              ],
+              "a": 2,
+              "lesson": "body-parts-on-the-outside"
+            },
+            {
+              "q": "What job do the eyes do?",
+              "options": [
+                "Eyes help humans to hear.",
+                "Eyes help humans to see.",
+                "Eyes help humans to smell."
+              ],
+              "a": 1,
+              "lesson": "body-parts-on-the-outside"
+            },
+            {
+              "q": "Which skill do scientists use when they record human body parts?",
+              "options": [
+                "labelling",
+                "measuring",
+                "sorting"
+              ],
+              "a": 0,
+              "lesson": "body-parts-on-the-outside"
+            }
+          ]
+        },
+        {
+          "lessonSlug": "body-parts-for-our-senses",
+          "lessonTitle": "Body parts for our senses",
+          "items": [
+            {
+              "q": "Which of these is a body part?",
+              "options": [
+                "an adult",
+                "a hand",
+                "a human"
+              ],
+              "a": 1,
+              "lesson": "body-parts-for-our-senses"
+            },
+            {
+              "q": "Which of these is a body part that is inside a human?",
+              "options": [
+                "leg",
+                "neck",
+                "brain"
+              ],
+              "a": 2,
+              "lesson": "body-parts-for-our-senses"
+            },
+            {
+              "q": "Which of these body parts pumps blood around a human's body?",
+              "options": [
+                "heart",
+                "brain",
+                "stomach"
+              ],
+              "a": 0,
+              "lesson": "body-parts-for-our-senses"
+            },
+            {
+              "q": "What science skills do we use when we draw and label different body parts?",
+              "options": [
+                "measuring",
+                "recording",
+                "testing"
+              ],
+              "a": 1,
+              "lesson": "body-parts-for-our-senses"
+            },
+            {
+              "q": "Which sense do humans use their eyes for?",
+              "options": [
+                "hearing",
+                "smelling",
+                "seeing"
+              ],
+              "a": 2,
+              "lesson": "body-parts-for-our-senses"
+            },
+            {
+              "q": "Which body part do humans use for hearing?",
+              "options": [
+                "ears",
+                "skin",
+                "tongue"
+              ],
+              "a": 0,
+              "lesson": "body-parts-for-our-senses"
+            },
+            {
+              "q": "Which sense do humans use their tongue for?",
+              "options": [
+                "touching",
+                "tasting",
+                "smelling"
+              ],
+              "a": 1,
+              "lesson": "body-parts-for-our-senses"
+            },
+            {
+              "q": "Which sense do humans use their skin for?",
+              "options": [
+                "smelling",
+                "touching",
+                "seeing"
+              ],
+              "a": 1,
+              "lesson": "body-parts-for-our-senses"
+            }
+          ]
+        },
+        {
+          "lessonSlug": "humans-are-animals",
+          "lessonTitle": "Humans are animals",
+          "items": [
+            {
+              "q": "Which three things do animals need to stay alive?",
+              "options": [
+                "food, water and toys",
+                "food, water and air",
+                "friends, water and air"
+              ],
+              "a": 1,
+              "lesson": "humans-are-animals"
+            },
+            {
+              "q": "What are the features of an animal?",
+              "options": [
+                "where it lives",
+                "its structure or what it looks like",
+                "what it eats"
+              ],
+              "a": 1,
+              "lesson": "humans-are-animals"
+            },
+            {
+              "q": "Lucas looks at the features of different animals and sorts them. Which skill is he using?",
+              "options": [
+                "researching",
+                "grouping",
+                "counting"
+              ],
+              "a": 1,
+              "lesson": "humans-are-animals"
+            },
+            {
+              "q": "Humans belong to which animal group?",
+              "options": [
+                "mammals",
+                "reptiles",
+                "fish"
+              ],
+              "a": 0,
+              "lesson": "humans-are-animals"
+            },
+            {
+              "q": "Which of these are groups of animals?",
+              "options": [
+                "insects, ants and bees",
+                "insects, humans and plants",
+                "insects, reptiles and birds"
+              ],
+              "a": 2,
+              "lesson": "humans-are-animals"
+            },
+            {
+              "q": "What is a feature of mammals?",
+              "options": [
+                "A mammal has hair on their body.",
+                "A mammal has wings and feathers.",
+                "A mammal has fins and gills."
+              ],
+              "a": 0,
+              "lesson": "humans-are-animals"
+            }
+          ]
+        },
+        {
+          "lessonSlug": "more-about-taste-and-touch",
+          "lessonTitle": "More about taste and touch",
+          "items": [
+            {
+              "q": "Which of these is a sense?",
+              "options": [
+                "sight",
+                "ears",
+                "nose"
+              ],
+              "a": 0,
+              "lesson": "more-about-taste-and-touch"
+            },
+            {
+              "q": "What does a human's nose help them to do?",
+              "options": [
+                "smell",
+                "see",
+                "listen"
+              ],
+              "a": 0,
+              "lesson": "more-about-taste-and-touch"
+            },
+            {
+              "q": "Which body part helps a human to sense sounds?",
+              "options": [
+                "ears",
+                "nose",
+                "eyes"
+              ],
+              "a": 0,
+              "lesson": "more-about-taste-and-touch"
+            },
+            {
+              "q": "Which sense does a human use to see smoke from a fire?",
+              "options": [
+                "hearing",
+                "sight",
+                "smell"
+              ],
+              "a": 1,
+              "lesson": "more-about-taste-and-touch"
+            },
+            {
+              "q": "When we compare things, we look at what is the same and what is __________.",
+              "options": [
+                "big",
+                "new",
+                "different",
+                "green"
+              ],
+              "a": 2,
+              "lesson": "more-about-taste-and-touch"
+            },
+            {
+              "q": "Which body part do humans use to taste food?",
+              "options": [
+                "eyes",
+                "nose",
+                "tongue"
+              ],
+              "a": 2,
+              "lesson": "more-about-taste-and-touch"
+            },
+            {
+              "q": "Which body part do humans use for the sense of touch?",
+              "options": [
+                "heart",
+                "lungs",
+                "skin"
+              ],
+              "a": 2,
+              "lesson": "more-about-taste-and-touch"
+            },
+            {
+              "q": "Which of these is a human sense?",
+              "options": [
+                "sight",
+                "skin",
+                "nose"
+              ],
+              "a": 0,
+              "lesson": "more-about-taste-and-touch"
+            },
+            {
+              "q": "Andeep wears an eye mask and puts his hand into a feely box. Which sense is he using?",
+              "options": [
+                "taste",
+                "touch",
+                "sight"
+              ],
+              "a": 1,
+              "lesson": "more-about-taste-and-touch"
+            },
+            {
+              "q": "Why do humans have senses?",
+              "options": [
+                "so they can draw pictures",
+                "so they can run fast",
+                "so they can explore the world around them"
+              ],
+              "a": 2,
+              "lesson": "more-about-taste-and-touch"
+            }
+          ]
+        },
+        {
+          "lessonSlug": "more-about-sight-smell-and-sound",
+          "lessonTitle": "More about sight, smell and sound",
+          "items": [
+            {
+              "q": "Which body part do humans use for seeing?",
+              "options": [
+                "eyes",
+                "nose",
+                "ears"
+              ],
+              "a": 0,
+              "lesson": "more-about-sight-smell-and-sound"
+            },
+            {
+              "q": "Which sense do humans use their ears for?",
+              "options": [
+                "hearing",
+                "smelling",
+                "touching"
+              ],
+              "a": 0,
+              "lesson": "more-about-sight-smell-and-sound"
+            },
+            {
+              "q": "Which body part do humans use for tasting?",
+              "options": [
+                "skin",
+                "tongue",
+                "nose"
+              ],
+              "a": 1,
+              "lesson": "more-about-sight-smell-and-sound"
+            },
+            {
+              "q": "Which sense do humans use their nose for?",
+              "options": [
+                "touching",
+                "smelling",
+                "seeing"
+              ],
+              "a": 1,
+              "lesson": "more-about-sight-smell-and-sound"
+            },
+            {
+              "q": "Which of these is a sense?",
+              "options": [
+                "ears",
+                "smell",
+                "tongue"
+              ],
+              "a": 1,
+              "lesson": "more-about-sight-smell-and-sound"
+            },
+            {
+              "q": "What do humans use their sense of sight to do?",
+              "options": [
+                "taste food",
+                "hear sounds",
+                "see things"
+              ],
+              "a": 2,
+              "lesson": "more-about-sight-smell-and-sound"
+            },
+            {
+              "q": "When we identify something, what do we do?",
+              "options": [
+                "We count it.",
+                "We test it.",
+                "We name it."
+              ],
+              "a": 2,
+              "lesson": "more-about-sight-smell-and-sound"
+            },
+            {
+              "q": "Which sense does a human use to listen to the siren of an ambulance?",
+              "options": [
+                "sight",
+                "smell",
+                "hearing"
+              ],
+              "a": 2,
+              "lesson": "more-about-sight-smell-and-sound"
+            },
+            {
+              "q": "When we ask what is the same and what is different, which skill are we using?",
+              "options": [
+                "testing",
+                "measuring",
+                "comparing"
+              ],
+              "a": 2,
+              "lesson": "more-about-sight-smell-and-sound"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

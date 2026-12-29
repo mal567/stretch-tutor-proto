@@ -1,0 +1,324 @@
+{
+  "subject": "history",
+  "year": "year-1",
+  "keyStage": "ks1",
+  "importedAt": "2026-12-29T15:23:40.649Z",
+  "licence": "OGL-3.0 (Oak National Academy)",
+  "units": [
+    {
+      "unitSlug": "changes-within-living-memory-what-changed-during-elizabeth-iis-lifetime",
+      "unitTitle": "Changes within living memory: what changed during Elizabeth II's lifetime?",
+      "lessons": [
+        {
+          "lessonSlug": "saying-goodbye-and-remembering-a-reign",
+          "lessonTitle": "Saying goodbye and remembering a reign",
+          "items": [
+            {
+              "q": "What sort of parties did Elizabeth throw at Buckingham Palace for people who helped their local communites?",
+              "options": [
+                "house parties",
+                "roller discos",
+                "garden parties",
+                "silent discos"
+              ],
+              "a": 2,
+              "lesson": "saying-goodbye-and-remembering-a-reign"
+            },
+            {
+              "q": "What famous building did Elizabeth open when she visited Australia?",
+              "options": [
+                "Three Gorges Dam",
+                "Golden Gate Bridge",
+                "Sydney Opera House",
+                "Eiffel Tower"
+              ],
+              "a": 2,
+              "lesson": "saying-goodbye-and-remembering-a-reign"
+            },
+            {
+              "q": "What does 'charity' mean?",
+              "options": [
+                "helping others",
+                "helping yourself",
+                "hurting yourself",
+                "hurting others"
+              ],
+              "a": 0,
+              "lesson": "saying-goodbye-and-remembering-a-reign"
+            },
+            {
+              "q": "When did Queen Elizabeth II die?",
+              "options": [
+                "December 256",
+                "October 3222",
+                "September 2022",
+                "November 1902"
+              ],
+              "a": 2,
+              "lesson": "saying-goodbye-and-remembering-a-reign"
+            },
+            {
+              "q": "Where was Elizabeth's state funeral held?",
+              "options": [
+                "Cardiff",
+                "Belfast",
+                "Edinburgh",
+                "London"
+              ],
+              "a": 3,
+              "lesson": "saying-goodbye-and-remembering-a-reign"
+            },
+            {
+              "q": "How was the next king, Charles III, related to Elizabeth?",
+              "options": [
+                "he was her uncle",
+                "he was her son",
+                "he was her brother",
+                "he was her nephew"
+              ],
+              "a": 1,
+              "lesson": "saying-goodbye-and-remembering-a-reign"
+            }
+          ]
+        },
+        {
+          "lessonSlug": "the-queens-clothes-tell-a-story",
+          "lessonTitle": "The queen’s clothes tell a story",
+          "items": [
+            {
+              "q": "Why did Elizabeth become queen in 1952?",
+              "options": [
+                "People voted for her to become queen.",
+                "She won a competition to become queen.",
+                "The previous king died and she was next in line."
+              ],
+              "a": 2,
+              "lesson": "the-queens-clothes-tell-a-story"
+            },
+            {
+              "q": "Where did Elizabeth's coronation ceremony take place?",
+              "options": [
+                "the minster in York",
+                "Westminster Abbey in London",
+                "the cathedral in Winchester"
+              ],
+              "a": 1,
+              "lesson": "the-queens-clothes-tell-a-story"
+            },
+            {
+              "q": "How did many people watch Elizabeth's coronation?",
+              "options": [
+                "Many people bought a TV and watched the coronation with their family.",
+                "Lots of people watched the coronation on their computers.",
+                "Most people travelled to London to watch the coronation in person."
+              ],
+              "a": 0,
+              "lesson": "the-queens-clothes-tell-a-story"
+            },
+            {
+              "q": "Why did Elizabeth wear red and white when she visited Canada?",
+              "options": [
+                "These are the colours of Canada's flag - Elizabeth was showing respect.",
+                "Elizabeth wanted clothes that would match her shoes and purse.",
+                "Elizabeth had no choice, someone else picked out her clothes for her."
+              ],
+              "a": 0,
+              "lesson": "the-queens-clothes-tell-a-story"
+            },
+            {
+              "q": "Why did Elizabeth wear special colours when visiting Commonwealth countries?",
+              "options": [
+                "because those countries made her wear them",
+                "to match the weather",
+                "to show respect for those countries"
+              ],
+              "a": 2,
+              "lesson": "the-queens-clothes-tell-a-story"
+            },
+            {
+              "q": "What happens in Parliament?",
+              "options": [
+                "queens decide what new laws will be created",
+                "the leaders of the country meet to make new laws",
+                "judges decide who has broken the law"
+              ],
+              "a": 1,
+              "lesson": "the-queens-clothes-tell-a-story"
+            },
+            {
+              "q": "Was Elizabeth just the Queen of the United Kingdom?",
+              "options": [
+                "No, she was also the Queen of many Commonwealth countries.",
+                "Yes, she was just the Queen of the United Kingdom.",
+                "No, she was not the Queen of the United Kingdom."
+              ],
+              "a": 0,
+              "lesson": "the-queens-clothes-tell-a-story"
+            }
+          ]
+        },
+        {
+          "lessonSlug": "a-princess-in-wartime-britain",
+          "lessonTitle": "A princess in wartime Britain",
+          "items": [
+            {
+              "q": "Your great-grandparents were children ...",
+              "options": [
+                "in the future",
+                "now",
+                "long ago"
+              ],
+              "a": 2,
+              "lesson": "a-princess-in-wartime-britain"
+            },
+            {
+              "q": "Imagine a family. This family contains a baby, a mother, a father and a grandmother. Who is the youngest person?",
+              "options": [
+                "the father",
+                "the mother",
+                "the baby",
+                "the grandmother"
+              ],
+              "a": 2,
+              "lesson": "a-princess-in-wartime-britain"
+            },
+            {
+              "q": "Which family was Elizabeth born into?",
+              "options": [
+                "the policeman's family",
+                "the royal family",
+                "the doctor's family"
+              ],
+              "a": 1,
+              "lesson": "a-princess-in-wartime-britain"
+            },
+            {
+              "q": "What activities did Elizabeth like to do when she was a child?",
+              "options": [
+                "dancing and riding horses",
+                "archery and painting",
+                "climbing and skateboarding"
+              ],
+              "a": 0,
+              "lesson": "a-princess-in-wartime-britain"
+            },
+            {
+              "q": "Did Princess Elizabeth fight during World War II?",
+              "options": [
+                "Yes - she joined the Royal Air Force as a pilot.",
+                "Yes - she joined the Army as a soldier.",
+                "No - she was sent to a safer country during the war.",
+                "No - she did join the Army but worked as a ambulance driver."
+              ],
+              "a": 3,
+              "lesson": "a-princess-in-wartime-britain"
+            }
+          ]
+        },
+        {
+          "lessonSlug": "the-princess-who-spoke-to-the-nation",
+          "lessonTitle": "The princess who spoke to the nation",
+          "items": [
+            {
+              "q": "What happened to Elizabeth's home, Buckingham Palace, during World War II?",
+              "options": [
+                "It was used by the Army.",
+                "It was bombed.",
+                "It was used by people who had lost their homes."
+              ],
+              "a": 1,
+              "lesson": "the-princess-who-spoke-to-the-nation"
+            },
+            {
+              "q": "Why were children evacuated from cities at the beginning of World War II?",
+              "options": [
+                "It was dangerous in the cities as they might be bombed.",
+                "There wasn't enough food to feed everyone in the cities.",
+                "Children could have more fun in the countryside."
+              ],
+              "a": 0,
+              "lesson": "the-princess-who-spoke-to-the-nation"
+            },
+            {
+              "q": "How old was Princess Elizabeth when she delivered her first radio broadcast?",
+              "options": [
+                "14",
+                "44",
+                "4"
+              ],
+              "a": 0,
+              "lesson": "the-princess-who-spoke-to-the-nation"
+            },
+            {
+              "q": "How did Elizabeth's radio broadcast help evacuee children feel better?",
+              "options": [
+                "It made them feel cared for and safer.",
+                "She told them that the war was over.",
+                "Elizabeth sang a happy song for everyone."
+              ],
+              "a": 0,
+              "lesson": "the-princess-who-spoke-to-the-nation"
+            }
+          ]
+        },
+        {
+          "lessonSlug": "a-queen-of-four-nations-head-of-the-commonwealth",
+          "lessonTitle": "A queen of four nations, head of the Commonwealth",
+          "items": [
+            {
+              "q": "Where does the Trooping the Colour ceremony take place?",
+              "options": [
+                "Edinburgh",
+                "Belfast",
+                "Cardiff",
+                "London"
+              ],
+              "a": 3,
+              "lesson": "a-queen-of-four-nations-head-of-the-commonwealth"
+            },
+            {
+              "q": "What is a ceremony?",
+              "options": [
+                "a special event with important actions or rules",
+                "a special type of vehicle, like a truck",
+                "a special kind of food you eat on birthdays"
+              ],
+              "a": 0,
+              "lesson": "a-queen-of-four-nations-head-of-the-commonwealth"
+            },
+            {
+              "q": "How often did Elizabeth travel around the United Kingdom and to different countries?",
+              "options": [
+                "Lots - she was the most well-travelled king or queen in history.",
+                "Sometimes - she visited different countries in the UK every so often.",
+                "Never - she stayed at home in Buckingham Palace in London all the time."
+              ],
+              "a": 0,
+              "lesson": "a-queen-of-four-nations-head-of-the-commonwealth"
+            },
+            {
+              "q": "Why did Elizabeth travel all around the United Kingdom and Commonwealth countries?",
+              "options": [
+                "to show people that she cared about them",
+                "because she liked going on aeroplanes",
+                "to find new homes to buy"
+              ],
+              "a": 0,
+              "lesson": "a-queen-of-four-nations-head-of-the-commonwealth"
+            },
+            {
+              "q": "How much charity work was Elizabeth involved in?",
+              "options": [
+                "None - she did not give anything to charity.",
+                "Some - there were a few charities that she helped.",
+                "Lots - she supported hundreds of charities."
+              ],
+              "a": 2,
+              "lesson": "a-queen-of-four-nations-head-of-the-commonwealth"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

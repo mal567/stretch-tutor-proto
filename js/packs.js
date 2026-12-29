@@ -12,6 +12,7 @@ export const PACKS = [
   {
     id: 'romans',
     grp: 'fun',
+    years: [4],
     emoji: '🏛️',
     subject: 'history',
     title: 'The Romans in Britain',

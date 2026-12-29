@@ -1,7 +1,7 @@
 {
-  "name": "Maths Stretch (prototype)",
+  "name": "Stretch McGroo (prototype)",
   "short_name": "Stretch",
-  "description": "10 minutes a day of adaptive maths aligned to the English National Curriculum. Prototype.",
+  "description": "A short daily mix of adaptive UK primary learning. Prototype — all data stays on this device.",
   "start_url": "./index.html",
   "scope": "./",
   "display": "standalone",

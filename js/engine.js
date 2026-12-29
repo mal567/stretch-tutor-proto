@@ -23,7 +23,8 @@ export function defaultState(name, year) {
     frontierRung: {}, // strandId -> rung hint for frontier items
     ledger: [],       // { t, type, coins, note }
     coins: 0, streakDays: 0, lastDay: null, sessions: [],
-    settings: { bonus: true },  // allow extra missions beyond the daily one (max 3/day total)
+    // The base Magic Mix is the default. Extras are optional and parent-set.
+    settings: { bonus: false, extrasPerDay: 0 },
   };
   const A = anchorsFor(year);
   for (const s of STRANDS) {
@@ -50,10 +51,8 @@ export function addCoins(state, n, type, note) {
 }
 
 // ---------------- placement ----------------
-// Gentle + adaptive: ONE friendly probe per strand (anchor at rung 2),
-// Explore as a DAILY level check: ONE question per strand (probe only —
-// the daily engine's own adaptivity confirms levels from day 2 onwards),
-// max 3 questions per day, spread across the first few days.
+// Gentle first-run calibration: three friendly probes, then straight into the
+// daily Magic Mix. Further evidence comes from normal practice, not a gate.
 export function startPlacement(state) {
   state.placement.done = false;
   state.placement.queue = STRANDS.map((s) => s.id);
@@ -61,6 +60,7 @@ export function startPlacement(state) {
 }
 
 export function placementDayItems(state) {
+  if (state.placement.done) return [];
   const q = state.placement.queue || [];
   const A = anchorsFor(state.child && state.child.year);
   return q.slice(0, 3).map((id) => ({
@@ -96,7 +96,24 @@ export function applyPlacementResult(state, strandId, target, rung = 2) {
 
 export function finishPlacement(state) {
   state.placement.done = true;
+  // Any unasked strands are placed provisionally by the daily engine. Do not
+  // make a child finish a second batch before they can use the app.
+  state.placement.queue = [];
   addCoins(state, 5, 'placement', 'Explore complete');
+}
+
+// Upgrade states saved by the old multi-day gate. If a child had already
+// answered any probe, let them into the new mix instead of stranding them.
+export function unblockLegacyPlacement(state) {
+  // Pre-placement prototype exports had no placement object. They were
+  // already using the app, so do not introduce a new gate during upgrade.
+  if (!state.placement) state.placement = { done: true, probes: [], queue: [] };
+  if (state.placement && !state.placement.done && Array.isArray(state.placement.queue)
+    && state.placement.queue.length < STRANDS.length) {
+    state.placement.done = true;
+    state.placement.queue = [];
+  }
+  return state;
 }
 
 // ---------------- daily session ----------------

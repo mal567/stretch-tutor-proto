@@ -1,0 +1,375 @@
+{
+  "subject": "history",
+  "year": "year-2",
+  "keyStage": "ks1",
+  "importedAt": "2026-12-29T15:23:28.284Z",
+  "licence": "OGL-3.0 (Oak National Academy)",
+  "units": [
+    {
+      "unitSlug": "significant-individuals-how-did-they-change-the-world",
+      "unitTitle": "Significant individuals: how did they change the world?",
+      "lessons": [
+        {
+          "lessonSlug": "nelson-mandela-the-man-who-forgave",
+          "lessonTitle": "Nelson Mandela, the man who forgave",
+          "items": [
+            {
+              "q": "Why was Sophia Duleep Singh standing outside Buckingham Palace in 1911?",
+              "options": [
+                "she was meeting Queen Victoria for tea",
+                "she was welcoming visitors to the palace",
+                "she was fighting for “Votes for Women”"
+              ],
+              "a": 2,
+              "lesson": "nelson-mandela-the-man-who-forgave"
+            },
+            {
+              "q": "What made Sophia begin questioning fairness after her trip to India?",
+              "options": [
+                "seeing people being treated unfairly",
+                "losing her bicycle",
+                "missing life in England"
+              ],
+              "a": 0,
+              "lesson": "nelson-mandela-the-man-who-forgave"
+            },
+            {
+              "q": "How did Sophia help the Suffragettes?",
+              "options": [
+                "by stopping people from marching",
+                "by selling their newspapers",
+                "by building a new palace"
+              ],
+              "a": 1,
+              "lesson": "nelson-mandela-the-man-who-forgave"
+            },
+            {
+              "q": "What happened years after Sophia and the Suffragettes marched and campaigned?",
+              "options": [
+                "voting stopped in Britain",
+                "only princesses were given the vote",
+                "women won the right to vote"
+              ],
+              "a": 2,
+              "lesson": "nelson-mandela-the-man-who-forgave"
+            },
+            {
+              "q": "What job did Nelson Mandela train to do in the 1940s?",
+              "options": [
+                "lawyer",
+                "farmer",
+                "doctor"
+              ],
+              "a": 0,
+              "lesson": "nelson-mandela-the-man-who-forgave"
+            },
+            {
+              "q": "Some people think Nelson Mandela ended apartheid all by himself. Why is this not true?",
+              "options": [
+                "he worked with many other people to change the laws",
+                "he was the only person who wanted change",
+                "he made the laws on his own"
+              ],
+              "a": 0,
+              "lesson": "nelson-mandela-the-man-who-forgave"
+            },
+            {
+              "q": "What happened in 1994?",
+              "options": [
+                "Mandela was arrested",
+                "Mandela became president",
+                "apartheid laws were created"
+              ],
+              "a": 1,
+              "lesson": "nelson-mandela-the-man-who-forgave"
+            }
+          ]
+        },
+        {
+          "lessonSlug": "ada-lovelace-the-woman-who-imagined-computers",
+          "lessonTitle": "Ada Lovelace, the woman who imagined computers",
+          "items": [
+            {
+              "q": "What did Copernicus spend many evenings doing?",
+              "options": [
+                "cooking bread in the baker’s oven",
+                "carefully watching the stars and planets",
+                "ringing the bells of the tall brick church"
+              ],
+              "a": 1,
+              "lesson": "ada-lovelace-the-woman-who-imagined-computers"
+            },
+            {
+              "q": "What did most people believe about the Earth during Nicolas Copernicus' time?",
+              "options": [
+                "that it sat in the middle of everything",
+                "that planets moved in large loops",
+                "that no one could study the sky properly"
+              ],
+              "a": 0,
+              "lesson": "ada-lovelace-the-woman-who-imagined-computers"
+            },
+            {
+              "q": "Which word means 'finding out something important for the first time'?",
+              "options": [
+                "scientists",
+                "curiosity",
+                "discovery"
+              ],
+              "a": 2,
+              "lesson": "ada-lovelace-the-woman-who-imagined-computers"
+            },
+            {
+              "q": "Which of these was Copernicus’ brave new idea?",
+              "options": [
+                "the stars fall from the sky",
+                "the Sun circles Earth",
+                "the Earth travels around the Sun"
+              ],
+              "a": 2,
+              "lesson": "ada-lovelace-the-woman-who-imagined-computers"
+            },
+            {
+              "q": "What did most girls not study when Ada was growing up?",
+              "options": [
+                "maths or science",
+                "chimney sweeping",
+                "painting pictures"
+              ],
+              "a": 0,
+              "lesson": "ada-lovelace-the-woman-who-imagined-computers"
+            },
+            {
+              "q": "What made Ada’s writing so important to others?",
+              "options": [
+                "It explained why coal fires made smoke.",
+                "It helped people understand how the machine might work.",
+                "It told people how to build tall London houses."
+              ],
+              "a": 1,
+              "lesson": "ada-lovelace-the-woman-who-imagined-computers"
+            },
+            {
+              "q": "Which word matches this definition: 'someone whose ideas or actions help make the world a better place'?",
+              "options": [
+                "change-maker",
+                "idea",
+                "machine"
+              ],
+              "a": 0,
+              "lesson": "ada-lovelace-the-woman-who-imagined-computers"
+            }
+          ]
+        },
+        {
+          "lessonSlug": "al-razi-the-doctor-who-cared-for-everyone",
+          "lessonTitle": "Al-Razi, the doctor who cared for everyone",
+          "items": [
+            {
+              "q": "What is history?",
+              "options": [
+                "learning how to cook",
+                "stories and facts about the past",
+                "drawing pictures for fun"
+              ],
+              "a": 1,
+              "lesson": "al-razi-the-doctor-who-cared-for-everyone"
+            },
+            {
+              "q": "Which of these is something people used a long time ago?",
+              "options": [
+                "robots for cleaning",
+                "candles for light",
+                "electric cars"
+              ],
+              "a": 1,
+              "lesson": "al-razi-the-doctor-who-cared-for-everyone"
+            },
+            {
+              "q": "Why is it important to find out why someone is sick?",
+              "options": [
+                "so we can choose the best way to help them",
+                "so we can make them run faster",
+                "so we can give them more homework"
+              ],
+              "a": 0,
+              "lesson": "al-razi-the-doctor-who-cared-for-everyone"
+            },
+            {
+              "q": "Why do we learn about people from the past?",
+              "options": [
+                "to learn how to juggle",
+                "to understand how their ideas help us today",
+                "to find out what their favourite food was"
+              ],
+              "a": 1,
+              "lesson": "al-razi-the-doctor-who-cared-for-everyone"
+            },
+            {
+              "q": "What made Al-Razi different from people who believed sickness came from bad spirits?",
+              "options": [
+                "He blamed people for doing wrong things.",
+                "He believed careful observation could help explain illness.",
+                "He copied old books without questioning them."
+              ],
+              "a": 1,
+              "lesson": "al-razi-the-doctor-who-cared-for-everyone"
+            },
+            {
+              "q": "Why did Al-Razi choose the place where the last piece of meat had not rotted?",
+              "options": [
+                "He knew it had the cleanest air.",
+                "He liked how busy it was.",
+                "He wanted to be close to the soldiers."
+              ],
+              "a": 0,
+              "lesson": "al-razi-the-doctor-who-cared-for-everyone"
+            },
+            {
+              "q": "What does the word observe mean?",
+              "options": [
+                "to write long books",
+                "to travel to new places",
+                "to look closely and learn"
+              ],
+              "a": 2,
+              "lesson": "al-razi-the-doctor-who-cared-for-everyone"
+            },
+            {
+              "q": "What long-term impact did Al-Razi’s writing have?",
+              "options": [
+                "It caused doctors to stop testing medicines.",
+                "It made Baghdad the richest city in the world.",
+                "It helped doctors understand illnesses for many years."
+              ],
+              "a": 2,
+              "lesson": "al-razi-the-doctor-who-cared-for-everyone"
+            }
+          ]
+        },
+        {
+          "lessonSlug": "sophia-duleep-singh-the-princess-who-fought-for-women-to-have-the-vote",
+          "lessonTitle": "Sophia Duleep Singh, the princess who fought for women to have the vote",
+          "items": [
+            {
+              "q": "Why did Marie Curie collect strange rocks in her laboratory?",
+              "options": [
+                "because she sold them to earn money",
+                "because she liked their colours",
+                "because she wanted to find invisible energy inside them"
+              ],
+              "a": 2,
+              "lesson": "sophia-duleep-singh-the-princess-who-fought-for-women-to-have-the-vote"
+            },
+            {
+              "q": "How did Marie and Pierre Curie work together after they got married?",
+              "options": [
+                "they became teachers in Poland",
+                "they worked together studying rocks",
+                "they opened a shop selling rocks"
+              ],
+              "a": 1,
+              "lesson": "sophia-duleep-singh-the-princess-who-fought-for-women-to-have-the-vote"
+            },
+            {
+              "q": "Why was Marie so excited about finding radium?",
+              "options": [
+                "It was a new element with powerful invisible energy.",
+                "It made rocks lighter and easier to break.",
+                "It was shiny and helped her decorate the laboratory."
+              ],
+              "a": 0,
+              "lesson": "sophia-duleep-singh-the-princess-who-fought-for-women-to-have-the-vote"
+            },
+            {
+              "q": "What lasting effect did Marie Curie’s discoveries have on the world?",
+              "options": [
+                "They stopped scientists from studying energy.",
+                "They changed medicine and still help millions today.",
+                "They created new colours for photographs."
+              ],
+              "a": 1,
+              "lesson": "sophia-duleep-singh-the-princess-who-fought-for-women-to-have-the-vote"
+            },
+            {
+              "q": "What does the word vote mean?",
+              "options": [
+                "to march in the streets for fairness with banners and signs",
+                "to always follow the orders of a king or queen without question",
+                "to choose the leaders who make a country’s rules by marking a paper"
+              ],
+              "a": 2,
+              "lesson": "sophia-duleep-singh-the-princess-who-fought-for-women-to-have-the-vote"
+            },
+            {
+              "q": "Who helped change the law so women could vote?",
+              "options": [
+                "many people working together, including Sophia",
+                "Queen Victoria",
+                "Sophia alone"
+              ],
+              "a": 0,
+              "lesson": "sophia-duleep-singh-the-princess-who-fought-for-women-to-have-the-vote"
+            }
+          ]
+        },
+        {
+          "lessonSlug": "nicolas-copernicus-the-man-who-moved-the-earth",
+          "lessonTitle": "Nicolas Copernicus, the man who moved the Earth",
+          "items": [
+            {
+              "q": "What did Al-Razi hang around the streets of Baghdad to help him choose the best place for a hospital?",
+              "options": [
+                "raw meat",
+                "cooking pots",
+                "colourful cloth"
+              ],
+              "a": 0,
+              "lesson": "nicolas-copernicus-the-man-who-moved-the-earth"
+            },
+            {
+              "q": "Why did Al-Razi’s ideas spread to Persia, India, and Europe?",
+              "options": [
+                "he travelled to all those places",
+                "people copied and shared his books",
+                "people found meat hanging in those countries"
+              ],
+              "a": 1,
+              "lesson": "nicolas-copernicus-the-man-who-moved-the-earth"
+            },
+            {
+              "q": "What is a planet?",
+              "options": [
+                "a world that moves around the Sun",
+                "a bright star that stays still in the sky",
+                "a tool used to look at the stars"
+              ],
+              "a": 0,
+              "lesson": "nicolas-copernicus-the-man-who-moved-the-earth"
+            },
+            {
+              "q": "Why were leaders shocked when they read Copernicus’ book?",
+              "options": [
+                "It described new planets they had never heard of.",
+                "It was written in secret code.",
+                "It challenged old beliefs they thought were correct."
+              ],
+              "a": 2,
+              "lesson": "nicolas-copernicus-the-man-who-moved-the-earth"
+            },
+            {
+              "q": "Why do we remember Copernicus as someone who “moved the Earth”?",
+              "options": [
+                "because he discovered every star",
+                "because he pushed the Earth with his hands",
+                "because he changed how people understood the sky"
+              ],
+              "a": 2,
+              "lesson": "nicolas-copernicus-the-man-who-moved-the-earth"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

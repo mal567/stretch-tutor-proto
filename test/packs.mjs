@@ -3,6 +3,10 @@ let fails = 0;
 for (const p of PACKS) {
   if (!p.id || !p.title || !p.blurb || !p.facts.length) { console.error('FAIL meta', p.id); fails++; }
   if (!p.grp) { console.error('FAIL missing grp', p.id); fails++; }
+  if (!p.subject) { console.error('FAIL missing subject', p.id); fails++; }
+  if (!Array.isArray(p.years) || !p.years.length || p.years.some((y) => !Number.isInteger(y) || y < 1 || y > 6)) {
+    console.error('FAIL missing/invalid exact years', p.id); fails++;
+  }
   p.facts.forEach((f, i) => {
     if (typeof f.text !== 'string' || f.text.length < 20) { console.error('FAIL fact text', p.id, i); fails++; }
     const q = f.quiz;

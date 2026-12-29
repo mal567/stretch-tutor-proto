@@ -1,0 +1,366 @@
+{
+  "subject": "english",
+  "year": "year-1",
+  "keyStage": "ks1",
+  "importedAt": "2026-12-29T15:24:08.886Z",
+  "licence": "OGL-3.0 (Oak National Academy)",
+  "units": [
+    {
+      "unitSlug": "simple-sentences",
+      "unitTitle": "Simple sentences",
+      "lessons": [
+        {
+          "lessonSlug": "joining-using-and",
+          "lessonTitle": "Joining using 'and'",
+          "items": [
+            {
+              "q": "Tick the sentence with the correct punctuation.",
+              "options": [
+                "the baby cried",
+                "The baby cried.",
+                "The baby cried",
+                "the baby cried."
+              ],
+              "a": 1,
+              "lesson": "joining-using-and"
+            },
+            {
+              "q": "Which word is a verb?",
+              "options": [
+                "shops",
+                "shout",
+                "I",
+                "Jun"
+              ],
+              "a": 1,
+              "lesson": "joining-using-and"
+            },
+            {
+              "q": "Identify the joining word.",
+              "options": [
+                "my",
+                "and",
+                "I",
+                "the"
+              ],
+              "a": 1,
+              "lesson": "joining-using-and"
+            },
+            {
+              "q": "We can use the joining word 'and' to...",
+              "options": [
+                "ask the reader for an answer.",
+                "tell someone to do something.",
+                "build on ideas.",
+                "describe."
+              ],
+              "a": 2,
+              "lesson": "joining-using-and"
+            },
+            {
+              "q": "Which simple sentence does this first idea relate best to? The moon shone.",
+              "options": [
+                "It was yummy.",
+                "He walked to school.",
+                "The stars twinkled.",
+                "howled."
+              ],
+              "a": 2,
+              "lesson": "joining-using-and"
+            }
+          ]
+        },
+        {
+          "lessonSlug": "questions-and-commands",
+          "lessonTitle": "Questions and commands",
+          "items": [
+            {
+              "q": "Which of these comes at the start of a sentence?",
+              "options": [
+                "full stop",
+                "capital letter",
+                "question mark"
+              ],
+              "a": 1,
+              "lesson": "questions-and-commands"
+            },
+            {
+              "q": "Which punctuation mark does a question always end with?",
+              "options": [
+                "question mark",
+                "full stop",
+                "exclamation mark"
+              ],
+              "a": 0,
+              "lesson": "questions-and-commands"
+            },
+            {
+              "q": "Which sentence type tells someone to do something?",
+              "options": [
+                "command",
+                "statement",
+                "question"
+              ],
+              "a": 0,
+              "lesson": "questions-and-commands"
+            }
+          ]
+        },
+        {
+          "lessonSlug": "co-ordination-with-and",
+          "lessonTitle": "Co-ordination with 'and'",
+          "items": [
+            {
+              "q": "Identify the sentence that makes complete sense.",
+              "options": [
+                "walked home.",
+                "The children",
+                "The children walked home.",
+                "home"
+              ],
+              "a": 2,
+              "lesson": "co-ordination-with-and"
+            },
+            {
+              "q": "Which of these words is used to join sentences together?",
+              "options": [
+                "and",
+                "the",
+                "we",
+                "I"
+              ],
+              "a": 0,
+              "lesson": "co-ordination-with-and"
+            },
+            {
+              "q": "Each idea in a simple sentence must contain...",
+              "options": [
+                "an adjective.",
+                "an adverb.",
+                "a verb.",
+                "a question mark."
+              ],
+              "a": 2,
+              "lesson": "co-ordination-with-and"
+            },
+            {
+              "q": "Tick the second idea which best builds on this first idea: The story is exciting and...",
+              "options": [
+                "the food is cold.",
+                "Sofia feels sick.",
+                "the pictures are lovely.",
+                "the park is busy."
+              ],
+              "a": 2,
+              "lesson": "co-ordination-with-and"
+            }
+          ]
+        },
+        {
+          "lessonSlug": "present-and-past-tense",
+          "lessonTitle": "Present and past tense",
+          "items": [
+            {
+              "q": "Identify the verb in this sentence: We listen to music.",
+              "options": [
+                "to",
+                "We",
+                "music",
+                "listen"
+              ],
+              "a": 3,
+              "lesson": "present-and-past-tense"
+            },
+            {
+              "q": "How many ideas are there in a simple sentence?",
+              "options": [
+                "One",
+                "Three",
+                "Two"
+              ],
+              "a": 0,
+              "lesson": "present-and-past-tense"
+            },
+            {
+              "q": "Tick the correct past tense form of the verb 'play':",
+              "options": [
+                "playd",
+                "plays",
+                "played",
+                "playing"
+              ],
+              "a": 2,
+              "lesson": "present-and-past-tense"
+            },
+            {
+              "q": "Fill in the gap: The __________ carries the tense of a sentence.",
+              "options": [
+                "adjective",
+                "noun",
+                "verb"
+              ],
+              "a": 2,
+              "lesson": "present-and-past-tense"
+            }
+          ]
+        },
+        {
+          "lessonSlug": "past-tense",
+          "lessonTitle": "Past tense",
+          "items": [
+            {
+              "q": "Which of these sentences is written in the present tense?",
+              "options": [
+                "The bug tickled my hand.",
+                "The bug will tickle my hand.",
+                "The bug tickles my hand."
+              ],
+              "a": 2,
+              "lesson": "past-tense"
+            },
+            {
+              "q": "Identify the verb in this sentence: The boy waves.",
+              "options": [
+                "The",
+                "waves",
+                "boy"
+              ],
+              "a": 1,
+              "lesson": "past-tense"
+            },
+            {
+              "q": "Which sentence is written correctly?",
+              "options": [
+                "Jun cooked noodles.",
+                "Jun cooked noodles",
+                "jun cooked noodles.",
+                "jun cooked noodles"
+              ],
+              "a": 0,
+              "lesson": "past-tense"
+            },
+            {
+              "q": "A simple sentence ...",
+              "options": [
+                "always contains a verb.",
+                "is always written in the past tense.",
+                "always contains an adjective."
+              ],
+              "a": 0,
+              "lesson": "past-tense"
+            },
+            {
+              "q": "Complete this sentence: The past tense ...",
+              "options": [
+                "never happens.",
+                "is happening now.",
+                "happened before now."
+              ],
+              "a": 2,
+              "lesson": "past-tense"
+            },
+            {
+              "q": "Where does a fronted adverbial of time appear in a sentence?",
+              "options": [
+                "at the end of a sentence",
+                "in the middle of a sentence",
+                "at the beginning of a sentence"
+              ],
+              "a": 2,
+              "lesson": "past-tense"
+            },
+            {
+              "q": "Tick the past tense form of the verb 'clean'.",
+              "options": [
+                "cleans",
+                "cleaned",
+                "cleand",
+                "cleaning"
+              ],
+              "a": 1,
+              "lesson": "past-tense"
+            },
+            {
+              "q": "Tick the sentence that shows a fronted adverbial of time used correctly:",
+              "options": [
+                "Yesterday we, played football.",
+                "Yesterday we played football.",
+                "Yesterday, we played football."
+              ],
+              "a": 2,
+              "lesson": "past-tense"
+            },
+            {
+              "q": "Which word in a sentence helps you know which tense the sentence is written in?",
+              "options": [
+                "noun",
+                "adjective",
+                "verb"
+              ],
+              "a": 2,
+              "lesson": "past-tense"
+            },
+            {
+              "q": "Choose the sentence where the comma is in the correct place:",
+              "options": [
+                "A long, time ago people lived in caves.",
+                "A long time, ago people lived in caves.",
+                "A, long time ago people lived in caves.",
+                "A long time ago, people lived in caves."
+              ],
+              "a": 3,
+              "lesson": "past-tense"
+            }
+          ]
+        },
+        {
+          "lessonSlug": "statements-and-questions",
+          "lessonTitle": "Statements and questions",
+          "items": [
+            {
+              "q": "Tick the sentence which has the correct punctuation:",
+              "options": [
+                "the dog is called spot",
+                "The dog is called spot.",
+                "The dog is called Spot.",
+                "the dog is called Spot."
+              ],
+              "a": 2,
+              "lesson": "statements-and-questions"
+            },
+            {
+              "q": "I love bugs. This is an example of",
+              "options": [
+                "an expanded noun phrase.",
+                "a phrase.",
+                "a simple sentence."
+              ],
+              "a": 2,
+              "lesson": "statements-and-questions"
+            },
+            {
+              "q": "What punctuation mark does a question always need at the end?",
+              "options": [
+                "question mark",
+                "full stop",
+                "comma"
+              ],
+              "a": 0,
+              "lesson": "statements-and-questions"
+            },
+            {
+              "q": "Tick the correct punctuation mark to complete this simple sentence: What is that noise",
+              "options": [
+                ",",
+                "?",
+                "."
+              ],
+              "a": 1,
+              "lesson": "statements-and-questions"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

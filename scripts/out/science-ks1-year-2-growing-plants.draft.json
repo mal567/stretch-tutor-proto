@@ -1,0 +1,640 @@
+{
+  "subject": "science",
+  "year": "year-2",
+  "keyStage": "ks1",
+  "importedAt": "2026-12-29T15:23:02.869Z",
+  "licence": "OGL-3.0 (Oak National Academy)",
+  "units": [
+    {
+      "unitSlug": "growing-plants",
+      "unitTitle": "Growing plants",
+      "lessons": [
+        {
+          "lessonSlug": "plants-from-seeds",
+          "lessonTitle": "Plants from seeds",
+          "items": [
+            {
+              "q": "Which statement about vegetables is true?",
+              "options": [
+                "Some vegetables we eat come from plants.",
+                "No vegetables we eat come from plants.",
+                "All vegetables we eat come from plants."
+              ],
+              "a": 2,
+              "lesson": "plants-from-seeds"
+            },
+            {
+              "q": "Which statement about trees is true?",
+              "options": [
+                "Trees are not plants.",
+                "Trees are something in between plants and not plants.",
+                "Trees are plants."
+              ],
+              "a": 2,
+              "lesson": "plants-from-seeds"
+            },
+            {
+              "q": "Which statement about flowers is true?",
+              "options": [
+                "All plants have flowers.",
+                "Flowers are not parts of plants.",
+                "Some plants have flowers."
+              ],
+              "a": 2,
+              "lesson": "plants-from-seeds"
+            },
+            {
+              "q": "Which of these statements about trees is true?",
+              "options": [
+                "Trees are put in the ground by people.",
+                "Trees grow from something different to seeds.",
+                "Trees grow from seeds."
+              ],
+              "a": 2,
+              "lesson": "plants-from-seeds"
+            },
+            {
+              "q": "Which of these statements about seeds is true?",
+              "options": [
+                "All seeds are the same size.",
+                "Different types of seeds are different shapes and sizes.",
+                "All seeds are the same shape."
+              ],
+              "a": 1,
+              "lesson": "plants-from-seeds"
+            }
+          ]
+        },
+        {
+          "lessonSlug": "plants-from-bulbs",
+          "lessonTitle": "Plants from bulbs",
+          "items": [
+            {
+              "q": "Plants rest as bulbs. Where can bulbs be found most of the time?",
+              "options": [
+                "On tree branches.",
+                "Under the ground.",
+                "On top of soil."
+              ],
+              "a": 1,
+              "lesson": "plants-from-bulbs"
+            },
+            {
+              "q": "Which statement about bulbs is true?",
+              "options": [
+                "A bulb helps the plant to rest in the summer.",
+                "A bulb lights up the plant when it is dark in the winter.",
+                "A bulb helps the plant to rest in the winter."
+              ],
+              "a": 2,
+              "lesson": "plants-from-bulbs"
+            },
+            {
+              "q": "Which statement about the inside of a bulb is true?",
+              "options": [
+                "The inside a bulb has a mini plant waiting to grow.",
+                "The inside of a bulb has hundreds of mini bulbs.",
+                "The inside of a bulb is empty."
+              ],
+              "a": 0,
+              "lesson": "plants-from-bulbs"
+            },
+            {
+              "q": "Laura planted some bulbs in September and is disappointed that they haven't grown into plants by October. Why is this?",
+              "options": [
+                "Bulbs take a few months to grow into fully grown plants.",
+                "Bulbs take a few days to grow into fully grown plants.",
+                "Bulbs take a few years to grow into fully grown plants."
+              ],
+              "a": 0,
+              "lesson": "plants-from-bulbs"
+            }
+          ]
+        },
+        {
+          "lessonSlug": "plants-without-water",
+          "lessonTitle": "Plants without water",
+          "items": [
+            {
+              "q": "What does bloom mean?",
+              "options": [
+                "When a flower opens.",
+                "When leaves turn green.",
+                "When a flower closes.",
+                "When leaves fall off."
+              ],
+              "a": 0,
+              "lesson": "plants-without-water"
+            },
+            {
+              "q": "When a plant begins to wilt, which part of the plant can no longer stand tall?",
+              "options": [
+                "stem",
+                "roots",
+                "flowers"
+              ],
+              "a": 0,
+              "lesson": "plants-without-water"
+            },
+            {
+              "q": "Which part of a plant is shown in the picture?",
+              "options": [
+                "leaves",
+                "stem",
+                "roots"
+              ],
+              "a": 2,
+              "lesson": "plants-without-water"
+            },
+            {
+              "q": "What type of living thing is a cactus?",
+              "options": [
+                "other animal",
+                "human",
+                "something else",
+                "plant"
+              ],
+              "a": 3,
+              "lesson": "plants-without-water"
+            },
+            {
+              "q": "How might you know that a plant needs water?",
+              "options": [
+                "The plant pot feels cold.",
+                "The leaves look blue.",
+                "The soil feels dry."
+              ],
+              "a": 2,
+              "lesson": "plants-without-water"
+            },
+            {
+              "q": "Sofia spots this unhealthy plant and thinks it will die soon. What should she do?",
+              "options": [
+                "Water it - sometimes plants can be recovered with water within a short time.",
+                "Throw it away - it is wilted.",
+                "Cut its leaves off - they cannot be saved."
+              ],
+              "a": 0,
+              "lesson": "plants-without-water"
+            }
+          ]
+        },
+        {
+          "lessonSlug": "plant-health-and-growth",
+          "lessonTitle": "Plant health and growth",
+          "items": [
+            {
+              "q": "Which of these is not part of a plant?",
+              "options": [
+                "soil",
+                "leaves",
+                "roots",
+                "stem"
+              ],
+              "a": 0,
+              "lesson": "plant-health-and-growth"
+            },
+            {
+              "q": "What does the temperature of something tell us?",
+              "options": [
+                "How wet it is.",
+                "How light it is.",
+                "How hot it is."
+              ],
+              "a": 2,
+              "lesson": "plant-health-and-growth"
+            },
+            {
+              "q": "What does it mean when scientists observe things?",
+              "options": [
+                "They ask questions.",
+                "They look closely.",
+                "They write things down."
+              ],
+              "a": 1,
+              "lesson": "plant-health-and-growth"
+            },
+            {
+              "q": "Which of these is not a good reason why my sunflower grew most in July?",
+              "options": [
+                "The plant got more warmth in July.",
+                "The plant got more light in July.",
+                "The plant got more wind in July."
+              ],
+              "a": 2,
+              "lesson": "plant-health-and-growth"
+            },
+            {
+              "q": "Which statement about healthy plants is true?",
+              "options": [
+                "The leaves are yellow.",
+                "The leaves are brown.",
+                "The leaves are green."
+              ],
+              "a": 2,
+              "lesson": "plant-health-and-growth"
+            },
+            {
+              "q": "What word is used when a plant becomes droopy and floppy?",
+              "options": [
+                "walt",
+                "welt",
+                "wilt"
+              ],
+              "a": 2,
+              "lesson": "plant-health-and-growth"
+            },
+            {
+              "q": "Which of these things could you observe to decide if a plant is unhealthy?",
+              "options": [
+                "The colour of the watering can.",
+                "The colour of the plant pot.",
+                "The colour of the leaves."
+              ],
+              "a": 2,
+              "lesson": "plant-health-and-growth"
+            }
+          ]
+        },
+        {
+          "lessonSlug": "grow-your-own-food-non-statutory-climate-change-and-sustainability",
+          "lessonTitle": "Grow your own food (non-statutory - Climate Change & Sustainability)",
+          "items": [
+            {
+              "q": "Which part of a plant grows first?",
+              "options": [
+                "flower",
+                "leaves",
+                "roots"
+              ],
+              "a": 2,
+              "lesson": "grow-your-own-food-non-statutory-climate-change-and-sustainability"
+            },
+            {
+              "q": "A scientist who investigates plants is called a _____.",
+              "options": [
+                "gardener",
+                "engineer",
+                "botanist"
+              ],
+              "a": 2,
+              "lesson": "grow-your-own-food-non-statutory-climate-change-and-sustainability"
+            },
+            {
+              "q": "What happens when a plant does not have enough light?",
+              "options": [
+                "it will grow healthily",
+                "it will not grow at all",
+                "it will grow tall at first, but then its leaves will turn yellow or white"
+              ],
+              "a": 2,
+              "lesson": "grow-your-own-food-non-statutory-climate-change-and-sustainability"
+            },
+            {
+              "q": "What do plants need in order to grow?",
+              "options": [
+                "water, warmth, soil",
+                "soil, water, light",
+                "warmth, light, water"
+              ],
+              "a": 2,
+              "lesson": "grow-your-own-food-non-statutory-climate-change-and-sustainability"
+            },
+            {
+              "q": "We can measure a plant's growth using",
+              "options": [
+                "a ruler",
+                "a thermometer",
+                "weighing scales"
+              ],
+              "a": 0,
+              "lesson": "grow-your-own-food-non-statutory-climate-change-and-sustainability"
+            },
+            {
+              "q": "When plants are grown as food, what are they called?",
+              "options": [
+                "crops",
+                "farms",
+                "sustainable"
+              ],
+              "a": 0,
+              "lesson": "grow-your-own-food-non-statutory-climate-change-and-sustainability"
+            },
+            {
+              "q": "Which sentence about crops is true?",
+              "options": [
+                "Crops can only be grown on farms.",
+                "Crops can be grown locally on farms, gardens or allotments.",
+                "Crops can only be grown in other countries."
+              ],
+              "a": 1,
+              "lesson": "grow-your-own-food-non-statutory-climate-change-and-sustainability"
+            },
+            {
+              "q": "Why should people eat fruit and vegetables?",
+              "options": [
+                "They are an important part of a healthy diet.",
+                "They are fun to grow.",
+                "They can be planted by gardeners or farmers."
+              ],
+              "a": 0,
+              "lesson": "grow-your-own-food-non-statutory-climate-change-and-sustainability"
+            },
+            {
+              "q": "Which crop can be grown in a sustainable way in the UK?",
+              "options": [
+                "egg",
+                "coconut",
+                "potato"
+              ],
+              "a": 2,
+              "lesson": "grow-your-own-food-non-statutory-climate-change-and-sustainability"
+            }
+          ]
+        },
+        {
+          "lessonSlug": "what-plants-need-to-grow-and-stay-healthy",
+          "lessonTitle": "What plants need to grow and stay healthy",
+          "items": [
+            {
+              "q": "Which part of these tulips are missing?",
+              "options": [
+                "leaves",
+                "stems",
+                "flowers",
+                "roots"
+              ],
+              "a": 3,
+              "lesson": "what-plants-need-to-grow-and-stay-healthy"
+            },
+            {
+              "q": "Which statement about eating plants is true?",
+              "options": [
+                "You can't eat plants because plants are alive.",
+                "You can eat some plants because fruit, vegetables and seeds are parts of plants.",
+                "You can't eat plants because they grow in soil in the ground."
+              ],
+              "a": 1,
+              "lesson": "what-plants-need-to-grow-and-stay-healthy"
+            },
+            {
+              "q": "Which of these do plants need to grow and stay healthy?",
+              "options": [
+                "worms",
+                "rocks",
+                "light"
+              ],
+              "a": 2,
+              "lesson": "what-plants-need-to-grow-and-stay-healthy"
+            },
+            {
+              "q": "Which statement about plants is true?",
+              "options": [
+                "Plants are living things.",
+                "Plants are somewhere between living and not living.",
+                "Plants are not living things."
+              ],
+              "a": 0,
+              "lesson": "what-plants-need-to-grow-and-stay-healthy"
+            },
+            {
+              "q": "A plant is a living thing. What does a plant need to grow and stay healthy?",
+              "options": [
+                "light",
+                "garden",
+                "plant pot"
+              ],
+              "a": 0,
+              "lesson": "what-plants-need-to-grow-and-stay-healthy"
+            },
+            {
+              "q": "Which of these is not a question about plants?",
+              "options": [
+                "How can you grow a tall plant?",
+                "Remember to water plants when the soil is dry.",
+                "Why do some plants have flowers?"
+              ],
+              "a": 1,
+              "lesson": "what-plants-need-to-grow-and-stay-healthy"
+            },
+            {
+              "q": "Alex wants to find out what happens to a plant when it has no water. Where should Alex put his plant?",
+              "options": [
+                "Put the plant outside so it only gets water if it rains.",
+                "Keep the plant inside and never give it water.",
+                "Keep the plant inside and only water it once a week."
+              ],
+              "a": 1,
+              "lesson": "what-plants-need-to-grow-and-stay-healthy"
+            },
+            {
+              "q": "Jun wants to find out what happens to a plant when it has no light. What should Jun do to his plant?",
+              "options": [
+                "Put the plant in a cardboard box.",
+                "Put tin foil over a few of the leaves.",
+                "Put cling film around the plant."
+              ],
+              "a": 0,
+              "lesson": "what-plants-need-to-grow-and-stay-healthy"
+            }
+          ]
+        },
+        {
+          "lessonSlug": "plants-without-warmth",
+          "lessonTitle": "Plants without warmth",
+          "items": [
+            {
+              "q": "Which of these is not a season?",
+              "options": [
+                "summer",
+                "spring",
+                "September",
+                "autumn"
+              ],
+              "a": 2,
+              "lesson": "plants-without-warmth"
+            },
+            {
+              "q": "Which season often has the lowest temperatures?",
+              "options": [
+                "spring",
+                "summer",
+                "winter",
+                "autumn"
+              ],
+              "a": 2,
+              "lesson": "plants-without-warmth"
+            },
+            {
+              "q": "Which season often has the highest temperatures?",
+              "options": [
+                "summer",
+                "spring",
+                "winter",
+                "autumn"
+              ],
+              "a": 0,
+              "lesson": "plants-without-warmth"
+            },
+            {
+              "q": "Jun puts seeds on a paper towel in a sunny place but they did not grow. Which statement might explain why?",
+              "options": [
+                "The seeds had no plant pot.",
+                "The seeds had no warmth.",
+                "The seeds had no water."
+              ],
+              "a": 2,
+              "lesson": "plants-without-warmth"
+            },
+            {
+              "q": "We measure temperature in ℃ but what does this stand for?",
+              "options": [
+                "degrees Celsius",
+                "round Celsius",
+                "circle Celsius"
+              ],
+              "a": 0,
+              "lesson": "plants-without-warmth"
+            },
+            {
+              "q": "Sofia observed her mum cut the grass every week in the summer but never in the winter. Why do you think is?",
+              "options": [
+                "Grass stops growing in winter when it is colder.",
+                "It is too dark in winter to cut the grass.",
+                "The tools to cut the grass are locked in the shed in winter."
+              ],
+              "a": 0,
+              "lesson": "plants-without-warmth"
+            },
+            {
+              "q": "What can happen to the roots of a plant without warmth?",
+              "options": [
+                "The roots grow sideways.",
+                "The roots stop growing.",
+                "The roots grow longer."
+              ],
+              "a": 1,
+              "lesson": "plants-without-warmth"
+            },
+            {
+              "q": "Why do very few plants grow in Antarctica?",
+              "options": [
+                "It is too cold.",
+                "It is too far away.",
+                "It is too hot."
+              ],
+              "a": 0,
+              "lesson": "plants-without-warmth"
+            },
+            {
+              "q": "An unhealthy plant is brought to a warm place after it had been growing in the cold. After a few weeks, new buds appeared on the plant. What does this tell us?",
+              "options": [
+                "The plant has stopped growing.",
+                "The plant is beginning to grow leaves and flowers again.",
+                "The plant is dead."
+              ],
+              "a": 1,
+              "lesson": "plants-without-warmth"
+            }
+          ]
+        },
+        {
+          "lessonSlug": "plants-without-light",
+          "lessonTitle": "Plants without light",
+          "items": [
+            {
+              "q": "Izzy says that all green things are plants. Which statement below do you agree with?",
+              "options": [
+                "Izzy is wrong. Some green things are not plants.",
+                "Izzy is right. Everything that is green is a plant.",
+                "Izzy is right. All plants are green."
+              ],
+              "a": 0,
+              "lesson": "plants-without-light"
+            },
+            {
+              "q": "What is the main thing that gives light and warmth to all living things?",
+              "options": [
+                "the planets",
+                "the Moon",
+                "the Sun"
+              ],
+              "a": 2,
+              "lesson": "plants-without-light"
+            },
+            {
+              "q": "Which unit of measurement would we use when measuring how tall the plant has grown after two weeks?",
+              "options": [
+                "℃ (degrees Celsius)",
+                "cm (centimetres)",
+                "ml (millilitres)"
+              ],
+              "a": 1,
+              "lesson": "plants-without-light"
+            },
+            {
+              "q": "We can observe plants to check that they are healthy. Which word means not healthy?",
+              "options": [
+                "unhealthy",
+                "dishealthy",
+                "inhealthy"
+              ],
+              "a": 0,
+              "lesson": "plants-without-light"
+            },
+            {
+              "q": "A healthy plant is given water and warmth in a dark room for one week. What will happen to it at first?",
+              "options": [
+                "The plant will grow taller and turn yellow.",
+                "The plant will stay healthy and strong.",
+                "The plant will stop growing and lose all its leaves."
+              ],
+              "a": 0,
+              "lesson": "plants-without-light"
+            },
+            {
+              "q": "Which statement about plants growing in the dark is not true?",
+              "options": [
+                "Growing in the dark can change the colour of leaves.",
+                "Growing in the dark can change the colour of seeds.",
+                "Growing in the dark can change how tall the plant is."
+              ],
+              "a": 1,
+              "lesson": "plants-without-light"
+            },
+            {
+              "q": "What does a scientist not need to do to describe how a plant is changing?",
+              "options": [
+                "Observe the plants",
+                "Compare the plants",
+                "Water the plants"
+              ],
+              "a": 2,
+              "lesson": "plants-without-light"
+            },
+            {
+              "q": "This red chilli plant grows well in the warmest places with lots of light. Where is a good place to grow a chilli plant?",
+              "options": [
+                "Under the tree where there is no light from the Sun.",
+                "In the garden where there is lots of light from the Sun.",
+                "Behind the shed where there is some shade from the light of the Sun."
+              ],
+              "a": 1,
+              "lesson": "plants-without-light"
+            },
+            {
+              "q": "What can I do to help an unhealthy plant that has been growing without light?",
+              "options": [
+                "Throw the plant away as it can't be made healthy again.",
+                "Keep the plant where it is and it could become healthy again.",
+                "Put the plant somewhere light and it could become healthy again."
+              ],
+              "a": 2,
+              "lesson": "plants-without-light"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

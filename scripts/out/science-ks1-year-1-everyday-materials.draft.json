@@ -1,0 +1,544 @@
+{
+  "subject": "science",
+  "year": "year-1",
+  "keyStage": "ks1",
+  "importedAt": "2026-12-29T15:22:15.777Z",
+  "licence": "OGL-3.0 (Oak National Academy)",
+  "units": [
+    {
+      "unitSlug": "everyday-materials",
+      "unitTitle": "Everyday materials",
+      "lessons": [
+        {
+          "lessonSlug": "everyday-objects-and-materials",
+          "lessonTitle": "Everyday objects and materials",
+          "items": [
+            {
+              "q": "Which of these is an animal?",
+              "options": [
+                "a spoon",
+                "an olive tree",
+                "a hedgehog"
+              ],
+              "a": 2,
+              "lesson": "everyday-objects-and-materials"
+            },
+            {
+              "q": "Which of these is a plant?",
+              "options": [
+                "a ball",
+                "a tablet",
+                "a tulip"
+              ],
+              "a": 2,
+              "lesson": "everyday-objects-and-materials"
+            },
+            {
+              "q": "Which sense is being shown in this picture?",
+              "options": [
+                "smell",
+                "taste",
+                "touch",
+                "hear"
+              ],
+              "a": 0,
+              "lesson": "everyday-objects-and-materials"
+            },
+            {
+              "q": "An object is ...",
+              "options": [
+                "Something that you can touch but that is not alive.",
+                "A plant or animal that is alive.",
+                "A material."
+              ],
+              "a": 0,
+              "lesson": "everyday-objects-and-materials"
+            },
+            {
+              "q": "What is a material?",
+              "options": [
+                "A material is how big an object is.",
+                "A material is is what an object is made from.",
+                "A material is an object."
+              ],
+              "a": 1,
+              "lesson": "everyday-objects-and-materials"
+            }
+          ]
+        },
+        {
+          "lessonSlug": "waterproof-materials-plan-and-do",
+          "lessonTitle": "Waterproof materials: plan and do",
+          "items": [
+            {
+              "q": "A career is...",
+              "options": [
+                "a job that a person chooses to do",
+                "a plant",
+                "a kind of car",
+                "someone who looks after someone else"
+              ],
+              "a": 0,
+              "lesson": "waterproof-materials-plan-and-do"
+            },
+            {
+              "q": "Scientists investigate the properties of materials. What does investigate mean?",
+              "options": [
+                "Investigate means guessing answers.",
+                "Investigate means writing things down.",
+                "Investigate means testing things and finding out more."
+              ],
+              "a": 2,
+              "lesson": "waterproof-materials-plan-and-do"
+            },
+            {
+              "q": "In rainy weather, which property do wellies, coats and umbrellas all need to have?",
+              "options": [
+                "waterproof",
+                "shiny",
+                "colourful"
+              ],
+              "a": 0,
+              "lesson": "waterproof-materials-plan-and-do"
+            },
+            {
+              "q": "A material that is waterproof...",
+              "options": [
+                "does not let heat pass through it",
+                "does not let light pass through it",
+                "does not let water pass through it"
+              ],
+              "a": 2,
+              "lesson": "waterproof-materials-plan-and-do"
+            },
+            {
+              "q": "Which of these items of clothing must a firefighter wear?",
+              "options": [
+                "a sun hat",
+                "a pair of shorts",
+                "a flameproof coat"
+              ],
+              "a": 2,
+              "lesson": "waterproof-materials-plan-and-do"
+            },
+            {
+              "q": "How do scientists check which materials are waterproof?",
+              "options": [
+                "they test each material",
+                "they count each material",
+                "they measure each material"
+              ],
+              "a": 0,
+              "lesson": "waterproof-materials-plan-and-do"
+            }
+          ]
+        },
+        {
+          "lessonSlug": "materials-for-recycling",
+          "lessonTitle": "Materials for recycling (Climate Change & Sustainability)",
+          "items": [
+            {
+              "q": "What do we call a thing that we can touch but that is not alive?",
+              "options": [
+                "an animal",
+                "a material",
+                "an object"
+              ],
+              "a": 2,
+              "lesson": "materials-for-recycling"
+            },
+            {
+              "q": "Objects are made from...",
+              "options": [
+                "materials.",
+                "ideas.",
+                "colours.",
+                "things."
+              ],
+              "a": 0,
+              "lesson": "materials-for-recycling"
+            },
+            {
+              "q": "What is this saucepan made from?",
+              "options": [
+                "glass and plastic",
+                "metal and plastic",
+                "wood and plastic",
+                "glass and wood"
+              ],
+              "a": 1,
+              "lesson": "materials-for-recycling"
+            },
+            {
+              "q": "Which of these are materials?",
+              "options": [
+                "Glass, a cup and a chair.",
+                "A book, plastic and metal.",
+                "Wood, water and rock."
+              ],
+              "a": 2,
+              "lesson": "materials-for-recycling"
+            },
+            {
+              "q": "What material is a drinks can made from?",
+              "options": [
+                "metal",
+                "glass",
+                "plastic"
+              ],
+              "a": 0,
+              "lesson": "materials-for-recycling"
+            },
+            {
+              "q": "Materials such glass, wood, metal and plastic can often be...",
+              "options": [
+                "recycled.",
+                "recovered.",
+                "reached."
+              ],
+              "a": 0,
+              "lesson": "materials-for-recycling"
+            },
+            {
+              "q": "Which of these statements is true?",
+              "options": [
+                "All materials can be recycled and used again.",
+                "Materials cannot be recycled and used again.",
+                "Some materials can be recycled and used again."
+              ],
+              "a": 2,
+              "lesson": "materials-for-recycling"
+            },
+            {
+              "q": "Which skills do scientists use when they sort materials?",
+              "options": [
+                "researching and recording",
+                "counting and ordering",
+                "observing and comparing"
+              ],
+              "a": 2,
+              "lesson": "materials-for-recycling"
+            },
+            {
+              "q": "Recycling is important because...",
+              "options": [
+                "it means we throw more things away.",
+                "it reduces waste and this helps the planet.",
+                "it keeps our homes tidy."
+              ],
+              "a": 1,
+              "lesson": "materials-for-recycling"
+            }
+          ]
+        },
+        {
+          "lessonSlug": "transparent-and-opaque-materials-plan-and-do",
+          "lessonTitle": "Transparent and opaque materials: plan and do",
+          "items": [
+            {
+              "q": "Waterproof materials are useful because ...",
+              "options": [
+                "they keep us warm.",
+                "they keep us cool.",
+                "they keep us dry."
+              ],
+              "a": 2,
+              "lesson": "transparent-and-opaque-materials-plan-and-do"
+            },
+            {
+              "q": "What did Charles Macintosh invent?",
+              "options": [
+                "an umbrella",
+                "a soft material",
+                "a waterproof material"
+              ],
+              "a": 2,
+              "lesson": "transparent-and-opaque-materials-plan-and-do"
+            },
+            {
+              "q": "Scientists today investigate waterproof materials. What does this mean?",
+              "options": [
+                "they invent waterproof boots",
+                "they find out more about waterproof materials",
+                "they make waterproof coats"
+              ],
+              "a": 1,
+              "lesson": "transparent-and-opaque-materials-plan-and-do"
+            },
+            {
+              "q": "Which part of an investigation does this table show?",
+              "options": [
+                "the results",
+                "the prediction",
+                "the plan"
+              ],
+              "a": 0,
+              "lesson": "transparent-and-opaque-materials-plan-and-do"
+            },
+            {
+              "q": "Materials that let light through are called ...",
+              "options": [
+                "smooth.",
+                "transparent.",
+                "opaque."
+              ],
+              "a": 1,
+              "lesson": "transparent-and-opaque-materials-plan-and-do"
+            },
+            {
+              "q": "Materials that are opaque ...",
+              "options": [
+                "do not let light through.",
+                "do not stretch.",
+                "do not let water through."
+              ],
+              "a": 0,
+              "lesson": "transparent-and-opaque-materials-plan-and-do"
+            },
+            {
+              "q": "Lucas wants to test some materials to see if they are opaque. What should he use?",
+              "options": [
+                "a jug of water",
+                "a torch",
+                "a calculator"
+              ],
+              "a": 1,
+              "lesson": "transparent-and-opaque-materials-plan-and-do"
+            }
+          ]
+        },
+        {
+          "lessonSlug": "transparent-and-opaque-materials-review",
+          "lessonTitle": "Transparent and opaque materials: review",
+          "items": [
+            {
+              "q": "Transparent materials ...",
+              "options": [
+                "do not bend.",
+                "let light through.",
+                "let water through."
+              ],
+              "a": 1,
+              "lesson": "transparent-and-opaque-materials-review"
+            },
+            {
+              "q": "Materials that do not let light through are called ...",
+              "options": [
+                "opaque.",
+                "bumpy.",
+                "transparent."
+              ],
+              "a": 0,
+              "lesson": "transparent-and-opaque-materials-review"
+            },
+            {
+              "q": "Izzy has recorded these results in ...",
+              "options": [
+                "a table.",
+                "a desk.",
+                "a test."
+              ],
+              "a": 0,
+              "lesson": "transparent-and-opaque-materials-review"
+            },
+            {
+              "q": "What equipment could Laura use to investigate opaque and transparent materials?",
+              "options": [
+                "a ruler and a book",
+                "a torch and a window",
+                "a jug and a spoon"
+              ],
+              "a": 1,
+              "lesson": "transparent-and-opaque-materials-review"
+            },
+            {
+              "q": "When we put materials into groups of transparent and opaque, which science skill are we using?",
+              "options": [
+                "measuring",
+                "sorting",
+                "talking"
+              ],
+              "a": 1,
+              "lesson": "transparent-and-opaque-materials-review"
+            },
+            {
+              "q": "Transparent materials are useful for making ...",
+              "options": [
+                "a curtain.",
+                "a light bulb.",
+                "a book."
+              ],
+              "a": 1,
+              "lesson": "transparent-and-opaque-materials-review"
+            },
+            {
+              "q": "Opaque materials are useful for making ...",
+              "options": [
+                "a pair of glasses.",
+                "a garden fence.",
+                "a window."
+              ],
+              "a": 1,
+              "lesson": "transparent-and-opaque-materials-review"
+            },
+            {
+              "q": "What do these results tell us?",
+              "options": [
+                "which materials are rough and smooth",
+                "which materials are waterproof and not waterproof",
+                "which materials are transparent and opaque"
+              ],
+              "a": 2,
+              "lesson": "transparent-and-opaque-materials-review"
+            }
+          ]
+        },
+        {
+          "lessonSlug": "material-properties",
+          "lessonTitle": "Material properties",
+          "items": [
+            {
+              "q": "Before materials can be recycled, they must be cleaned and ...",
+              "options": [
+                "measured.",
+                "counted.",
+                "sorted."
+              ],
+              "a": 2,
+              "lesson": "material-properties"
+            },
+            {
+              "q": "Reduce means ...",
+              "options": [
+                "using less of something.",
+                "not using something.",
+                "using more of something."
+              ],
+              "a": 0,
+              "lesson": "material-properties"
+            },
+            {
+              "q": "What happens to materials like glass, wood and plastic when they are recycled?",
+              "options": [
+                "they are buried",
+                "they are made into new things",
+                "they are sent to landfill"
+              ],
+              "a": 1,
+              "lesson": "material-properties"
+            },
+            {
+              "q": "The describing words we use for a material are called its ...",
+              "options": [
+                "wood.",
+                "properties.",
+                "observations.",
+                "objects."
+              ],
+              "a": 1,
+              "lesson": "material-properties"
+            },
+            {
+              "q": "Lucas uses his senses to describe the properties of a wooden chair. Which of these is a sense?",
+              "options": [
+                "rough",
+                "smooth",
+                "touch"
+              ],
+              "a": 2,
+              "lesson": "material-properties"
+            },
+            {
+              "q": "Aisha has grouped these objects into see-through and not see-through. Which object has she put into the wrong group?",
+              "options": [
+                "ball",
+                "plastic bottle",
+                "glass jars",
+                "glass bottle"
+              ],
+              "a": 2,
+              "lesson": "material-properties"
+            }
+          ]
+        },
+        {
+          "lessonSlug": "waterproof-materials-review",
+          "lessonTitle": "Waterproof materials: review",
+          "items": [
+            {
+              "q": "Which material is this bottle made from?",
+              "options": [
+                "fabric",
+                "glass",
+                "wood"
+              ],
+              "a": 1,
+              "lesson": "waterproof-materials-review"
+            },
+            {
+              "q": "Which of these statements is true?",
+              "options": [
+                "All materials are waterproof.",
+                "Some materials are waterproof and some are not.",
+                "No materials are waterproof."
+              ],
+              "a": 1,
+              "lesson": "waterproof-materials-review"
+            },
+            {
+              "q": "If a material is waterproof ...",
+              "options": [
+                "it does not let any water through.",
+                "it does not let any heat through.",
+                "it does not let any fire through.",
+                "it does let water through."
+              ],
+              "a": 0,
+              "lesson": "waterproof-materials-review"
+            },
+            {
+              "q": "When scientists want to find out which materials are waterproof ...",
+              "options": [
+                "they sort them.",
+                "they record them.",
+                "they test them."
+              ],
+              "a": 2,
+              "lesson": "waterproof-materials-review"
+            },
+            {
+              "q": "Why are waterproof materials helpful?",
+              "options": [
+                "they help to keep us dry",
+                "they help to keep us muddy",
+                "they help to keep us safe"
+              ],
+              "a": 0,
+              "lesson": "waterproof-materials-review"
+            },
+            {
+              "q": "What did Charles Macintosh invent?",
+              "options": [
+                "a new glue",
+                "a heatproof material",
+                "a waterproof material"
+              ],
+              "a": 2,
+              "lesson": "waterproof-materials-review"
+            },
+            {
+              "q": "How can materials be made waterproof?",
+              "options": [
+                "By putting water on them.",
+                "By adding an extra waterproof layer.",
+                "By covering them in newspaper."
+              ],
+              "a": 1,
+              "lesson": "waterproof-materials-review"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

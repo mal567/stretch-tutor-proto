@@ -1,40 +1,39 @@
-# Maths Stretch — prototype PWA
+# Stretch McGroo — local-first prototype PWA
 
-A 10-minutes-a-day adaptive maths practice app for a UK Year 4 child
-(reaches Y3–Y5). Subject-agnostic architecture — maths is the first strand;
-spelling/SPaG and other subjects slot in as packs. Prototype — deliberately
-thin, deliberately local.
+A short daily **Magic Mix** for UK primary children, with adaptive maths,
+spelling/phonics and exact-year curated topic packs. Everything stays on the
+device: no account, server, cloud database or runtime AI.
 
-**Live:** https://mal567.github.io/stretch-tutor-proto/ (installable on
-Android/iOS home screens; works fully offline after first load)
+**Live:** https://mal567.github.io/stretch-tutor-proto/
 
-## What it does
+## Daily flow
 
-- **First mission (~4 min):** a quick placement — 2 probe questions per
-  strand (Numbers, Add/Sub, Tables, Fractions, Measures) that locates the
-  child's starting point on the concept graph.
-- **Daily 10-minute mission:** due reviews (forgetting-curve ladder
-  1→3→7→14→30 days) + new frontier work + one stretch ("challenge") item
-  a couple of rungs above current level.
-- **Kid UI:** big buttons, on-screen keypad, read-aloud (🔊), 10-min timer,
-  streak 🔥 and coin 🪙 counters (stubs of the rewards ledger).
-- **Parent area** (behind a grown-up question): per-strand frontier and rung,
-  mastered concepts, reviews due, recent sessions, coin summary, JSON export,
-  full reset.
-- **All local:** state lives in IndexedDB on the device. No server, no
-  account, no cloud, no AI at runtime.
+`Choose profile → first time only: 3 gentle calibration questions → 10-minute Magic Mix → optional extras`
 
-## Design sources
+- The base mix contains ten items where content allows it. Maths fills slots
+  when a subject has no suitable pack for that year.
+- Calibration never blocks the mix for a second day. Normal answers continue
+  to update the learner model.
+- After the mix, a parent-set allowance of **0–3 extras per day** controls
+  whether the child can choose maths, spelling, science or history. New
+  profiles default to zero extras; the legacy bonus setting migrates to one.
+- Packs use **exact year tags**. There is no silent +/-1-year or untagged
+  fallback, so a Y2 child is not shown Romans or a Y6 science pack.
+- Science questions in the mix show their paired fact immediately before the
+  question. Standalone topic packs retain the read-facts-then-quiz flow.
 
-- Concept graph hand-authored from the DfE National Curriculum programmes
-  of study (Crown copyright/OGL); sequence cross-checked with Oak's maths spine.
-- Question generators are pure code (Tier A of the sourcing pipeline):
-  every item is made *and* checked by the same code, no AI, no sourced
-  content. Curriculum sourcing design (SATs/OGL material, open data,
-  reviewed AI-drafted packs for other subjects) is specified in the parent
-  project's PACK-PIPELINE doc.
+## Current content
 
-## Run it
+- Adaptive maths concept graph and generators for Y1–Y6.
+- DfE-backed Y1/Y2 spelling examples, common-exception words and programmatic
+  grapheme questions; statutory Y3/4 and Y5/6 spelling lists for KS2.
+- Existing curated science packs for Y3–Y6 and the Y4 Romans history pack.
+- KS1 Oak science/history/English drafts have been pulled into `scripts/out/`
+  but are **not shipped** until human review. See `KS1-CONTENT.md` for source
+  counts and specific items to reject. This is not yet a complete Reception–Y6
+  curriculum for every subject.
+
+## Run locally
 
 ```bash
 cd proto
@@ -42,28 +41,31 @@ python3 -m http.server 8799
 # open http://localhost:8799
 ```
 
-Tests (no browser needed): `npm test` (runs `node test/smoke.mjs`)
-Icons: `npm run icons`
+`?reset-sw` clears the service worker/cache; `?reset-all` also clears local
+profiles. Use those carefully on a child's device.
 
-## Getting it onto an Android tablet
+## Tests
 
-Service workers (the "install to home screen" part) need a **secure
-context**: fine on localhost, fine on HTTPS, blocked on plain http://LAN-IP.
-So for the tablet:
+```bash
+npm test          # smoke, spelling, packs and daily-flow regression suites
+npm run test:fuzz # 120,000 generator draws
+npm run test:daily
+```
 
-1. **Easiest:** push `proto/` to a GitHub repo and enable **GitHub Pages** —
-   the tablet opens the https URL, taps ⋮ → *Add to Home screen*, done.
-   (Cloudflare Pages works the same way if you prefer your existing account.)
-2. Dev inside your own network only: Chrome flag
-   `unsafely-treat-insecure-origin-as-secure` — fine for a quick look,
-   annoying for daily use; use the Pages route instead.
+The tests run in Node without a browser. A real tablet/browser click-through
+is still required after each UI release.
 
-## Prototype scope (what is deliberately NOT here)
+## Install on a tablet
 
-- Only maths, only Year 3–5 band (the real band centre is set by the
-  child's year at signup — that's the placement centre).
-- ~29 concepts; "mastered" requires ramping a rung ladder — calibrate
-  with a real child before trusting it.
-- No wrong-answer diagnosis beyond rung-down; no SATs item import; no
-  Tier D reviewed items; no rewards cash-out; no AI coach. All are
-  specified in ../docs/PACK-PIPELINE.md for the next build stages.
+Service workers require a secure context. Push `proto/` to GitHub and enable
+GitHub Pages (or use another static HTTPS host), open the HTTPS URL on the
+tablet, then choose **Add to Home screen**. The service worker uses
+network-first loading with an offline shell fallback; `sw.js` includes all
+runtime modules, including `js/daily.js`.
+
+## Scope and privacy
+
+State lives in IndexedDB on the device. There are no accounts, analytics,
+runtime LLM calls or cash-out integrations. Coins and streaks are prototype
+reward ledgers, not money. The app is a companion to school, not a complete
+school curriculum or a diagnostic/psychological assessment.
